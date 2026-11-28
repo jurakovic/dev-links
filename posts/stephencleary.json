@@ -1,5 +1,11 @@
 [
   {
+    "title": "Debug Dumps in Visual Studio",
+    "link": "https://blog.stephencleary.com/2025/12/debug-dumps-in-visual-studio.html",
+    "pubDate": "2025-12-04T00:00:00+00:00",
+    "date": "2025-12-04T00:00:00+00:00"
+  },
+  {
     "title": "C# Advent: No one loves the .NET Core name anymore",
     "link": "https://blog.stephencleary.com/2024/12/netcore.html",
     "pubDate": "2024-12-03T00:00:00+00:00",

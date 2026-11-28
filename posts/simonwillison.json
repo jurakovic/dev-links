@@ -1,5 +1,11 @@
 [
   {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "pubDate": "2026-11-28T17:45:40+00:00",
+    "date": "2026-11-28T17:45:40+00:00"
+  },
+  {
     "title": "datasette-mcp 0.4",
     "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
     "pubDate": "2026-11-27T00:26:17+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
     "pubDate": "2026-11-10T05:34:14+00:00",
     "date": "2026-11-10T05:34:14+00:00"
-  },
-  {
-    "title": "Yonkers Rises",
-    "link": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
-    "pubDate": "2026-11-10T03:53:04+00:00",
-    "date": "2026-11-10T03:53:04+00:00"
   }
 ]

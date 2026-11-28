@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) [Simon Willison](https://simonwillison.net) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>2026-11-28 [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)</small>  
 <small>2026-11-28 [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>  
 <small>2026-11-27 [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)</small>  
 <small>2026-11-26 [The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-10 [llm-gemini 0.36](https://simonwillison.net/2026/Nov/10/llm-gemini/)</small>  
 <small>2026-11-10 [Introducing Our Smallest, Most Efficient Model: Muse Ember](https://simonwillison.net/2026/Nov/10/muse-ember/)</small>  
 <small>2026-11-10 [Quoting Prompting Claude Fable 5.2](https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/)</small>  
-<small>2026-11-10 [Yonkers Rises](https://simonwillison.net/2026/Nov/10/yonkers-rises/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

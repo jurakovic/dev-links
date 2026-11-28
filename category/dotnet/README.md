@@ -274,6 +274,9 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/idunno.png) <small>2025-12-08 [idunno](../../blog/idunno.md)</small>  
 <small>[Generating SBOMs in NuGet packages with Microsoft.Sbom.Targets](https://idunno.org/generating-sboms-for-net-apps-and-nuget-packages-with-microsoft-sbom-targets/)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2025-12-04 [stephencleary](../../blog/stephencleary.md)</small>  
+<small>[Debug Dumps in Visual Studio](https://blog.stephencleary.com/2025/12/debug-dumps-in-visual-studio.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2025-11-28 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Automatically Signing a Windows EXE with Azure Trusted Signing, dotnet sign, and GitHub Actions](https://www.hanselman.com/blog/automatically-signing-a-windows-exe-with-azure-trusted-signing-dotnet-sign-and-github-actions)</small>
 
@@ -300,8 +303,5 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2024-10-10 [stephencleary](../../blog/stephencleary.md)</small>  
 <small>[Cancellation, Part 6: Linking](https://blog.stephencleary.com/2024/10/cancellation-6-linking.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2024-08-08 [stephencleary](../../blog/stephencleary.md)</small>  
-<small>[Cancellation, Part 5: Registration](https://blog.stephencleary.com/2024/08/cancellation-5-registration.html)</small>
 
 <sub><a href="#top">↑ Top</a></sub>
