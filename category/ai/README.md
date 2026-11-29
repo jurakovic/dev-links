@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-29 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
+<small>[Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-29 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)</small>
 
@@ -132,9 +135,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-10-02 [nikiforovall](../../blog/nikiforovall.md)</small>  
 <small>[Claude Code Hub 1.0: Your Own Command Center](https://nikiforovall.blog/ai/2026/10/02/claude-code-hub-1-0.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-09-29 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
-<small>[Deser: Rethinking Rust Serialization](https://lucumr.pocoo.org/2026/9/29/deser/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) <small>2026-09-14 [seldo](../../blog/seldo.md)</small>  
 <small>[We are all Product Engineers now](https://seldo.com/posts/we-are-all-product-engineers-now)</small>

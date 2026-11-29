@@ -1,5 +1,11 @@
 [
   {
+    "title": "Bob’s Company",
+    "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+    "pubDate": "2026-11-28T00:00:00+00:00",
+    "date": "2026-11-29T23:01:44+00:00"
+  },
+  {
     "title": "Abolish Lock Poisoning",
     "link": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
     "pubDate": "2026-11-25T00:00:00+00:00",
