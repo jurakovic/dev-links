@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-29 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-28 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Describing a Lesson](https://third-bit.com/2026/11/28/describing-a-lesson/)</small>
 
@@ -30,9 +33,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-21 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[To code well, avoid blunders](https://seangoedecke.com/to-code-well-avoid-blunders/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-20 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[Why output caching doesn't work](https://seangoedecke.com/why-output-caching-doesnt-work/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-20 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: November 20](https://martinfowler.com/fragments/2026-11-20.html)</small>
