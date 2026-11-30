@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-30 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-30 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-29 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-29 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>
 
@@ -12,12 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-28 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-28 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-27 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-11-27 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Proactivity Can Read as Sabotage](https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html)</small>
@@ -30,9 +33,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-11-26 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Nobody Read the Thread](https://techtrenches.dev/p/nobody-read-the-thread)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-11-26 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>

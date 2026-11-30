@@ -6,6 +6,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) [Simon Willison](https://simonwillison.net) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>2026-11-30 [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>  
+<small>2026-11-30 [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>  
+<small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
 <small>2026-11-29 [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)</small>  
 <small>2026-11-28 [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)</small>  
 <small>2026-11-28 [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>  
@@ -53,8 +56,5 @@
 <small>2026-11-11 [aws-emulator](https://simonwillison.net/2026/Nov/11/aws-emulator/)</small>  
 <small>2026-11-11 [Browse tools.simonwillison.net by tag](https://simonwillison.net/2026/Nov/11/tools-tags/)</small>  
 <small>2026-11-11 [llm 0.37.2](https://simonwillison.net/2026/Nov/11/llm/)</small>  
-<small>2026-11-11 [Anthropic's IPO roadshow video](https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/)</small>  
-<small>2026-11-10 [llm-gemini 0.36](https://simonwillison.net/2026/Nov/10/llm-gemini/)</small>  
-<small>2026-11-10 [Introducing Our Smallest, Most Efficient Model: Muse Ember](https://simonwillison.net/2026/Nov/10/muse-ember/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
