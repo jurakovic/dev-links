@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-30 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
+<small>[Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews](https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-30 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Build for What’s Next: A New Compatibility Model for Visual Studio Extensions](https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/)</small>
 
@@ -69,9 +72,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-17 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Introducing staged publishing on NuGet.org](https://devblogs.microsoft.com/dotnet/nuget-staged-publishing/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-17 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
-<small>[Microsoft Releases Copilot SDK 2.0 for Enterprise AI Agents](https://visualstudiomagazine.com/articles/2026/11/17/microsoft-releases-copilot-sdk-2-0-for-enterprise-ai-agents.aspx)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/jasontaylor.png) <small>2026-11-17 [jasontaylor](../../blog/jasontaylor.md)</small>  
 <small>[Clean Architecture Template 11.0.0: .NET 10 and .NET 11 Side by Side](https://jasontaylor.dev/clean-architecture-template-11-0-0-net-10-and-net-11-side-by-side/)</small>

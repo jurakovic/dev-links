@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) [Visual Studio Magazine](https://visualstudiomagazine.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-11-30 [Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews](https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx)</small>  
 <small>2026-11-25 [VS Code Tries To Catch Up with Claude & Co. in Computer Use](https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx)</small>  
 <small>2026-11-19 [Microsoft Foundry Ships Dev Pack, Adds Agent Network Controls at Ignite](https://visualstudiomagazine.com/articles/2026/11/19/whats-new-in-microsoft-foundry-at-ignite-2026.aspx)</small>  
 <small>2026-11-17 [Microsoft Gives AI Agents More Control Over Azure Infrastructure](https://visualstudiomagazine.com/articles/2026/11/17/microsoft-gives-ai-agents-more-control-over-azure-infrastructure.aspx)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-28 [Microsoft Plans Multi-Gigawatt Azure Maia AI Deployments Starting in 2027](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-plans-multi-gigawatt-azure-maia-ai-deployments-starting-in-2027.aspx)</small>  
 <small>2026-10-28 [Microsoft Touts GitHub Copilot Development Gains in Enterprise AI Customer Roundup](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-touts-github-copilot-development-gains-in-enterprise-ai-customer-roundup.aspx)</small>  
 <small>2026-10-28 [Microsoft Warns AI Agents Are Becoming a New Class of Insider Security Risk](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-warns-ai-agents-are-becoming-a-new-class-of-insider-security-risk.aspx)</small>  
-<small>2026-10-28 [Microsoft Brings GitHub Copilot, Foundry and Databases Into Sovereign Private Cloud](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-brings-github-copilot-foundry-and-databases-into-sovereign-private-cloud.aspx)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

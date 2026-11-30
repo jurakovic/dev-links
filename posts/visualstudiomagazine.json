@@ -1,5 +1,11 @@
 [
   {
+    "title": "Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews",
+    "link": "https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx",
+    "pubDate": "2026-11-30T18:30:00+00:00",
+    "date": "2026-11-30T18:30:00+00:00"
+  },
+  {
     "title": "VS Code Tries To Catch Up with Claude & Co. in Computer Use",
     "link": "https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx",
     "pubDate": "2026-11-24T20:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-warns-ai-agents-are-becoming-a-new-class-of-insider-security-risk.aspx",
     "pubDate": "2026-10-28T19:35:00+00:00",
     "date": "2026-10-28T19:35:00+00:00"
-  },
-  {
-    "title": "Microsoft Brings GitHub Copilot, Foundry and Databases Into Sovereign Private Cloud",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-brings-github-copilot-foundry-and-databases-into-sovereign-private-cloud.aspx",
-    "pubDate": "2026-10-28T19:33:00+00:00",
-    "date": "2026-10-28T19:33:00+00:00"
   }
 ]

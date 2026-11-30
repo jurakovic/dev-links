@@ -1,5 +1,11 @@
 [
   {
+    "title": "Week Progress",
+    "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "pubDate": "2026-11-30T19:57:27+00:00",
+    "date": "2026-11-30T19:57:27+00:00"
+  },
+  {
     "title": "sqlite-utils 4.2.2",
     "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
     "pubDate": "2026-11-29T22:28:22+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/11/tools-tags/",
     "pubDate": "2026-11-11T18:42:50+00:00",
     "date": "2026-11-11T18:42:50+00:00"
-  },
-  {
-    "title": "llm 0.37.2",
-    "link": "https://simonwillison.net/2026/Nov/11/llm/",
-    "pubDate": "2026-11-11T17:19:52+00:00",
-    "date": "2026-11-11T17:19:52+00:00"
   }
 ]

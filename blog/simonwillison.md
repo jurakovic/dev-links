@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) [Simon Willison](https://simonwillison.net) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>2026-11-30 [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)</small>  
 <small>2026-11-30 [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>  
 <small>2026-11-30 [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>  
 <small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-11 [Gemini Decisions API](https://simonwillison.net/2026/Nov/11/gemini-decisions-api/)</small>  
 <small>2026-11-11 [aws-emulator](https://simonwillison.net/2026/Nov/11/aws-emulator/)</small>  
 <small>2026-11-11 [Browse tools.simonwillison.net by tag](https://simonwillison.net/2026/Nov/11/tools-tags/)</small>  
-<small>2026-11-11 [llm 0.37.2](https://simonwillison.net/2026/Nov/11/llm/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
