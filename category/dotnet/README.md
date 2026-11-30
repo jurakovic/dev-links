@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-30 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[The fight your team is avoiding is the one that will define it](https://bartwullems.blogspot.com/2026/11/the-fight-your-team-is-avoiding-is-one.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-27 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>
 
@@ -42,9 +45,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-23 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Run local models in your .NET apps with Llama on Windows](https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-23 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Bending Aspire to your will - Run a test call from the dashboard, the CLI and your agent](https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-run-test.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/devlead.png) <small>2026-11-22 [devlead](../../blog/devlead.md)</small>  
 <small>[Community projects at .NET Conf 2026, my favorites](https://www.devlead.se/posts/2026/2026-11-22-dotnetconf-2026-community-projects)</small>
