@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) [Steve Smith \| Ardalis](https://ardalis.com/blog) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Founder of NimblePros, long-time Microsoft MVP and Pluralsight author. Maintains the Ardalis Clean Architecture template, GuardClauses, Specification and Result, and the DevIQ site; in October 2026 announced that GuardClauses, SmartEnum and Specification would move to commercial licenses (free for most uses) under NimbleTools, and that Result would stay free. Co-wrote Clean Architecture with .NET (Packt, 2026) with Casey Crouse. Writes about .NET, working with AI coding agents, and the occasional non-technical opinion piece.</small>
+
 <small>2026-12-01 [10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>  
 <small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/developer-docs-deserve-their-own-folder/)</small>  
 <small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/keep-developer-docs-separate-in-devdocs/)</small>  

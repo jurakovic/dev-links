@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) [Andrew Lock \| .NET Escapades](https://andrewlock.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Microsoft MVP and author of ASP.NET Core in Action, who has worked on Datadog's .NET SDK. Maintains the NetEscapades libraries (EnumGenerators, SecurityHeaders). Writes detailed posts on ASP.NET Core and .NET, such as the "Exploring the .NET 11 preview" series, NativeAOT, web security, CBOR and thread-safe lazy initialization.</small>
+
 <small>2026-11-24 [Invariant culture string interpolation with \[InterpolatedStringHandler\]](https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/)</small>  
 <small>2026-11-03 [Understanding Lazy&lt;T&gt; thread safety modes](https://andrewlock.net/understanding-lazy-thread-safety-modes/)</small>  
 <small>2026-10-20 [An introduction to Compact Binary Object Representation (CBOR) in .NET](https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Adam Sitnik \| .NET Performance and Reliability](https://adamsitnik.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Long-time maintainer of BenchmarkDotNet, who has worked on Microsoft's .NET team (performance and libraries). The blog is about profiling and benchmarking .NET.</small>
+
 <small>2023-01-13 [Profiling .NET on Linux with BenchmarkDotNet](https://adamsitnik.com/PerfCollectProfiler/)</small>  
 <small>2019-03-22 [Profiling .NET Code with PerfView and visualizing it with speedscope.app](https://adamsitnik.com/speedscope/)</small>  
 <small>2019-01-10 [Profiling Concurrent .NET Code with BenchmarkDotNet and visualizing it with Concurrency Visualizer](https://adamsitnik.com/ConcurrencyVisualizer-Profiler/)</small>  

@@ -6,6 +6,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) [Brent Ozar](https://www.brentozar.com/blog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
+<small>SQL Server consultant and trainer, Microsoft Certified Master and founder of Brent Ozar Unlimited. Best known for the free First Responder Kit (sp\_Blitz and related scripts). Blogs on performance tuning, Office Hours sessions and SQL Server news.</small>
+
+<small>2026-12-01 [Who’s Hiring Database People? December 2026 Edition](https://www.brentozar.com/archive/2026/12/whos-hiring-database-people-december-2026-edition/)</small>  
 <small>2026-11-26 [\[Video\] Office Hours: Reflecting on Microsoft Ignite from Cabo](https://www.brentozar.com/archive/2026/11/video-office-hours-reflecting-on-microsoft-ignite-from-cabo/)</small>  
 <small>2026-11-25 [Microsoft’s AI Skills Repo Has a Lot of Potential.](https://www.brentozar.com/archive/2026/11/microsofts-ai-skills-repo-has-a-lot-of-potential/)</small>  
 <small>2026-11-24 [What to Do When the SQL Server Keeps Crashing](https://www.brentozar.com/archive/2026/11/what-to-do-when-the-sql-server-keeps-crashing/)</small>  

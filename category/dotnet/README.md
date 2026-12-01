@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) <small>2026-12-01 [damienbod](../../blog/damienbod.md)</small>  
+<small>[Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups](https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-01 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Release annotations in Application Insights](https://bartwullems.blogspot.com/2026/12/release-annotations-in-application.html)</small>
 
@@ -168,9 +171,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-08-23 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel, and Surprising Performance Traps](https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) <small>2026-08-17 [damienbod](../../blog/damienbod.md)</small>  
-<small>[Use Aspire to implement and deploy the BFF security architecture](https://damienbod.com/2026/08/17/use-aspire-to-implement-and-deploy-the-bff-security-architecture/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) <small>2026-08-14 [jonskeet](../../blog/jonskeet.md)</small>  
 <small>[Scratch a simple data model, find a complex one](https://codeblog.jonskeet.uk/2026/08/14/scratch-a-simple-data-model-find-a-complex-one/)</small>

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Paul Hammant](https://paulhammant.com/archive/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Thoughtworks alumnus who co-created PicoContainer and steered early Selenium (the part that became Selenium RC). Runs trunkbaseddevelopment.com, consults on trunk-based development, and co-wrote Value Stream Mapping for Software Delivery Teams. Writes about trunk-based development, merging, Google-style build systems, and test selection and red-green-refactor for coding agents.</small>
+
 <small>2026-11-07 [Feature Flag Servers: Where Do They Keep Your Toggles, and How Long Does a Flip Take?](https://paulhammant.com/2026/11/07/feature-flag-backing-stores-and-flip-latency/)</small>  
 <small>2026-10-20 [Coding Agents Guess Which Tests to Run. They Should Look It Up.](https://paulhammant.com/2026/10/20/agents-guess-which-tests-to-run/)</small>  
 <small>2026-10-14 [Red-Green-Refactor Moves Into the Harness](https://paulhammant.com/2026/10/14/red-green-refactor-moves-into-the-harness/)</small>  

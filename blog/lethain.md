@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) [Will Larson \| Irrational Exuberance](https://lethain.com) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
+<small>Worked at Uber, Stripe, Calm and Carta, then became CTO at Imprint. Author of An Elegant Puzzle, Staff Engineer, The Engineering Executive's Primer and Crafting Engineering Strategy, and runs staffeng.com. Writes about engineering leadership and strategy, and about using agents in daily work (the "software factory" pattern, code review tooling).</small>
+
 <small>2026-11-27 [Shaping the industry through independent reproduction of results within our companies](https://lethain.com/independent-reproduction-of-results/)</small>  
 <small>2026-11-22 [Shipping 100+ PRs to production in a week](https://lethain.com/passing-100-prs-in-a-week/)</small>  
 <small>2026-11-21 [The Explorer Pattern for product invention and development.](https://lethain.com/explorer-pattern/)</small>  

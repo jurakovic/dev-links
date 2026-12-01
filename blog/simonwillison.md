@@ -6,6 +6,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) [Simon Willison](https://simonwillison.net) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
+
+<small>2026-12-01 [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)</small>  
 <small>2026-11-30 [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)</small>  
 <small>2026-11-30 [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>  
 <small>2026-11-30 [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>  
@@ -29,6 +32,7 @@
 <small>2026-11-23 [Ladybird's first alpha release](https://simonwillison.net/2026/Nov/23/ladybird/)</small>  
 <small>2026-11-23 [llm-glm 0.1](https://simonwillison.net/2026/Nov/23/llm-glm/)</small>  
 <small>2026-11-23 [Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)</small>  
+<small>2026-11-23 [datasette 1.0a44](https://simonwillison.net/2026/Nov/23/datasette/)</small>  
 <small>2026-11-21 [Muru](https://simonwillison.net/2026/Nov/21/muru/)</small>  
 <small>2026-11-21 [llm-gemini 0.38.1](https://simonwillison.net/2026/Nov/20/llm-gemini/)</small>  
 <small>2026-11-20 [Quoting Ravi Vakil](https://simonwillison.net/2026/Nov/20/ravi-vakil/)</small>  
@@ -54,7 +58,5 @@
 <small>2026-11-13 [datasette-cluster-map 0.19](https://simonwillison.net/2026/Nov/13/datasette-cluster-map/)</small>  
 <small>2026-11-13 [datasette-leaflet 0.3](https://simonwillison.net/2026/Nov/13/datasette-leaflet/)</small>  
 <small>2026-11-12 [llm-gemini 0.37](https://simonwillison.net/2026/Nov/12/llm-gemini/)</small>  
-<small>2026-11-11 [Gemini Decisions API](https://simonwillison.net/2026/Nov/11/gemini-decisions-api/)</small>  
-<small>2026-11-11 [aws-emulator](https://simonwillison.net/2026/Nov/11/aws-emulator/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

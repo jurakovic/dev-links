@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steipete.png) [Peter Steinberger](https://steipete.me) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Austrian founder of PSPDFKit (later Nutrient), the PDF SDK company. Came back in 2025 to build with AI agents (VibeTunnel, Poltergeist), then created OpenClaw (originally Clawdbot), the open-source personal agent that went viral in early 2026. Joined OpenAI in February 2026, and OpenClaw moved into an independent foundation.</small>
+
 <small>2026-02-15 [OpenClaw, OpenAI and the future](https://steipete.me/posts/2026/openclaw/)</small>  
 <small>2025-12-28 [Shipping at Inference-Speed](https://steipete.me/posts/2025/shipping-at-inference-speed/)</small>  
 <small>2025-12-18 [The Signature Flicker](https://steipete.me/posts/2025/signature-flicker/)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Shay Rojansky](https://www.roji.org) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Creator of Npgsql, the .NET driver and EF Core provider for PostgreSQL, who joined Microsoft's EF Core team. Writes about database performance and PostgreSQL in .NET.</small>
+
 <small>2023-05-19 [Queryable PostgreSQL arrays in EF Core 8.0](https://www.roji.org/queryable-pg-arrays-in-ef8)</small>  
 <small>2021-11-09 [When “UTC everywhere” isn’t enough - storing time zones in PostgreSQL and SQL Server](https://www.roji.org/storing-timezones-in-the-db)</small>  
 <small>2021-10-09 [Mapping .NET Timestamps to PostgreSQL](https://www.roji.org/postgresql-dotnet-timestamp-mapping)</small>  

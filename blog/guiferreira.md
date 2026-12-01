@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/guiferreira.png) [Gui Ferreira](https://guiferreira.me/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Porto-based Microsoft MVP and educator (Black Lab Studios), with courses on Dometrain about xUnit, TDD, clean code and Claude Code, plus a YouTube channel. Writes about testing (xUnit v3), architecture and rules files for AI tools.</small>
+
 <small>2026-02-03 [Understanding Hexagonal Architecture - A Guide to Ports and Adapters](https://guiferreira.me/archive/2026/understanding-hexagonal-architecture-a-guide-to-ports-and-adapters/)</small>  
 <small>2026-01-30 [How to use AGENTS.md to define AI Rules across any IDE](https://guiferreira.me/archive/2026/how-to-use-agents-md-to-define-ai-rules-across-any-ide/)</small>  
 <small>2026-01-13 [How to Use Cursor Rules to Plan and Execute Tasks](https://guiferreira.me/archive/2026/how-to-use-cursor-rules-to-plan-and-execute-tasks/)</small>  

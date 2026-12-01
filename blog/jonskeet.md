@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) [Jon Skeet](https://codeblog.jonskeet.uk) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Long the top-ranked Stack Overflow user, and author of C# in Depth and the Noda Time library. Spent many years at Google on the .NET client libraries for Google Cloud, and wrote in July 2026 of being "between jobs". Writes about C# details such as records and immutable collections, and about hobby projects such as a UK election-results site (Election 2029).</small>
+
 <small>2026-08-14 [Scratch a simple data model, find a complex one](https://codeblog.jonskeet.uk/2026/08/14/scratch-a-simple-data-model-find-a-complex-one/)</small>  
 <small>2026-07-11 [Forking an open source project](https://codeblog.jonskeet.uk/2026/07/11/forking-an-open-source-project/)</small>  
 <small>2026-01-18 [Election 2029: Load Testing](https://codeblog.jonskeet.uk/2026/01/18/election-2029-load-testing/)</small>  

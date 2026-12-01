@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) [Chris Parsons](https://www.chrismdp.com/articles/) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Former CTO who has founded several startups, has advised CEOs and executive teams on adopting AI, and has shipped AI systems to production (for example an LLM meal generator for Cherrypick). Writes practical advice on AI at work, also sent as a newsletter.</small>
+
 <small>2026-11-30 [Webinar: Upgrade Yourself, Not Your AI](https://www.chrismdp.com/webinar-upgrade-yourself-not-your-ai/)</small>  
 <small>2026-11-26 [Upgrade Yourself, Not Your AI](https://www.chrismdp.com/upgrade-yourself-not-your-ai/)</small>  
 <small>2026-11-11 [Bots Are Not People](https://www.chrismdp.com/bots-are-not-people/)</small>  

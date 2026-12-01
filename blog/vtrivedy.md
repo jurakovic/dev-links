@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) [Vivek Trivedy](https://www.vtrivedy.com/posts) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Has led Applied Research at LangChain Labs (continual learning, "harness engineering", curating data to improve agents). Previously worked at an agent startup and on health AI at AWS, and did a PhD at Temple. Writes about agent harnesses and LangChain's Deep Agents.</small>
+
 <small>2026-07-07 [Improving Agents is a Data Mining Problem](https://vtrivedy.com/posts/improving-agents-is-a-data-mining-problem/)</small>  
 <small>2026-03-10 [The Anatomy of an Agent Harness](https://vtrivedy.com/posts/the-anatomy-of-an-agent-harness/)</small>  
 <small>2026-02-17 [Improving Deep Agents with Harness Engineering](https://vtrivedy.com/posts/improving-deep-agents-with-harness-engineering/)</small>  

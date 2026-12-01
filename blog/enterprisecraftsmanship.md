@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/enterprisecraftsmanship.png) [Vladimir Khorikov \| Enterprise Craftsmanship](https://enterprisecraftsmanship.com/archives) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Author of Unit Testing Principles, Practices, and Patterns, Pluralsight author and creator of CSharpFunctionalExtensions. Writes about domain-driven design, always-valid domain models and testing.</small>
+
 <small>2023-03-29 [Storing information in its highest form](https://enterprisecraftsmanship.com/posts/storing-information-in-its-highest-form/)</small>  
 <small>2023-01-23 [Which collection interface to use?](https://enterprisecraftsmanship.com/posts/which-collection-interface-to-use/)</small>  
 <small>2022-10-25 [Generic types are for arguments, specific types are for return values](https://enterprisecraftsmanship.com/posts/generic-types-arguments-specific-types-return-values/)</small>  

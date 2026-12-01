@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlserverfast.png) [Hugo Kornelis \| SQLServerFast.com](https://sqlserverfast.com/blog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
+<small>Freelance SQL Server consultant and trainer who specialized in execution plans and query tuning, awarded Microsoft MVP 18 times. Author of the free SQL Server Execution Plan Reference, which by October 2026 had a page for every known operator, and of the SQLServerFast Execution Plan Video Training. Wrote the Plansplaining series and a series on storage structure internals (the last on vector indexes), and kept a leukemia diary. Died on 3 November 2026, as the family announced in the blog's final post; Redgate has promised to keep the content available.</small>
+
 <small>2026-11-05 [Final post](https://sqlserverfast.com/blog/hugo/2026/11/final-post/)</small>  
 <small>2026-10-27 [Game over](https://sqlserverfast.com/blog/hugo/2026/10/game-over/)</small>  
 <small>2026-10-23 [Done, but never finished](https://sqlserverfast.com/blog/hugo/2026/10/done-but-never-finished/)</small>  

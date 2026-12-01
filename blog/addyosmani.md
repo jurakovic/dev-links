@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/addyosmani.png) [Addy Osmani](https://addyosmani.com/blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Spent 14 years at Google, first leading developer experience for Chrome (DevTools, Lighthouse, Core Web Vitals), then as a Director in Google Cloud AI, before joining Anthropic to work on Claude Code. Created Yeoman and TodoMVC and wrote Learning JavaScript Design Patterns, Leading Effective Engineering Teams and Beyond Vibe Coding. Writes about agentic engineering: "software factories", code quality and agent files.</small>
+
 <small>2026-09-14 [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/)</small>  
 <small>2026-08-31 [Agentic Skill Decay](https://addyosmani.com/blog/agentic-skill-decay/)</small>  
 <small>2026-08-27 [Audit your Agent files](https://addyosmani.com/blog/audit-your-agent-files/)</small>  

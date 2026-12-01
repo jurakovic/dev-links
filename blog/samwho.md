@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) [samwho](https://samwho.dev/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Sam Rose, a developer educator who has worked at ngrok. Known for interactive visual essays (load balancing, hashing, memory allocation, Bloom filters, Turing machines, Big O), each of which takes months; has also written for ngrok's blog (prompt caching, quantization).</small>
+
 <small>2025-12-23 [2025](https://samwho.dev/2025/)</small>  
 <small>2025-08-23 [Big O](https://samwho.dev/big-o/)</small>  
 <small>2025-05-07 [Reservoir Sampling](https://samwho.dev/reservoir-sampling/)</small>  

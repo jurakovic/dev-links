@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [James Randall](https://www.jamesdrandall.com/posts/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Veteran developer who started on a BBC Micro, later an architect and CTO, and known in the Azure/.NET world for Function Monkey. Writes about AI-assisted development (Onus) and retro projects such as a 4X game and a BBC Micro emulator.</small>
+
 <small>2026-09-06 [Introducing Onus - The Code Is Generated, The Responsibility Is Still Mine](https://www.jamesdrandall.com/posts/introducing-onus-the-code-is-generated-the-responsibility-is-still-mine/)</small>  
 <small>2026-08-19 [Nobody Could Have Written the Ticket](https://www.jamesdrandall.com/posts/nobody-could-have-written-the-ticket/)</small>  
 <small>2026-08-18 [Someone Still Has to Sign It - and the Research Says They'll Stop Reading](https://www.jamesdrandall.com/posts/someone-still-has-to-sign-it/)</small>  

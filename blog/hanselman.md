@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) [Scott Hanselman](https://www.hanselman.com/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Has been VP and Member of Technical Staff at Microsoft and GitHub, and has blogged for more than 20 years. Hosts the Hanselminutes podcast, has hosted Azure Friday and, with Mark Russinovich, Scott and Mark Learn To, and helped open-source MS-DOS 4. Writes about .NET, Windows tooling, home networking and whether AI is killing the craft.</small>
+
 <small>2026-08-27 [Debugging my new network, when 10 Gigabit Ethernet Runs at 300 Megabits](https://www.hanselman.com/blog/debugging-my-new-network-when-10-gigabit-ethernet-runs-at-300-megabits)</small>  
 <small>2026-08-23 [Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel, and Surprising Performance Traps](https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps)</small>  
 <small>2026-02-09 [Is the craft dead?](https://www.hanselman.com/blog/is-the-craft-dead)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Wes McKinney](https://wesmckinney.com/archives) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Creator of pandas, co-creator of Apache Arrow and author of Python for Data Analysis. Founded Voltron Data and Ursa Labs, and has run Kenn Software (agent developer tools such as roborev and msgvault) while working as Principal Architect at Posit. Writes about Python data tools and agentic engineering ("The Mythical Agent-Month").</small>
+
 <small>2026-08-12 [How Kenn is doing Agentic Engineering](https://wesmckinney.com/blog/agentic-engineering-aug-2026/)</small>  
 <small>2026-08-09 [The Clanker Constitution](https://wesmckinney.com/blog/clanker-constitution/)</small>  
 <small>2026-02-17 [The Mythical Agent-Month](https://wesmckinney.com/blog/mythical-agent-month/)</small>  

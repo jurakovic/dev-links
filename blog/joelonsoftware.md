@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/joelonsoftware.png) [Joel Spolsky \| Joel on Software](https://www.joelonsoftware.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Co-founder of Fog Creek (FogBugz, Trello, Glitch) and of Stack Overflow, and author of "The Joel Test" and many classic 2000s essays. Later chaired HASH (a platform for modelling the world) and the Block Protocol.</small>
+
 <small>2022-12-19 [Progress on the Block Protocol](https://www.joelonsoftware.com/2022/12/19/progress-on-the-block-protocol/)</small>  
 <small>2022-01-27 [Making the web better. With blocks!](https://www.joelonsoftware.com/2022/01/27/making-the-web-better-with-blocks/)</small>  
 <small>2021-06-02 [Kinda a big announcement](https://www.joelonsoftware.com/2021/06/02/kinda-a-big-announcement/)</small>  

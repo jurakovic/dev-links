@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) [Neil Green \| Neil on Software (Podcast)](https://neilonsoftware.com/articles/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Articles and an uncensored podcast about the people side of software: dealing with difficult colleagues, the "Dev Types" profiles, hiring, management and crunch. The site has no bio.</small>
+
 <small>2023-12-22 [Fireside Stories #20: That time I was told I must have known someone to get a job.](https://neilonsoftware.com/2023/12/22/fireside-stories-20-that-time-i-was-told-i-must-have-known-someone-to-get-a-job/)</small>  
 <small>2023-12-22 [Why Work Hard at Work?](https://neilonsoftware.com/2023/12/22/why-work-hard-at-work/)</small>  
 <small>2023-09-29 [Blizzard and StarCraft 2](https://neilonsoftware.com/2023/09/29/blizzard-and-starcraft-2/)</small>  

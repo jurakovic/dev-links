@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/db-berater.png) [Uwe Ricken \| SQL Server Blog](https://www.db-berater.de/sql-server-blog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
+<small>Managing director of db Berater GmbH near Darmstadt, a company that works only on SQL Server. Microsoft Certified Master for SQL Server 2008 and Data Platform MVP. Writes in-depth posts on execution plans, statistics, locking, partitioning, and temp tables versus CTEs, and also runs workshops.</small>
+
 <small>2026-11-13 [Forced Parameterization and its Impact on Interleaved Execution](https://www.db-berater.de/2026/11/sql-server-forced-parameterization-vs-interleaved-execution/)</small>  
 <small>2026-11-12 [Why I Don’t Use Query Hints Before Understanding What the Optimizer Is Doing](https://www.db-berater.de/2026/11/optimize-for-unknown-and-interleaved-execution-an-unexpected-interaction/)</small>  
 <small>2026-11-06 [Table Variable Deferred Compilation Disabled! So Why Does SQL Server Still Recompile?](https://www.db-berater.de/2026/11/table-variable-deferred-compilation-disabled-so-why-does-sql-server-still-recompile/)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/developertoarchitect.png) [Mark Richards \| Software Developer To Software Architect](https://developertoarchitect.com/lessons/) [<kbd class="tag tag-architecture">Architecture</kbd>](../category/architecture/README.md)
 
+<small>Independent, hands-on software architect with more than 30 years' experience. Co-wrote Fundamentals of Software Architecture (2nd edition 2025) and Software Architecture: The Hard Parts with Neal Ford, and also Head First Software Architecture. The site is a series of short video lessons on software architecture, on topics such as transactional sagas, legacy migration and "architecture narratives".</small>
+
 <small>2026-10-16 [Lesson 225 - Architecture Narrative Act One (November 2, 2026)](http://www.developertoarchitect.com/lessons/lesson225.html)</small>  
 <small>2026-10-04 [Lesson 224 - Creating an Architecture Narrative (October 5, 2026)](http://www.developertoarchitect.com/lessons/lesson224.html)</small>  
 <small>2026-09-05 [Lesson 223 - Approaches For Legacy Migration (September 7, 2026)](http://www.developertoarchitect.com/lessons/lesson223.html)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) [Kevin Gosse \| minidump.net](https://minidump.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Microsoft MVP and co-author of Pro .NET Memory Management (2nd edition), who has worked on Datadog's .NET profiler and on ReSharper performance at JetBrains. Writes deep posts on .NET internals and debugging, such as the series "Writing a .NET Garbage Collector in C#".</small>
+
 <small>2026-09-29 [The hidden trap of fixed buffers in C#](https://minidump.net/the-hidden-trap-of-fixed-buffers-in-csharp/)</small>  
 <small>2026-06-30 [Writing a .NET Garbage Collector in C#  -  Part 10: Finalizers](https://minidump.net/writing-a-net-gc-in-c-part-10/)</small>  
 <small>2026-03-17 [Writing a .NET Garbage Collector in C#  -  Part 9: Frozen segments and new allocation strategy](https://minidump.net/writing-a-net-gc-in-c-part-9/)</small>  

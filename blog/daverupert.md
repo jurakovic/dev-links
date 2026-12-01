@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) [Dave Rupert](https://daverupert.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Has built web components at Microsoft, and co-hosts the ShopTalk podcast. Co-founded the agency Paravel (which made FitVids.js) and the startup Luro. Writes about HTML, CSS, web components and the web in general.</small>
+
 <small>2026-11-13 [Conventional Commit rules everything around me](https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/)</small>  
 <small>2026-11-06 [Pseudo-pseudo-classes for maximum interactive demos!](https://daverupert.com/2026/11/pseudo-pseudo-classes/)</small>  
 <small>2026-11-03 [Write mo'](https://daverupert.com/2026/11/write-mo/)</small>  

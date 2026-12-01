@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vadimkravcenko.png) [Vadim Kravcenko](https://vadimkravcenko.com/newsletter/#h-past-issues) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
+<small>Zurich-based engineer who has worked as a CTO, also part-time ("fractional"). Co-founded the agency mindnow, built the SEO tool SEOJuice, and wrote the Python tool pipreqs. Newsletter for developers moving into CTO and tech-lead roles (estimation, tech debt, careers).</small>
+
 <small>2024-07-09 [What I learned building a $1K MRR SaaS in 6 weeks](https://vadimkravcenko.com/shorts/building-1k-saas-in-6-weeks/)</small>  
 <small>2024-05-16 [Stand Out and Dare to Disagree](https://vadimkravcenko.com/shorts/stand-out-and-dare-to-disagree/)</small>  
 <small>2024-05-09 [I’m sorry](https://vadimkravcenko.com/shorts/building-a-tool-again/)</small>  

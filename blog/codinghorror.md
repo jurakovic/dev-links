@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/codinghorror.png) [Jeff Atwood \| Coding Horror](https://blog.codinghorror.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Co-founder of Stack Overflow and Discourse. Wrote about programming for many years; from 2025 the blog turned mostly to philanthropy, above all the Rural Guaranteed Minimum Income Initiative launched in February 2026.</small>
+
 <small>2026-10-28 [Suffering as a Feature](https://blog.codinghorror.com/suffering-as-a-feature/)</small>  
 <small>2026-09-25 [If we do not stop to help each other, what do we become?](https://blog.codinghorror.com/if-we-do-not-stop-to-help-each-other-what-do-we-become/)</small>  
 <small>2026-08-31 [You Can't "Vibe Code" Love](https://blog.codinghorror.com/you-cant-vibe-code-love/)</small>  

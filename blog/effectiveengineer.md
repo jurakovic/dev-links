@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/effectiveengineer.png) [Edmond Lau \| The Effective Engineer](https://www.effectiveengineer.com/blog) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
+<small>Author of The Effective Engineer; was an early engineer at Quip after working at Google, Ooyala and Quora. Later turned to coaching leaders in tech and to building Co·Awaken, a school about relationships.</small>
+
 <small>2026-06-05 [Relationships Are Systems — What Engineering Taught Me About Partnership](http://www.effectiveengineer.com/blog/engineering-and-partnership)</small>  
 <small>2020-03-24 [How to Stay Happy, Healthy, and Productive During a Pandemic](http://www.effectiveengineer.com/blog/stay-happy-healthy-productive-during-pandemic)</small>  
 <small>2020-03-19 [Help Me Celebrate My Five-Year Anniversary](http://www.effectiveengineer.com/blog/help-me-celebrate-my-five-year-anniversary)</small>  

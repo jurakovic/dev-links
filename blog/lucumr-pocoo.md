@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) [Armin Ronacher \| Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Creator of Flask, Jinja, Click and Werkzeug, and of the Rust libraries insta and MiniJinja. Spent about ten years at Sentry, then co-founded Earendil in 2025 (the company Mario Zechner joined). Writes about agentic coding, what AI does to programmers, Rust and open source.</small>
+
 <small>2026-11-29 [Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>  
 <small>2026-11-25 [Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/)</small>  
 <small>2026-11-09 [AI and Irontown](https://lucumr.pocoo.org/2026/11/9/irontown/)</small>  

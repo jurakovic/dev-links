@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/rickstrahl.png) [Rick Strahl](https://weblog.west-wind.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Founder of West Wind Technologies in Maui and creator of Markdown Monster, West Wind WebSurge and West Wind Web Connection; long-time Microsoft MVP. Long, practical posts drawn from real projects: quirks of hosting ASP.NET Core, Windows desktop apps, WebView2, and JavaScript and CSS basics.</small>
+
 <small>2026-10-02 [Back to Basics: CSS @container Filtering](https://weblog.west-wind.com/posts/2026/Oct/02/Back-to-Basics-CSS-container-Filtering)</small>  
 <small>2026-09-14 [Protecting File Access in the wwwroot Folder in ASP.NET](https://weblog.west-wind.com/posts/2026/Sep/14/Protecting-File-Access-in-the-wwwroot-Folder-in-ASPNET)</small>  
 <small>2026-09-01 [Back to Basics: JavaScript and Timezones](https://weblog.west-wind.com/posts/2026/Sep/01/JavaScript-and-Timezones)</small>  

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups",
+    "link": "https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups/",
+    "pubDate": "2026-12-01T13:55:41+00:00",
+    "date": "2026-12-01T13:55:41+00:00"
+  },
+  {
     "title": "Migrate a GitHub repository to GitHub Enterprise",
     "link": "https://damienbod.com/2026/11/11/migrate-github-repository-to-github-enterprise/",
     "pubDate": "2026-11-11T12:31:24+00:00",

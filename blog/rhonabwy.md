@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) [Joe Heck \| Rhonabwy](https://rhonabwy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Seattle engineer and manager; formerly CTO at SunLink, a director at Dell EMC and VP of Engineering at Nebula. Wrote Kubernetes for Developers and Using Combine, and has taken part in Swift's documentation (DocC) working group. Writes about Swift, DocC and agentic coding.</small>
+
 <small>2026-08-15 [Software Engineering fundamentals matter more than ever](https://rhonabwy.com/2026/08/15/software-engineering-fundamentals-matter-more-than-ever/)</small>  
 <small>2026-02-15 [Navigation Notes – Agentic coding](https://rhonabwy.com/2026/02/15/navigation-notes-agentic-coding/)</small>  
 <small>2026-02-08 [The best thing I ever made](https://rhonabwy.com/2026/02/08/the-best-thing-i-ever-made/)</small>  

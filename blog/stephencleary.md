@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) [Stephen Cleary](https://blog.stephencleary.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Go-to authority on async/await in .NET. Author of Concurrency in C# Cookbook and the Nito.AsyncEx library, Microsoft MVP and a prolific Stack Overflow answerer. Known for long series, such as the one on cancellation.</small>
+
 <small>2025-12-04 [Debug Dumps in Visual Studio](https://blog.stephencleary.com/2025/12/debug-dumps-in-visual-studio.html)</small>  
 <small>2024-12-03 [C# Advent: No one loves the .NET Core name anymore](https://blog.stephencleary.com/2024/12/netcore.html)</small>  
 <small>2024-10-10 [Cancellation, Part 6: Linking](https://blog.stephencleary.com/2024/10/cancellation-6-linking.html)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Aaron Brethorst](https://www.brethorsting.com/blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Has been Executive Director of the Open Transit Software Foundation, which runs OneBusAway, after volunteering as lead of its iPhone app. Writes about agentic AI (agent Skills, Claude Code) and engineering management.</small>
+
 <small>2026-11-04 [Prompting Is Programming](https://www.brethorsting.com/blog/2026/11/prompting-is-programming/)</small>  
 <small>2026-10-24 [We Are All in the C-Suite Now](https://www.brethorsting.com/blog/2026/10/we-are-all-in-the-c-suite-now/)</small>  
 <small>2026-08-01 [The Greenhouse and the Lens: Two Modes of Agentic AI Work](https://www.brethorsting.com/blog/2026/08/the-greenhouse-and-the-lens-two-modes-of-agentic-ai-work/)</small>  

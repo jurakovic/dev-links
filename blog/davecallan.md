@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) [Dave Callan](https://davecallan.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Irish .NET developer and Microsoft MVP, known for .NET tips on LinkedIn. The blog has short how-tos on EF Core, caching, Visual Studio and dev tunnels.</small>
+
 <small>2026-03-07 [Configuring Private Constructors and Setters with Entity Framework DB First flow](https://davecallan.com/configuring-private-constructors-and-setters-with-entity-framework-db-first-flow/)</small>  
 <small>2025-02-08 [Entity Framework Query Flow Explained—Step-by-Step with a Sequence Diagram](https://davecallan.com/entity-framework-query-flow-explained-with-sequence-diagram/)</small>  
 <small>2025-02-01 [.NET Caching: Can a One Second Cache Really Make a Difference?](https://davecallan.com/dotnet-caching-one-second-really-make-difference/)</small>  

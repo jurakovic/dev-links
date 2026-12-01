@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sizovs.png) [Eduards Sizovs](https://sizovs.net) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Latvian founder of the DevTernity conference who has also trained tech leads (Team Lead Masterclass). DevTernity was cancelled in late 2023 after reports that it had listed fake speaker profiles. Short essays on engineering culture, simplicity and careers.</small>
+
 <small>2023-03-12 [Choose boring tools](https://sizovs.net/boring/)</small>  
 <small>2022-12-22 [The safe box](https://sizovs.net/safe/)</small>  
 <small>2022-11-29 [How I ditched sprints (and regretted it)](https://sizovs.net/sprints/)</small>  

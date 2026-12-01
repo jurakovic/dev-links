@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nooneshappy.png) [No One's Happy](https://nooneshappy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Anonymous writer covering what technology, media and capitalism do to everyday life, explaining how the systems work. Has articles (one, for example, on Claude Max plan limits) and a short-form "log" with its own feed, /log.xml.</small>
+
 <small>2026-09-28 [Anthropic’s Claude Max Plans Are Misleading at Best](https://nooneshappy.com/article/anthropics-claude-max-plans-are-misleading-at-best/)</small>  
 <small>2026-08-16 [When the Shortage is the Strategy](https://nooneshappy.com/article/when-the-shortage-is-the-strategy/)</small>  
 <small>2026-07-21 [With AI, The Oddly Specific Survives](https://nooneshappy.com/article/with-ai-the-oddly-specific-survives/)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hillelwayne.png) [Hillel Wayne](https://www.hillelwayne.com/post/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Consultant and teacher of formal methods (TLA+, Alloy), author of Practical TLA+ and Logic for Programmers (in print from mid-2026), and writer of the Computer Things newsletter. Known for "The Crossover Project", interviews with people who worked in both traditional engineering and software. Writes about logic, specifications and programming history.</small>
+
 <small>2026-09-01 [A Crash Course in Predicate Logic](https://www.hillelwayne.com/post/predicate-logic/)</small>  
 <small>2026-07-29 [Logic for Programmers is Now Available](https://www.hillelwayne.com/post/lfp/)</small>  
 <small>2026-04-01 [Chicago vs New York Pizza is the Wrong Argument](https://www.hillelwayne.com/post/pizza/)</small>  

@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Salvatore Sanfilippo \| antirez](https://antirez.com) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
 
+<small>Creator of Redis and, earlier, the network tool hping. Left Redis in 2020 and returned in late 2024, adding vector sets and a new array type. Also built DwarfStar, a local LLM inference engine, largely with coding agents. Writes about programming with AI, Redis design and C, and has written a science-fiction novel (Wohpe).</small>
+
 <small>2026-07-28 [The real AI risk is inside the labs](http://antirez.com/news/172)</small>  
 <small>2026-07-25 [Being Linux Torvalds](http://antirez.com/news/171)</small>  
 <small>2026-07-22 [Not just development, distribution of software may change as well](http://antirez.com/news/170)</small>  

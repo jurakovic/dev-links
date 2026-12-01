@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/jimmybogard.png) [Jimmy Bogard](https://www.jimmybogard.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Creator of AutoMapper and MediatR, advocate of Vertical Slice Architecture, and long-time consultant (formerly chief architect at Headspring). Both libraries became commercial in 2025 under Lucky Penny Software. Writes about Vertical Slice Architecture, and about AutoMapper and MediatR releases and licensing.</small>
+
 <small>2026-11-12 [AutoMapper 17.0 and MediatR 15.0 Released](https://www.jimmybogard.com/automapper-17-0-and-mediatr-15-0-released/)</small>  
 <small>2026-11-05 [AutoMapper 16.3.0 and 15.1.4 Released with Security Fixes](https://www.jimmybogard.com/automapper-16-3-0-and-15-1-4-released-with-security-fixes/)</small>  
 <small>2026-07-23 [Vertical Slice Architecture Webinar](https://www.jimmybogard.com/vertical-slice-architecture-webinar/)</small>  

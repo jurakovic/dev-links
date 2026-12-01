@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [David Crawshaw](https://crawshaw.io) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Co-founder of Tailscale and former member of Google's Go team. In 2026 started another company, exe.dev, to build a cloud. Writes about Go, SQLite and networking, and about programming with LLMs and agents.</small>
+
 <small>2026-05-07 [The agent principal-agent problem](https://crawshaw.io/blog/agent-principal-agent)</small>  
 <small>2026-04-22 [I am building a cloud](https://crawshaw.io/blog/building-a-cloud)</small>  
 <small>2026-02-08 [Eight more months of agents](https://crawshaw.io/blog/eight-more-months-of-agents)</small>  

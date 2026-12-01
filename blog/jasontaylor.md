@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/jasontaylor.png) [Jason Taylor](https://jasontaylor.dev) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Microsoft MVP and solutions architect focused on .NET and Azure. Created the Clean Architecture Solution Template.</small>
+
 <small>2026-11-17 [Clean Architecture Template 11.0.0: .NET 10 and .NET 11 Side by Side](https://jasontaylor.dev/clean-architecture-template-11-0-0-net-10-and-net-11-side-by-side/)</small>  
 <small>2026-03-23 [Clean Architecture Template 10.8.0 Released](https://jasontaylor.dev/clean-architecture-template-10-8-0-released/)</small>  
 <small>2022-11-11 [Rebuilding My Windows Development Environment](https://jasontaylor.dev/rebuilding-my-windows-development-environment/)</small>  

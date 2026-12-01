@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Martin Kleppmann](https://martin.kleppmann.com/archive.html) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
 
+<small>Author of Designing Data-Intensive Applications (the 2nd edition came out in 2026), who has been an Associate Professor at Cambridge. One of the people behind Automerge and local-first software; co-founded Rapportive, which LinkedIn bought. Writes about distributed systems, cryptography and formal verification.</small>
+
 <small>2026-10-07 [Announcing the Centre for Cryptographic Trust Infrastructure (CCTI)](http://martin.kleppmann.com/2026/10/07/centre-for-cryptographic-trust-infrastructure.html)</small>  
 <small>2025-12-08 [Prediction: AI will make formal verification go mainstream](http://martin.kleppmann.com/2025/12/08/ai-formal-verification.html)</small>  
 <small>2024-07-05 [Pudding: user discovery for anonymity networks](http://martin.kleppmann.com/2024/07/05/pudding-user-discovery-anonymity-networks.html)</small>  

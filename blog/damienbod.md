@@ -6,6 +6,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) [Damien Bowden \| Software Engineering](https://damienbod.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Switzerland-based Microsoft MVP specialising in application security and identity: OpenID Connect, OAuth, Entra ID, passkeys and the backend-for-frontend (BFF) pattern. Contributes to angular-auth-oidc-client and runs security workshops. Posts are detailed code walkthroughs, such as BFF with Aspire and SAML with Duende.</small>
+
+<small>2026-12-01 [Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups](https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups/)</small>  
 <small>2026-11-11 [Migrate a GitHub repository to GitHub Enterprise](https://damienbod.com/2026/11/11/migrate-github-repository-to-github-enterprise/)</small>  
 <small>2026-11-02 [Use Open.IdentityServer for OpenID Connect in an Aspire setup](https://damienbod.com/2026/11/02/use-open-identityserver-for-openid-connect-in-an-aspire-setup/)</small>  
 <small>2026-10-12 [Use multiple schemes in an ASP.NET Core Web application](https://damienbod.com/2026/10/12/use-multiple-schemes-in-an-asp-net-core-web-application/)</small>  

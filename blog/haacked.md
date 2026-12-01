@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/haacked.png) [Phil Haack \| You've Been Haacked](https://haacked.com/archives/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Former Microsoft program manager for ASP.NET MVC and NuGet, then worked at GitHub (GitHub Desktop) and founded A Serious Business, maker of the Abbot Slack bot. Joined PostHog in January 2025. Writes about git tools (the author's own tree-me and Spelungit), using PostHog from .NET, and careers.</small>
+
 <small>2026-07-20 [Sign Commits from Anywhere Without Your Keys Going Anywhere](https://haacked.com/archive/2026/07/20/remote-commit-signing/)</small>  
 <small>2026-03-25 [Resolve Merge Conflicts the Easy Way](https://haacked.com/archive/2026/03/25/resolve-merge-conflicts/)</small>  
 <small>2026-01-06 [One Year at PostHog](https://haacked.com/archive/2026/01/06/one-year-at-posthog/)</small>  

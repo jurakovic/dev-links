@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Mario Zechner](https://mariozechner.at) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
+<small>Austrian developer, creator of libGDX, the cross-platform game framework, and long involved in the Spine animation tool. Built the minimal "pi" coding agent, and in April 2026 joined Earendil, Armin Ronacher's company, taking pi along. Writes about coding agents and MCP versus command-line tools, and earlier about a grocery-price tracker that Wired covered.</small>
+
 <small>2026-05-30 [How to build a shitty robot](https://mariozechner.at/posts/2026-05-30-shitty-robot)</small>  
 <small>2026-04-08 [I've sold out](https://mariozechner.at/posts/2026-04-08-ive-sold-out)</small>  
 <small>2026-03-25 [Thoughts on slowing the fuck down](https://mariozechner.at/posts/2026-03-25-thoughts-on-slowing-the-fuck-down)</small>  

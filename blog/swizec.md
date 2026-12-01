@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) [Swizec Teller](https://swizec.com/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>Slovenian-born engineer based in San Francisco, formerly a tech lead at the health startup Tia. Author of Serverless Handbook, Senior Mindset and Scaling Fast, with a long-running newsletter. Writes about engineering in fast-growing startups, and about AI in teams: auto-merging PRs, code review load, and code becoming cheap.</small>
+
 <small>2026-11-25 [Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>  
 <small>2026-11-14 [Software has no value](https://swizec.com/blog/software-has-no-value)</small>  
 <small>2026-11-07 [How do we auto-approve and merge 60% of PRs?](https://swizec.com/blog/how-do-we-auto-approve-and-merge-60p-of-prs)</small>  

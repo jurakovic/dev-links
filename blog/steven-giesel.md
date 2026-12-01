@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) [Steven Giesel](https://steven-giesel.com/archive) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>Switzerland-based .NET developer and Microsoft MVP. Maintains bUnit and wrote IfItQuacks, a duck-typing library for C#. Short posts on new C# and .NET features, Blazor, and the occasional rant.</small>
+
 <small>2026-12-01 [A personal note: Carton, moving old CMS websites to Umbraco on .NET](https://steven-giesel.com/blogPost/84df31ff-f7a7-4d8e-9480-e3ab6fa5bd66)</small>  
 <small>2026-11-27 [Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>  
 <small>2026-11-10 [NCronJob - It got a dashboard and v5](https://steven-giesel.com/blogPost/ce7d36fb-3174-4d33-95e0-4a36cd2e6daf)</small>  
