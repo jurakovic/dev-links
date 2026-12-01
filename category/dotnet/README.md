@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-01 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Release annotations in Application Insights](https://bartwullems.blogspot.com/2026/12/release-annotations-in-application.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-01 [steven-giesel](../../blog/steven-giesel.md)</small>  
+<small>[A personal note: Carton, moving old CMS websites to Umbraco on .NET](https://steven-giesel.com/blogPost/84df31ff-f7a7-4d8e-9480-e3ab6fa5bd66)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-12-01 [ardalis](../../blog/ardalis.md)</small>  
+<small>[10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-30 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews](https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx)</small>
 
@@ -45,9 +54,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-11-24 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Invariant culture string interpolation with \[InterpolatedStringHandler\]](https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-24 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Bending Aspire to your will - Reset your application state with one command](https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-reset-your.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-23 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Run local models in your .NET apps with Llama on Windows](https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/)</small>
@@ -115,9 +121,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-10-28 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Goldfish in Claude](https://steven-giesel.com/blogPost/3a583eb3-fd7a-47f0-a45c-1818f6a33b0d)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-10-26 [steven-giesel](../../blog/steven-giesel.md)</small>  
-<small>[Primary constructors are more than syntactic sugar](https://steven-giesel.com/blogPost/a3c741d3-f261-4bda-8da6-bffbbbd7aa5a)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-10-20 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[An introduction to Compact Binary Object Representation (CBOR) in .NET](https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/)</small>
 
@@ -165,9 +168,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-08-23 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel, and Surprising Performance Traps](https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-08-19 [ardalis](../../blog/ardalis.md)</small>  
-<small>[How to Set Up T3 Code and Tailscale on Windows and Phone](https://ardalis.com/how-to-set-up-t3-code-and-tailscale-on-windows-and-phone/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) <small>2026-08-17 [damienbod](../../blog/damienbod.md)</small>  
 <small>[Use Aspire to implement and deploy the BFF security architecture](https://damienbod.com/2026/08/17/use-aspire-to-implement-and-deploy-the-bff-security-architecture/)</small>

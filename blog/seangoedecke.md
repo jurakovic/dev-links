@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) [Sean Goedecke](https://www.seangoedecke.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
+<small>2026-12-01 [You have to be disagreeable to use AI well](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)</small>  
 <small>2026-11-29 [Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/)</small>  
 <small>2026-11-27 [Who gets to decide if something is written by AI?](https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/)</small>  
 <small>2026-11-23 [Notes on OpenAI's perplexity reveal](https://seangoedecke.com/notes-on-openais-perplexity-reveal/)</small>  

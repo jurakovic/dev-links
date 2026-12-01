@@ -1,5 +1,11 @@
 [
   {
+    "title": "10 Techniques to Improve Your Domain Models",
+    "link": "https://ardalis.com/10-techniques-to-improve-your-domain-models/",
+    "pubDate": "2026-12-01T05:05:00+00:00",
+    "date": "2026-12-01T05:05:00+00:00"
+  },
+  {
     "title": "Developer Docs Deserve Their Own Folder",
     "link": "https://ardalis.com/developer-docs-deserve-their-own-folder/",
     "pubDate": "2026-11-24T16:29:09+00:00",
@@ -292,11 +298,5 @@
     "link": "https://ardalis.com/log-request-headers-middleware/",
     "pubDate": "2024-01-31T00:00:00+00:00",
     "date": "2024-01-31T00:00:00+00:00"
-  },
-  {
-    "title": "2023 Year in Review",
-    "link": "https://ardalis.com/2023-year-in-review/",
-    "pubDate": "2024-01-23T00:00:00+00:00",
-    "date": "2024-01-23T00:00:00+00:00"
   }
 ]

@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) [Steve Smith \| Ardalis](https://ardalis.com/blog) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-01 [10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>  
 <small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/developer-docs-deserve-their-own-folder/)</small>  
 <small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/keep-developer-docs-separate-in-devdocs/)</small>  
 <small>2026-11-16 [Clean Architecture with .NET - My New Book with Casey Crouse](https://ardalis.com/clean-architecture-with-dotnet-book/)</small>  
@@ -55,6 +56,5 @@
 <small>2024-02-11 [Hello, Redis - Getting Started with Redis and dotnet 8](https://ardalis.com/hello-redis-getting-started-with-redis-dotnet/)</small>  
 <small>2024-02-01 [Solved! Visual Studio.http File Not Sending Authorization Header](https://ardalis.com/http-file-not-sending-auth-header/)</small>  
 <small>2024-01-31 [Log Request Headers Middleware for ASP.NET Core](https://ardalis.com/log-request-headers-middleware/)</small>  
-<small>2024-01-23 [2023 Year in Review](https://ardalis.com/2023-year-in-review/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) [Bart Wullems \| The Art of Simplicity](https://bartwullems.blogspot.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-01 [Release annotations in Application Insights](https://bartwullems.blogspot.com/2026/12/release-annotations-in-application.html)</small>  
 <small>2026-11-30 [The fight your team is avoiding is the one that will define it](https://bartwullems.blogspot.com/2026/11/the-fight-your-team-is-avoiding-is-one.html)</small>  
 <small>2026-11-26 [Delay new NuGet package versions with minimum package publish age](https://bartwullems.blogspot.com/2026/11/delay-new-nuget-package-versions-with.html)</small>  
 <small>2026-11-26 [Bending Aspire to your will - Build a custom resource (Part 2)](https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-build_0744808552.html)</small>  

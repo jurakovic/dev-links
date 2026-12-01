@@ -1,5 +1,11 @@
 [
   {
+    "title": "How can you trust your code when you didn’t write it?",
+    "link": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+    "pubDate": "2026-12-01T08:40:00+00:00",
+    "date": "2026-12-01T08:40:00+00:00"
+  },
+  {
     "title": "Sandboxes, secure inference, and keeping agents from going rogue",
     "link": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/",
     "pubDate": "2026-11-27T08:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/07/implementing-a-modular-master-agent-telemetry-and-diagnostic-framework-in-python-prime-sentinel-command-psc/",
     "pubDate": "2026-10-07T20:03:47+00:00",
     "date": "2026-10-07T20:03:47+00:00"
-  },
-  {
-    "title": "“Impossible to Hide Secret …”: Uncovering Security and Privacy Issues in LLM-Native IDEs",
-    "link": "https://stackoverflow.blog/2026/10/06/impossible-to-hide-secret-uncovering-security-and-privacy-issues-in-llm-native-ides/",
-    "pubDate": "2026-10-06T20:04:14+00:00",
-    "date": "2026-10-06T20:04:14+00:00"
   }
 ]
