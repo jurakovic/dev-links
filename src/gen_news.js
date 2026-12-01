@@ -167,7 +167,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     const blog = blogMap[id];
     const base = bases(1);
     // Header: icon, "author | title" (either one alone if the other is empty) linked to the blog, category tag,
-    // followed by the blog's description, if it has one, as a paragraph.
+    // followed by the blog's description, if it has one, as a paragraph in <small>, the size of the post lines.
     // A blog no longer in blogs.json gets the blank icon and its id, unlinked, and no description.
     let header = `![icon](${base.favicon}${iconMap[id] || 'blank'}.png) `;
     if (blog) {
@@ -179,7 +179,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
         header += id;
     }
     let page = `\n${breadcrumb(base, `[*dev-news*](../README.md) / ***${id}***`)}\n* * *\n\n${header}\n\n`;
-    if (blog && blog.description) page += `${escTitle(blog.description)}\n\n`;
+    if (blog && blog.description) page += `<small>${escTitle(blog.description)}</small>\n\n`;
     for (const post of posts) {
         page += `<small>${formatDate(post.date)} [${escTitle(post.title)}](${post.link})</small>  \n`;
     }
