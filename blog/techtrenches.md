@@ -8,6 +8,7 @@
 
 <small>Kyiv-based tech lead who has run engineering teams for more than ten years, including at NineTwoThree. Analysis of AI companies, security incidents, policy and geopolitics, focused on the gap between what AI companies claim and what happens in production.</small>
 
+<small>2026-12-01 [Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>  
 <small>2026-11-26 [Nobody Read the Thread](https://techtrenches.dev/p/nobody-read-the-thread)</small>  
 <small>2026-11-19 [22 Cents on the Dollar](https://techtrenches.dev/p/22-cents-on-the-dollar)</small>  
 <small>2026-11-12 [Everyone Hates AI. Half of Them Use It.](https://techtrenches.dev/p/everyone-hates-ai-half-of-them-use)</small>  

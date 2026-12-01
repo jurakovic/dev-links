@@ -1,5 +1,23 @@
 [
   {
+    "title": "datasette 1.0a45",
+    "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+    "pubDate": "2026-12-01T00:04:32+00:00",
+    "date": "2026-12-01T23:01:24+00:00"
+  },
+  {
+    "title": "ty 1.0",
+    "link": "https://simonwillison.net/2026/Dec/1/ty/",
+    "pubDate": "2026-12-01T21:53:09+00:00",
+    "date": "2026-12-01T21:53:09+00:00"
+  },
+  {
+    "title": "AT Protocol: The Spaces Public Beta is Now Live",
+    "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "pubDate": "2026-12-01T20:48:54+00:00",
+    "date": "2026-12-01T20:48:54+00:00"
+  },
+  {
     "title": "Quoting Josh Dunsterville",
     "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
     "pubDate": "2026-12-01T16:10:18+00:00",
@@ -24,7 +42,7 @@
     "date": "2026-11-30T05:01:28+00:00"
   },
   {
-    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
     "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
     "pubDate": "2026-11-29T23:58:09+00:00",
     "date": "2026-11-29T23:58:09+00:00"
@@ -280,23 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/14/datasette-vega/",
     "pubDate": "2026-11-14T17:09:09+00:00",
     "date": "2026-11-14T17:09:09+00:00"
-  },
-  {
-    "title": "datasette-cluster-map 0.19",
-    "link": "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/",
-    "pubDate": "2026-11-13T23:02:45+00:00",
-    "date": "2026-11-13T23:02:45+00:00"
-  },
-  {
-    "title": "datasette-leaflet 0.3",
-    "link": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/",
-    "pubDate": "2026-11-13T22:30:54+00:00",
-    "date": "2026-11-13T22:30:54+00:00"
-  },
-  {
-    "title": "llm-gemini 0.37",
-    "link": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-    "pubDate": "2026-11-12T22:55:19+00:00",
-    "date": "2026-11-12T22:55:19+00:00"
   }
 ]

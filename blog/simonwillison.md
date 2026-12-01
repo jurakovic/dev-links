@@ -8,11 +8,14 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-01 [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)</small>  
+<small>2026-12-01 [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)</small>  
+<small>2026-12-01 [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)</small>  
 <small>2026-12-01 [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)</small>  
 <small>2026-11-30 [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)</small>  
 <small>2026-11-30 [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>  
 <small>2026-11-30 [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>  
-<small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
+<small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
 <small>2026-11-29 [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)</small>  
 <small>2026-11-28 [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)</small>  
 <small>2026-11-28 [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-11-15 [datasette-agent 0.6a0](https://simonwillison.net/2026/Nov/15/datasette-agent/)</small>  
 <small>2026-11-14 [datasette-llm 0.1a11](https://simonwillison.net/2026/Nov/14/datasette-llm/)</small>  
 <small>2026-11-14 [datasette-vega 0.7](https://simonwillison.net/2026/Nov/14/datasette-vega/)</small>  
-<small>2026-11-13 [datasette-cluster-map 0.19](https://simonwillison.net/2026/Nov/13/datasette-cluster-map/)</small>  
-<small>2026-11-13 [datasette-leaflet 0.3](https://simonwillison.net/2026/Nov/13/datasette-leaflet/)</small>  
-<small>2026-11-12 [llm-gemini 0.37](https://simonwillison.net/2026/Nov/12/llm-gemini/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
