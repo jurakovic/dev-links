@@ -27,6 +27,7 @@
 <small>2026-11-24 [datasette-agent 0.7a1](https://simonwillison.net/2026/Nov/24/datasette-agent/)</small>  
 <small>2026-11-23 [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54/)</small>  
 <small>2026-11-23 [Ladybird's first alpha release](https://simonwillison.net/2026/Nov/23/ladybird/)</small>  
+<small>2026-11-23 [llm-glm 0.1](https://simonwillison.net/2026/Nov/23/llm-glm/)</small>  
 <small>2026-11-23 [Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)</small>  
 <small>2026-11-21 [Muru](https://simonwillison.net/2026/Nov/21/muru/)</small>  
 <small>2026-11-21 [llm-gemini 0.38.1](https://simonwillison.net/2026/Nov/20/llm-gemini/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-12 [llm-gemini 0.37](https://simonwillison.net/2026/Nov/12/llm-gemini/)</small>  
 <small>2026-11-11 [Gemini Decisions API](https://simonwillison.net/2026/Nov/11/gemini-decisions-api/)</small>  
 <small>2026-11-11 [aws-emulator](https://simonwillison.net/2026/Nov/11/aws-emulator/)</small>  
-<small>2026-11-11 [Browse tools.simonwillison.net by tag](https://simonwillison.net/2026/Nov/11/tools-tags/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

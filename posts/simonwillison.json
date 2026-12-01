@@ -126,6 +126,12 @@
     "date": "2026-11-23T21:46:35+00:00"
   },
   {
+    "title": "llm-glm 0.1",
+    "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+    "pubDate": "2026-11-23T20:19:15+00:00",
+    "date": "2026-11-23T20:19:15+00:00"
+  },
+  {
     "title": "Select Styling Specimens",
     "link": "https://simonwillison.net/2026/Nov/22/select-styling/",
     "pubDate": "2026-11-22T19:45:06+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
     "pubDate": "2026-11-11T21:18:30+00:00",
     "date": "2026-11-11T21:18:30+00:00"
-  },
-  {
-    "title": "Browse tools.simonwillison.net by tag",
-    "link": "https://simonwillison.net/2026/Nov/11/tools-tags/",
-    "pubDate": "2026-11-11T18:42:50+00:00",
-    "date": "2026-11-11T18:42:50+00:00"
   }
 ]
