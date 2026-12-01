@@ -96,8 +96,8 @@ function formatDate(date) {
     return isNaN(yyyy) ? date : `${yyyy}-${mm}-${dd}`;
 }
 
-// Markdown escape for titles (minimal); `|` keeps kramdown from reading a line holding one as a table row on
-// the site, curly braces keep Liquid from interpreting {{ }} / {% %} there
+// Markdown escape for titles and descriptions (minimal); `|` keeps kramdown from reading a line holding one as a
+// table row on the site, curly braces keep Liquid from interpreting {{ }} / {% %} there
 const escTitle = s => s
     .replace(/([*_`\[\]|])/g, '\\$1')
     .replace(/</g, '&lt;')
@@ -166,8 +166,9 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     if (posts.length === 0) continue;
     const blog = blogMap[id];
     const base = bases(1);
-    // Header: icon, "author | title" (either one alone if the other is empty) linked to the blog, category tag.
-    // A blog no longer in blogs.json gets the blank icon and its id, unlinked.
+    // Header: icon, "author | title" (either one alone if the other is empty) linked to the blog, category tag,
+    // followed by the blog's description, if it has one, as a paragraph in <small>, the size of the post lines.
+    // A blog no longer in blogs.json gets the blank icon and its id, unlinked, and no description.
     let header = `![icon](${base.favicon}${iconMap[id] || 'blank'}.png) `;
     if (blog) {
         const name = escTitle([blog.author, blog.title].filter(Boolean).join(' | ') || id);
@@ -178,6 +179,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
         header += id;
     }
     let page = `\n${breadcrumb(base, `[*dev-news*](../README.md) / ***${id}***`)}\n* * *\n\n${header}\n\n`;
+    if (blog && blog.description) page += `<small>${escTitle(blog.description)}</small>\n\n`;
     for (const post of posts) {
         page += `<small>${formatDate(post.date)} [${escTitle(post.title)}](${post.link})</small>  \n`;
     }

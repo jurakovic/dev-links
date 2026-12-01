@@ -140,7 +140,7 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `id`          | all scripts                                | Unique key. Name of `posts/<id>.json` and `blog/<id>.md`, the placeholder `<div id>`, and the feed name shown on dev-news. |
 | `author`      | update_readme.js, gen_opml.js, gen_news.js | Shown before the title. Can be empty. |
 | `title`       | update_readme.js, gen_opml.js, gen_news.js | Can be empty. |
-| `description` | none                                       | Notes about the blog. Not rendered anywhere. |
+| `description` | gen_news.js                                | A short bio of the author, or a note on the blog, written to stay true over time (see [Add a blog](#add-a-blog)). Shown on its blog page, below the header, in small print. Can be empty. |
 | `url`         | update_readme.js, gen_opml.js, gen_news.js | Main link. |
 | `feed`        | update_posts.sh, update_readme.js, render_posts.js, gen_opml.js | RSS or Atom URL. Empty: no posts are fetched and the blog gets no Latest Posts list. |
 | `extras`      | update_readme.js                           | More URLs, one line each. |
@@ -414,7 +414,7 @@ Generates the news page, the category pages and the blog pages into its output f
    2. Each post as two lines: favicon, date (`YYYY-MM-DD`), blog ID and category tag, then the title linked to the post. The blog ID links to its blog page, `blog/<id>.md`, and the tag to its category page, `category/<slug>/README.md`. In titles, the Markdown characters `*`, `_`, `` ` ``, `[`, `]` and `|` are escaped (`|` for the blog page header, step 5, which kramdown would otherwise read as a table row on the site), `<` and `>` become entities, and `{` and `}` become `&#123;` and `&#125;`, so Liquid doesn't read template tags in titles on the site.
    3. An "↑ Top" link.
 4. Deletes `category/` and writes `category/<slug>/README.md` for every category with posts: the 100 newest posts of its blogs, in the same form but without the tag, under a breadcrumb that also links back to the news page (`../../README.md`). Deleting first means a renamed or emptied category leaves no stale page. Posts whose blog has no known category are on no category page.
-5. Deletes `blog/` and writes `blog/<id>.md` for every posts file with posts: a breadcrumb that also links back to the news page (`../README.md`), a header with the blog's icon, `author | title` (either one alone if the other is empty), escaped like the titles and linked to its `url`, and its category tag, then every stored post as one line, newest first: date and title linked to the post. A blog no longer in `blogs.json` gets the blank icon and its ID, unlinked. Deleting first means a removed posts file leaves no stale page.
+5. Deletes `blog/` and writes `blog/<id>.md` for every posts file with posts: a breadcrumb that also links back to the news page (`../README.md`), a header with the blog's icon, `author | title` (either one alone if the other is empty), escaped like the titles and linked to its `url`, and its category tag, then the blog's `description`, if it has one, as a paragraph in `<small>` (the size of the post lines), escaped like the titles, then every stored post as one line, newest first: date and title linked to the post. A blog no longer in `blogs.json` gets the blank icon and its ID, unlinked, and no description. Deleting first means a removed posts file leaves no stale page.
 
 Links to master content (the breadcrumbs' dev-links and dev-blogs, and favicons) go through `bases(depth)`, where `depth` is the page's folder depth below the output folder: 0 for the news page, 1 for a blog page, 2 for a category page. It returns a page base and a favicon base:
 
@@ -514,7 +514,7 @@ Rewrites `blogs.json` with every entry's fields in the standard order and `selec
 ### Add a blog
 
 1. `node src/add_blog.js <url> <feed> [github] [author] [category]`
-2. In `blogs.json`, fix the new entry: title, author, description, category, `selected`. Move it to where it should appear in its section.
+2. In `blogs.json`, fix the new entry: title, author, description, category, `selected`. The description shows on the blog's dev-news blog page, below its header. Write it so it stays true without upkeep: what the author is known for, has made and writes about, and past events with their year ("joined X in 2025"), but not how often they post, their latest or recent posts, a current job, or counts that grow. Move the entry to where it should appear in its section.
 3. Check `favicons/<id>.png`. Use `blank` as the icon if there is none.
 4. `node src/update_readme.js --all`
 5. `node src/gen_opml.js`
@@ -601,7 +601,6 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 - `curl -k` in `update_posts.sh` ignores certificate errors on every feed.
 - Posts of a removed blog stay on dev-news until its `posts/<id>.json` is deleted there.
 - `selected` has no effect on `tech-companies` blogs: `README.md` has no section for them.
-- `description` in `blogs.json` isn't rendered anywhere.
 - `transform_blogs.js` sets `selected: true` on every blog.
 - `add_blog.js` downloads the favicon before checking for a duplicate ID, so it overwrites the existing icon.
 - `gen_news.js` defines `TEMPLATE_FILE` (`README.template`) but doesn't use it.
@@ -620,3 +619,4 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 | May 2026 | dev-tools added to the Pages deploy (#34, #35); update schedule moved to cron-job.org. |
 | Oct 2026 | Category tags on dev-news (#37); Latest Posts lists rendered at build time instead of fetched in the browser; fix for midnight dates with a non-UTC offset. |
 | Nov 2026 | Lagged posts moved to the top with their own `date`; `pubDate` stored normalized; scripts moved to `src/` (#39); the Pages build generates the news page itself, and both workflows pick the pipeline, content and data branches separately; dev-news category pages, linked from the tags; up to 50 posts stored per blog, with a blog page listing them, linked from dev-news and the Latest Posts lists. |
+| Dec 2026 | Author bios on the blog pages. |
