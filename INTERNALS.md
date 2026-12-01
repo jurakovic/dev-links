@@ -140,7 +140,7 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `id`          | all scripts                                | Unique key. Name of `posts/<id>.json` and `blog/<id>.md`, the placeholder `<div id>`, and the feed name shown on dev-news. |
 | `author`      | update_readme.js, gen_opml.js, gen_news.js | Shown before the title. Can be empty. |
 | `title`       | update_readme.js, gen_opml.js, gen_news.js | Can be empty. |
-| `description` | gen_news.js                                | A short bio of the author, or a note on the blog. Shown on its blog page, below the header, in small print. Can be empty. |
+| `description` | gen_news.js                                | A short bio of the author, or a note on the blog, written to stay true over time (see [Add a blog](#add-a-blog)). Shown on its blog page, below the header, in small print. Can be empty. |
 | `url`         | update_readme.js, gen_opml.js, gen_news.js | Main link. |
 | `feed`        | update_posts.sh, update_readme.js, render_posts.js, gen_opml.js | RSS or Atom URL. Empty: no posts are fetched and the blog gets no Latest Posts list. |
 | `extras`      | update_readme.js                           | More URLs, one line each. |
@@ -514,7 +514,7 @@ Rewrites `blogs.json` with every entry's fields in the standard order and `selec
 ### Add a blog
 
 1. `node src/add_blog.js <url> <feed> [github] [author] [category]`
-2. In `blogs.json`, fix the new entry: title, author, description, category, `selected`. The description shows on the blog's dev-news blog page, below its header. Move the entry to where it should appear in its section.
+2. In `blogs.json`, fix the new entry: title, author, description, category, `selected`. The description shows on the blog's dev-news blog page, below its header. Write it so it stays true without upkeep: what the author is known for, has made and writes about, and past events with their year ("joined X in 2025"), but not how often they post, their latest or recent posts, a current job, or counts that grow. Move the entry to where it should appear in its section.
 3. Check `favicons/<id>.png`. Use `blank` as the icon if there is none.
 4. `node src/update_readme.js --all`
 5. `node src/gen_opml.js`
