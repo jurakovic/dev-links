@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-02 [visualstudio](../../blog/visualstudio.md)</small>  
+<small>[Customize Visual Studio with our latest settings updates!](https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-02 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Sending GitHub Copilot telemetry to Application Insights](https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html)</small>
 
@@ -90,9 +93,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-11-16 [ardalis](../../blog/ardalis.md)</small>  
 <small>[Clean Architecture with .NET - My New Book with Casey Crouse](https://ardalis.com/clean-architecture-with-dotnet-book/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-12 [visualstudio](../../blog/visualstudio.md)</small>  
-<small>[Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion](https://devblogs.microsoft.com/visualstudio/build-better-applications-with-bold-bi-a-visual-studio-subscriber-benefit-from-syncfusion/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/jimmybogard.png) <small>2026-11-12 [jimmybogard](../../blog/jimmybogard.md)</small>  
 <small>[AutoMapper 17.0 and MediatR 15.0 Released](https://www.jimmybogard.com/automapper-17-0-and-mediatr-15-0-released/)</small>

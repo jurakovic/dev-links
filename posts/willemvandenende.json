@@ -1,5 +1,11 @@
 [
   {
+    "title": "How to use Mosh to connect to several VMs on one bare metal server",
+    "link": "http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server",
+    "pubDate": "2026-12-02T00:00:00+00:00",
+    "date": "2026-12-02T17:01:34+00:00"
+  },
+  {
     "title": "Sanitising an existing git repository before publishing",
     "link": "http://willemvandenende.com/blog/engineering/sanitising-an-existing-git-repository-before-publishing",
     "pubDate": "2026-11-27T00:00:00+00:00",

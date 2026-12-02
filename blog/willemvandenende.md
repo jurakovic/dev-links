@@ -8,6 +8,7 @@
 
 <small>Partner at QWAN and an early Dutch Extreme Programming (XP) and test-driven development (TDD) coach. Writes about agentic engineering, small homemade evals and building with open-weights models. Also wrote "Firehose", the engine the blog runs on.</small>
 
+<small>2026-12-02 [How to use Mosh to connect to several VMs on one bare metal server](http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server)</small>  
 <small>2026-11-27 [Sanitising an existing git repository before publishing](http://willemvandenende.com/blog/engineering/sanitising-an-existing-git-repository-before-publishing)</small>  
 <small>2026-11-19 [I just made a habit of talking to my notes](http://willemvandenende.com/blog/engineering/i-just-made-a-habit-of-talking-to-my-notes)</small>  
 <small>2026-11-06 [Is Planned Obsolescence in Electronic Music Hardware going the way of the Dodo?](http://willemvandenende.com/blog/engineering/is-planned-obsolescence-in-electronic-music-hardware-going-the-way-of-the-dodo)</small>  
