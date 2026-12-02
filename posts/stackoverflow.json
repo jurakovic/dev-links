@@ -1,5 +1,11 @@
 [
   {
+    "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+    "link": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+    "pubDate": "2026-12-02T05:40:00+00:00",
+    "date": "2026-12-02T05:40:00+00:00"
+  },
+  {
     "title": "How can you trust your code when you didn’t write it?",
     "link": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
     "pubDate": "2026-12-01T08:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/07/part-6-an-operating-system-for-coding-agents-the-disciplined-build/",
     "pubDate": "2026-10-07T20:09:22+00:00",
     "date": "2026-10-07T20:09:22+00:00"
-  },
-  {
-    "title": "Implementing a Modular Master-Agent Telemetry & Diagnostic Framework in Python: Prime-Sentinel Command (PSC)",
-    "link": "https://stackoverflow.blog/2026/10/07/implementing-a-modular-master-agent-telemetry-and-diagnostic-framework-in-python-prime-sentinel-command-psc/",
-    "pubDate": "2026-10-07T20:03:47+00:00",
-    "date": "2026-10-07T20:03:47+00:00"
   }
 ]

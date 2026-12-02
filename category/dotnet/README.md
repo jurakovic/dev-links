@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-02 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Sending GitHub Copilot telemetry to Application Insights](https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-01 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/)</small>
 
@@ -36,9 +39,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-26 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Bending Aspire to your will - Build a custom resource (Part 2)](https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-build_0744808552.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-25 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Bending Aspire to your will - Build a custom resource (Part 1)](https://bartwullems.blogspot.com/2026/11/bending-aspire-to-your-will-build.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-25 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[VS Code Tries To Catch Up with Claude & Co. in Computer Use](https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx)</small>

@@ -8,6 +8,7 @@
 
 <small>Belgian application architect and Microsoft MVP. Short, practical notes on ASP.NET Core, Azure DevOps, authentication (ADFS, Entra ID), logging, and AI coding tools and MCP.</small>
 
+<small>2026-12-02 [Sending GitHub Copilot telemetry to Application Insights](https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html)</small>  
 <small>2026-12-01 [Release annotations in Application Insights](https://bartwullems.blogspot.com/2026/12/release-annotations-in-application.html)</small>  
 <small>2026-11-30 [The fight your team is avoiding is the one that will define it](https://bartwullems.blogspot.com/2026/11/the-fight-your-team-is-avoiding-is-one.html)</small>  
 <small>2026-11-26 [Delay new NuGet package versions with minimum package publish age](https://bartwullems.blogspot.com/2026/11/delay-new-nuget-package-versions-with.html)</small>  
