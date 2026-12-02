@@ -1,5 +1,11 @@
 [
   {
+    "title": "How do you build securely when AI is writing more of the code?",
+    "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "pubDate": "2026-12-02T18:30:34+00:00",
+    "date": "2026-12-02T18:30:34+00:00"
+  },
+  {
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
     "pubDate": "2026-11-30T17:30:00+00:00",
