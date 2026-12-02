@@ -1,5 +1,17 @@
 [
   {
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "pubDate": "2026-12-01T23:59:01+00:00",
+    "date": "2026-12-01T23:59:01+00:00"
+  },
+  {
+    "title": "datasette 1.0a46",
+    "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "pubDate": "2026-12-01T23:08:10+00:00",
+    "date": "2026-12-01T23:08:10+00:00"
+  },
+  {
     "title": "datasette 1.0a45",
     "link": "https://simonwillison.net/2026/Dec/1/datasette/",
     "pubDate": "2026-12-01T00:04:32+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
     "pubDate": "2026-11-15T03:49:47+00:00",
     "date": "2026-11-15T03:49:47+00:00"
-  },
-  {
-    "title": "datasette-llm 0.1a11",
-    "link": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-    "pubDate": "2026-11-14T23:59:28+00:00",
-    "date": "2026-11-14T23:59:28+00:00"
-  },
-  {
-    "title": "datasette-vega 0.7",
-    "link": "https://simonwillison.net/2026/Nov/14/datasette-vega/",
-    "pubDate": "2026-11-14T17:09:09+00:00",
-    "date": "2026-11-14T17:09:09+00:00"
   }
 ]
