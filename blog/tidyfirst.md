@@ -8,6 +8,7 @@
 
 <small>Created Extreme Programming (XP) and test-driven development, co-created JUnit, and signed the Agile Manifesto; has worked at Facebook, Gusto and Mechanical Orchard. Wrote Tidy First?, among other books. The newsletter covers "augmented coding" with AI "genies", XP as a "long volatility" strategy, and short thinking tools called "Thinkies".</small>
 
+<small>2026-12-03 [Post-IDE For Humans](https://newsletter.kentbeck.com/p/post-ide-for-humans)</small>  
 <small>2026-11-25 [You Don’t Get Paid For What You Did, But For What You’re Going To Do](https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did)</small>  
 <small>2026-11-12 [“Toil” is Contextual](https://newsletter.kentbeck.com/p/toil-is-contextual)</small>  
 <small>2026-11-09 [Thinkie: What Fact?](https://newsletter.kentbeck.com/p/thinkie-what-fact)</small>  

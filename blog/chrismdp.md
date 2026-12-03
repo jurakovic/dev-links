@@ -8,6 +8,7 @@
 
 <small>Former CTO who has founded several startups, has advised CEOs and executive teams on adopting AI, and has shipped AI systems to production (for example an LLM meal generator for Cherrypick). Writes practical advice on AI at work, also sent as a newsletter.</small>
 
+<small>2026-12-03 [Webinar: What Leaders Must Do About Security Now](https://www.chrismdp.com/webinar-what-leaders-must-do-about-security-now/)</small>  
 <small>2026-11-30 [Webinar: Upgrade Yourself, Not Your AI](https://www.chrismdp.com/webinar-upgrade-yourself-not-your-ai/)</small>  
 <small>2026-11-26 [Upgrade Yourself, Not Your AI](https://www.chrismdp.com/upgrade-yourself-not-your-ai/)</small>  
 <small>2026-11-11 [Bots Are Not People](https://www.chrismdp.com/bots-are-not-people/)</small>  
