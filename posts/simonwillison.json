@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Matthew Prince",
+    "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "pubDate": "2026-12-03T05:06:41+00:00",
+    "date": "2026-12-03T05:06:41+00:00"
+  },
+  {
     "title": "Datasette Charts: Datasette Advent Day 2",
     "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "pubDate": "2026-12-02T23:59:03+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/15/datasette/",
     "pubDate": "2026-11-15T23:20:27+00:00",
     "date": "2026-11-15T23:20:27+00:00"
-  },
-  {
-    "title": "datasette 0.65.6",
-    "link": "https://simonwillison.net/2026/Nov/15/datasette-2/",
-    "pubDate": "2026-11-15T23:18:17+00:00",
-    "date": "2026-11-15T23:18:17+00:00"
   }
 ]

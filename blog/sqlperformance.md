@@ -8,6 +8,7 @@
 
 <small>Group blog started by SQL Sentry (later SentryOne, then part of SolarWinds). Its authors have included Paul White, Aaron Bertrand, Erin Stellato, Itzik Ben-Gan, Paul Randal, Glenn Berry and Jonathan Kehayias. Posts cover SQL Server performance and DBA topics (SQL Agent job history, archive tables), plus SolarWinds product announcements.</small>
 
+<small>2026-12-03 [Killing a tempdb killer – Part 2](https://sqlperformance.com/2026/12/tempdb/killing-a-tempdb-killer-part-2)</small>  
 <small>2026-11-16 [Killing a tempdb killer – Part 1](https://sqlperformance.com/2026/11/tempdb/killing-a-tempdb-killer-part-1)</small>  
 <small>2026-10-27 [Why do you have so many housekeeping jobs?](https://sqlperformance.com/2026/10/sql-maintenance/too-many-housekeeping-jobs)</small>  
 <small>2026-09-08 [T-SQL Tuesday #202 : The Outage(s) I Won't Forget](https://sqlperformance.com/2026/09/sql-performance/t-sql-tuesday-202-memorable-outages)</small>  

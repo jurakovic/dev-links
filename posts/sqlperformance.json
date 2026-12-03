@@ -1,5 +1,11 @@
 [
   {
+    "title": "Killing a tempdb killer – Part 2",
+    "link": "https://sqlperformance.com/2026/12/tempdb/killing-a-tempdb-killer-part-2",
+    "pubDate": "2026-12-03T09:00:28+00:00",
+    "date": "2026-12-03T09:00:28+00:00"
+  },
+  {
     "title": "Killing a tempdb killer – Part 1",
     "link": "https://sqlperformance.com/2026/11/tempdb/killing-a-tempdb-killer-part-1",
     "pubDate": "2026-11-16T06:00:28+00:00",

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Finding out how your code is really structured with archify Architecture Diagnosis",
+    "link": "https://bartwullems.blogspot.com/2026/12/finding-out-how-your-code-is-really.html",
+    "pubDate": "2026-12-03T06:07:00+00:00",
+    "date": "2026-12-03T06:07:00+00:00"
+  },
+  {
     "title": "Sending GitHub Copilot telemetry to Application Insights",
     "link": "https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html",
     "pubDate": "2026-12-02T07:39:00+00:00",

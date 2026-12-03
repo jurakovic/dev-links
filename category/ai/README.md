@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-03 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-12-03 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Silicon Valley Embraces the Franchise Player](https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html)</small>
 
@@ -21,9 +24,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-01 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>
