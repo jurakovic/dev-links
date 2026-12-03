@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-03 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Bram in Brief](https://third-bit.com/2026/12/03/bram-in-brief/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-01 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[You have to be disagreeable to use AI well](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)</small>
 
@@ -45,9 +48,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-18 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Data Contracts](https://martinfowler.com/articles/data-contracts.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-17 [third-bit](../../blog/third-bit.md)</small>  
-<small>[This Book Would Be Really Useful](https://third-bit.com/2026/11/17/this-book-would-be-really-useful/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-17 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Deterministic Simulation Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)</small>

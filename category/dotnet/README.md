@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2026-12-03 [stephencleary](../../blog/stephencleary.md)</small>  
+<small>[Runtime Async](https://blog.stephencleary.com/2026/12/runtime-async.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-03 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Finding out how your code is really structured with archify Architecture Diagnosis](https://bartwullems.blogspot.com/2026/12/finding-out-how-your-code-is-really.html)</small>
 
@@ -300,8 +303,5 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2024-12-03 [stephencleary](../../blog/stephencleary.md)</small>  
 <small>[C# Advent: No one loves the .NET Core name anymore](https://blog.stephencleary.com/2024/12/netcore.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) <small>2024-10-10 [stephencleary](../../blog/stephencleary.md)</small>  
-<small>[Cancellation, Part 6: Linking](https://blog.stephencleary.com/2024/10/cancellation-6-linking.html)</small>
 
 <sub><a href="#top">↑ Top</a></sub>

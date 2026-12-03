@@ -8,6 +8,7 @@
 
 <small>SQL Server consultant and trainer, Microsoft Certified Master and founder of Brent Ozar Unlimited. Best known for the free First Responder Kit (sp\_Blitz and related scripts). Blogs on performance tuning, Office Hours sessions and SQL Server news.</small>
 
+<small>2026-12-03 [\[Video\] Office Hours and Home Office Studio Tour](https://www.brentozar.com/archive/2026/12/video-office-hours-and-home-office-studio-tour/)</small>  
 <small>2026-12-02 [Are You Underpaid? Are You Using AI? It’s Time for the Annual Data Salary Survey.](https://www.brentozar.com/archive/2026/12/are-you-underpaid-are-you-using-ai-its-time-for-the-annual-data-salary-survey/)</small>  
 <small>2026-12-01 [Who’s Hiring Database People? December 2026 Edition](https://www.brentozar.com/archive/2026/12/whos-hiring-database-people-december-2026-edition/)</small>  
 <small>2026-11-26 [\[Video\] Office Hours: Reflecting on Microsoft Ignite from Cabo](https://www.brentozar.com/archive/2026/11/video-office-hours-reflecting-on-microsoft-ignite-from-cabo/)</small>  
