@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-02 [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/)</small>  
+<small>2026-12-02 [datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)</small>  
 <small>2026-12-01 [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)</small>  
 <small>2026-12-01 [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)</small>  
 <small>2026-12-01 [datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-15 [datasette-maplibre 0.1a0](https://simonwillison.net/2026/Nov/15/datasette-maplibre/)</small>  
 <small>2026-11-15 [datasette 1.0a43](https://simonwillison.net/2026/Nov/15/datasette/)</small>  
 <small>2026-11-15 [datasette 0.65.6](https://simonwillison.net/2026/Nov/15/datasette-2/)</small>  
-<small>2026-11-15 [datasette-apps 0.4a0](https://simonwillison.net/2026/Nov/15/datasette-apps/)</small>  
-<small>2026-11-15 [datasette-agent 0.6a0](https://simonwillison.net/2026/Nov/15/datasette-agent/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

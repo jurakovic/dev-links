@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-12-03 [dbreunig](../../blog/dbreunig.md)</small>  
+<small>[Silicon Valley Embraces the Franchise Player](https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-02 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-02 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-12-02 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[How to use Mosh to connect to several VMs on one bare metal server](http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server)</small>
 
@@ -15,12 +24,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette 1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[ty 1.0](https://simonwillison.net/2026/Dec/1/ty/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-01 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>
@@ -147,9 +150,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-09-13 [nikiforovall](../../blog/nikiforovall.md)</small>  
 <small>[Redline: Claude Code Review with a Human in the Loop](https://nikiforovall.blog/ai/2026/09/13/redline.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-09-07 [dbreunig](../../blog/dbreunig.md)</small>  
-<small>[What We Can Learn from Claude’s Fable 5.1 System Prompt](https://www.dbreunig.com/2026/09/07/what-we-can-learn-from-claude-s-fable-5-1-system-prompt.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/addyosmani.png) <small>2026-08-31 [addyosmani](../../blog/addyosmani.md)</small>  
 <small>[Agentic Skill Decay](https://addyosmani.com/blog/agentic-skill-decay/)</small>

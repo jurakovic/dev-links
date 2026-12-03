@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-03 [pauldix](../../blog/pauldix.md)</small>  
+<small>[Reflections on uneven AI dispersion](https://pauldix.com/reflections-on-uneven-ai-dispersion)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-02 [bencane](../../blog/bencane.md)</small>  
 <small>[Designing for Migration](https://bencane.com/posts/2026-12-02-designing-for-migration/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
 
@@ -60,9 +63,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-08-25 [pauldix](../../blog/pauldix.md)</small>  
 <small>[The end of programming](https://pauldix.com/the-end-of-programming)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-08-11 [pauldix](../../blog/pauldix.md)</small>  
-<small>[You might not have to read that code](https://pauldix.com/you-might-not-have-to-read-that-code)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-07-28 [antirez](../../blog/antirez.md)</small>  
 <small>[The real AI risk is inside the labs](http://antirez.com/news/172)</small>
