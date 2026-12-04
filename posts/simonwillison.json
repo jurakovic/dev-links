@@ -1,5 +1,11 @@
 [
   {
+    "title": "November sponsors-only newsletter",
+    "link": "https://simonwillison.net/2026/Dec/4/november/",
+    "pubDate": "2026-12-04T18:48:52+00:00",
+    "date": "2026-12-04T18:48:52+00:00"
+  },
+  {
     "title": "datasette-graphql 3.1a0",
     "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
     "pubDate": "2026-12-03T19:04:57+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
     "pubDate": "2026-11-17T06:16:26+00:00",
     "date": "2026-11-17T06:16:26+00:00"
-  },
-  {
-    "title": "llm 0.37.3",
-    "link": "https://simonwillison.net/2026/Nov/16/llm/",
-    "pubDate": "2026-11-16T23:57:26+00:00",
-    "date": "2026-11-16T23:57:26+00:00"
   }
 ]

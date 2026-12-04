@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) [Visual Studio Magazine](https://visualstudiomagazine.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-04 [TypeScript 7.1 RC Brings Its Native Compiler to Browsers](https://visualstudiomagazine.com/articles/2026/12/04/typescript-7-1-rc-brings-its-native-compiler-to-browsers.aspx)</small>  
+<small>2026-12-04 [Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor](https://visualstudiomagazine.com/articles/2026/12/04/visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor.aspx)</small>  
 <small>2026-11-30 [Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews](https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx)</small>  
 <small>2026-11-25 [VS Code Tries To Catch Up with Claude & Co. in Computer Use](https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx)</small>  
 <small>2026-11-19 [Microsoft Foundry Ships Dev Pack, Adds Agent Network Controls at Ignite](https://visualstudiomagazine.com/articles/2026/11/19/whats-new-in-microsoft-foundry-at-ignite-2026.aspx)</small>  
@@ -54,7 +56,5 @@
 <small>2026-10-28 [VS Code 1.144 Unleashes Copilot Fusion, AI Image Generation and Computer Use](https://visualstudiomagazine.com/articles/2026/10/28/vs-code-1-144-unleashes-copilot-fusion-ai-image-generation-and-computer-use.aspx)</small>  
 <small>2026-10-28 [AWS Shows How to Deploy Blazor Server Apps on ECS with Fargate](https://visualstudiomagazine.com/articles/2026/10/28/aws-shows-how-to-deploy-blazor-server-apps-on-ecs-with-fargate.aspx)</small>  
 <small>2026-10-28 [Microsoft Plans Multi-Gigawatt Azure Maia AI Deployments Starting in 2027](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-plans-multi-gigawatt-azure-maia-ai-deployments-starting-in-2027.aspx)</small>  
-<small>2026-10-28 [Microsoft Touts GitHub Copilot Development Gains in Enterprise AI Customer Roundup](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-touts-github-copilot-development-gains-in-enterprise-ai-customer-roundup.aspx)</small>  
-<small>2026-10-28 [Microsoft Warns AI Agents Are Becoming a New Class of Insider Security Risk](https://visualstudiomagazine.com/articles/2026/10/28/microsoft-warns-ai-agents-are-becoming-a-new-class-of-insider-security-risk.aspx)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

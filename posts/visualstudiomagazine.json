@@ -1,5 +1,17 @@
 [
   {
+    "title": "TypeScript 7.1 RC Brings Its Native Compiler to Browsers",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/04/typescript-7-1-rc-brings-its-native-compiler-to-browsers.aspx",
+    "pubDate": "2026-12-04T19:24:00+00:00",
+    "date": "2026-12-04T19:24:00+00:00"
+  },
+  {
+    "title": "Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/04/visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor.aspx",
+    "pubDate": "2026-12-04T18:05:00+00:00",
+    "date": "2026-12-04T18:05:00+00:00"
+  },
+  {
     "title": "Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews",
     "link": "https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx",
     "pubDate": "2026-11-30T18:30:00+00:00",
@@ -286,17 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-plans-multi-gigawatt-azure-maia-ai-deployments-starting-in-2027.aspx",
     "pubDate": "2026-10-28T19:51:00+00:00",
     "date": "2026-10-28T19:51:00+00:00"
-  },
-  {
-    "title": "Microsoft Touts GitHub Copilot Development Gains in Enterprise AI Customer Roundup",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-touts-github-copilot-development-gains-in-enterprise-ai-customer-roundup.aspx",
-    "pubDate": "2026-10-28T19:41:00+00:00",
-    "date": "2026-10-28T19:41:00+00:00"
-  },
-  {
-    "title": "Microsoft Warns AI Agents Are Becoming a New Class of Insider Security Risk",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-warns-ai-agents-are-becoming-a-new-class-of-insider-security-risk.aspx",
-    "pubDate": "2026-10-28T19:35:00+00:00",
-    "date": "2026-10-28T19:35:00+00:00"
   }
 ]
