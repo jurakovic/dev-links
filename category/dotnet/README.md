@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-04 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Managing Copilot plugins and marketplaces for your GitHub team](https://bartwullems.blogspot.com/2026/12/managing-copilot-plugins-and.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-03 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Make your next learning decision count with Pluralsight](https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/)</small>
 
@@ -45,9 +48,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-27 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-11-26 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Delay new NuGet package versions with minimum package publish age](https://bartwullems.blogspot.com/2026/11/delay-new-nuget-package-versions-with.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-25 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[VS Code Tries To Catch Up with Claude & Co. in Computer Use](https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx)</small>

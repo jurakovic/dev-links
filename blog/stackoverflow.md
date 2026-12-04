@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-04 [Making an AI agent cite a source for every claim](https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/)</small>  
+<small>2026-12-04 [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/)</small>  
 <small>2026-12-02 [Closing the knowledge loop](https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/)</small>  
 <small>2026-12-02 [Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation](https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/)</small>  
 <small>2026-12-01 [How can you trust your code when you didn’t write it?](https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/)</small>  
@@ -54,7 +56,5 @@
 <small>2026-10-08 [A green exit code is not evidence that the work happened](https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/)</small>  
 <small>2026-10-07 [Part 4: Safety and governance for LLM systems: guardrails, PII, audit, and memory](https://stackoverflow.blog/2026/10/07/part-4-safety-and-governance-for-llm-systems-guardrails-pii-audit-and-memory/)</small>  
 <small>2026-10-07 [Part 3: Knowing when your agent doesn’t know: the confidence layer](https://stackoverflow.blog/2026/10/07/part-3-knowing-when-your-agent-doesn-t-know-the-confidence-layer/)</small>  
-<small>2026-10-07 [Part 2: Evals as a deployment gate — and how to know when they drift](https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/)</small>  
-<small>2026-10-07 [Part 1: Make your AI agents boring: the determinism layer](https://stackoverflow.blog/2026/10/07/part-1-make-your-ai-agents-boring-the-determinism-layer/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

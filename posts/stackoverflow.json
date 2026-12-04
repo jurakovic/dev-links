@@ -1,5 +1,17 @@
 [
   {
+    "title": "Making an AI agent cite a source for every claim",
+    "link": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+    "pubDate": "2026-12-03T23:07:14+00:00",
+    "date": "2026-12-04T11:01:29+00:00"
+  },
+  {
+    "title": "Escaping the \"large language molasses\" of the agentic web",
+    "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+    "pubDate": "2026-12-04T08:40:00+00:00",
+    "date": "2026-12-04T08:40:00+00:00"
+  },
+  {
     "title": "Closing the knowledge loop",
     "link": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
     "pubDate": "2026-12-02T18:19:00+00:00",
@@ -286,17 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/07/part-3-knowing-when-your-agent-doesn-t-know-the-confidence-layer/",
     "pubDate": "2026-10-07T20:40:29+00:00",
     "date": "2026-10-07T20:40:29+00:00"
-  },
-  {
-    "title": "Part 2: Evals as a deployment gate — and how to know when they drift",
-    "link": "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
-    "pubDate": "2026-10-07T20:31:12+00:00",
-    "date": "2026-10-07T20:31:12+00:00"
-  },
-  {
-    "title": "Part 1: Make your AI agents boring: the determinism layer",
-    "link": "https://stackoverflow.blog/2026/10/07/part-1-make-your-ai-agents-boring-the-determinism-layer/",
-    "pubDate": "2026-10-07T20:14:49+00:00",
-    "date": "2026-10-07T20:14:49+00:00"
   }
 ]

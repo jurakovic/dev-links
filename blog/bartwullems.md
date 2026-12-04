@@ -8,6 +8,7 @@
 
 <small>Belgian application architect and Microsoft MVP. Short, practical notes on ASP.NET Core, Azure DevOps, authentication (ADFS, Entra ID), logging, and AI coding tools and MCP.</small>
 
+<small>2026-12-04 [Managing Copilot plugins and marketplaces for your GitHub team](https://bartwullems.blogspot.com/2026/12/managing-copilot-plugins-and.html)</small>  
 <small>2026-12-03 [Finding out how your code is really structured with archify Architecture Diagnosis](https://bartwullems.blogspot.com/2026/12/finding-out-how-your-code-is-really.html)</small>  
 <small>2026-12-02 [Sending GitHub Copilot telemetry to Application Insights](https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html)</small>  
 <small>2026-12-01 [Release annotations in Application Insights](https://bartwullems.blogspot.com/2026/12/release-annotations-in-application.html)</small>  
