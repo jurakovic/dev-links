@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-04 [barretblake](../../blog/barretblake.md)</small>  
+<small>[What I Learned Letting AI Agents Run My Side Project for a Month](https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-04 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Managing Copilot plugins and marketplaces for your GitHub team](https://bartwullems.blogspot.com/2026/12/managing-copilot-plugins-and.html)</small>
 
@@ -168,9 +171,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-08-27 [barretblake](../../blog/barretblake.md)</small>  
 <small>[Multi-Tenant .NET, Part 4: Moving Day](https://barretblake.dev/posts/development/2026/08/multi-tenant-moving-day/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-08-25 [barretblake](../../blog/barretblake.md)</small>  
-<small>[Your PC Is a Build Agent: Self-Hosted GitHub Actions in Docker Desktop](https://barretblake.dev/posts/development/2026/08/github-actions-runner-docker-desktop/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-08-23 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel, and Surprising Performance Traps](https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps)</small>

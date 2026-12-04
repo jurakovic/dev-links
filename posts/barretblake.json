@@ -1,5 +1,11 @@
 [
   {
+    "title": "What I Learned Letting AI Agents Run My Side Project for a Month",
+    "link": "https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/",
+    "pubDate": "2026-12-04T14:00:00+00:00",
+    "date": "2026-12-04T14:00:00+00:00"
+  },
+  {
     "title": "File-Based Apps in .NET 11: Room to Grow",
     "link": "https://barretblake.dev/posts/development/2026/11/file-based-apps-dotnet-11/",
     "pubDate": "2026-11-11T14:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/05/past-is-not-prologue-scifidevcon2025/",
     "pubDate": "2025-05-20T13:14:26+00:00",
     "date": "2025-05-20T13:14:26+00:00"
-  },
-  {
-    "title": "Power Automate - Connectors - Word Online",
-    "link": "https://barretblake.dev/posts/development/2025/05/power-automate-connectors-word-online/",
-    "pubDate": "2025-05-12T14:21:19+00:00",
-    "date": "2025-05-12T14:21:19+00:00"
   }
 ]
