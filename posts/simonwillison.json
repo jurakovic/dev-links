@@ -1,5 +1,17 @@
 [
   {
+    "title": "datasette-graphql 3.1a0",
+    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "pubDate": "2026-12-03T19:04:57+00:00",
+    "date": "2026-12-04T05:01:15+00:00"
+  },
+  {
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "pubDate": "2026-12-03T23:59:21+00:00",
+    "date": "2026-12-03T23:59:21+00:00"
+  },
+  {
     "title": "Quoting Matthew Prince",
     "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
     "pubDate": "2026-12-03T05:06:41+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/16/llm/",
     "pubDate": "2026-11-16T23:57:26+00:00",
     "date": "2026-11-16T23:57:26+00:00"
-  },
-  {
-    "title": "datasette-maplibre 0.1a0",
-    "link": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-    "pubDate": "2026-11-15T23:58:36+00:00",
-    "date": "2026-11-15T23:58:36+00:00"
-  },
-  {
-    "title": "datasette 1.0a43",
-    "link": "https://simonwillison.net/2026/Nov/15/datasette/",
-    "pubDate": "2026-11-15T23:20:27+00:00",
-    "date": "2026-11-15T23:20:27+00:00"
   }
 ]

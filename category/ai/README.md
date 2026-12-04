@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-04 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-03 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-03 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Webinar: What Leaders Must Do About Security Now](https://www.chrismdp.com/webinar-what-leaders-must-do-about-security-now/)</small>
 
@@ -21,12 +27,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-12-02 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[How to use Mosh to connect to several VMs on one bare metal server](http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-01 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-01 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>

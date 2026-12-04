@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-04 [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)</small>  
+<small>2026-12-03 [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)</small>  
 <small>2026-12-03 [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)</small>  
 <small>2026-12-02 [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/)</small>  
 <small>2026-12-02 [datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-17 [Running the full server-side Datasette Python app in the browser with service workers and Pyodide](https://simonwillison.net/2026/Nov/17/datasette-lite/)</small>  
 <small>2026-11-17 [Quoting Go Proverbs](https://simonwillison.net/2026/Nov/17/go-proverbs/)</small>  
 <small>2026-11-16 [llm 0.37.3](https://simonwillison.net/2026/Nov/16/llm/)</small>  
-<small>2026-11-15 [datasette-maplibre 0.1a0](https://simonwillison.net/2026/Nov/15/datasette-maplibre/)</small>  
-<small>2026-11-15 [datasette 1.0a43](https://simonwillison.net/2026/Nov/15/datasette/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
