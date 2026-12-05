@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "pubDate": "2026-12-05T18:13:53+00:00",
+    "date": "2026-12-05T18:13:53+00:00"
+  },
+  {
     "title": "Quoting Lawrence Lessig",
     "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
     "pubDate": "2026-12-05T06:14:18+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
     "pubDate": "2026-11-18T14:44:48+00:00",
     "date": "2026-11-18T14:44:48+00:00"
-  },
-  {
-    "title": "External sandboxes for coding agents",
-    "link": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-    "pubDate": "2026-11-17T22:52:29+00:00",
-    "date": "2026-11-17T22:52:29+00:00"
   }
 ]

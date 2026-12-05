@@ -5,6 +5,9 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-05 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-05 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-04 [simonwillison](../../blog/simonwillison.md)</small>  
@@ -18,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-04 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-03 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Webinar: What Leaders Must Do About Security Now](https://www.chrismdp.com/webinar-what-leaders-must-do-about-security-now/)</small>
