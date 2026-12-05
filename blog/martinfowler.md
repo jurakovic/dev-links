@@ -8,6 +8,7 @@
 
 <small>Author of Refactoring, Patterns of Enterprise Application Architecture and UML Distilled, a signatory of the Agile Manifesto and, for many years, Chief Scientist at Thoughtworks. The site also publishes long articles by Thoughtworks colleagues. Writes about software design, AI in software development (including write-ups of the 2026 Future of Software Development retreats Thoughtworks held) and giving talks, plus short "Fragments" link posts.</small>
 
+<small>2026-12-05 [Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>  
 <small>2026-11-20 [Fragments: November 20](https://martinfowler.com/fragments/2026-11-20.html)</small>  
 <small>2026-11-18 [Data Contracts](https://martinfowler.com/articles/data-contracts.html)</small>  
 <small>2026-11-17 [Deterministic Simulation Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)</small>  

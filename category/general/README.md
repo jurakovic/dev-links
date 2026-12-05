@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-05 [martinfowler](../../blog/martinfowler.md)</small>  
+<small>[Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-04 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Needs &gt;&gt; Genie Needs](https://newsletter.kentbeck.com/p/human-needs-genie-needs)</small>
 
@@ -75,9 +78,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-12 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[“Toil” is Contextual](https://newsletter.kentbeck.com/p/toil-is-contextual)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-11 [martinfowler](../../blog/martinfowler.md)</small>  
-<small>[Tests as data: ensuring AI-generated code does what we want](https://martinfowler.com/articles/tests-as-data.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-09 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Thinkie: What Fact?](https://newsletter.kentbeck.com/p/thinkie-what-fact)</small>
