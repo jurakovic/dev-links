@@ -1,5 +1,17 @@
 [
   {
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "pubDate": "2026-12-04T23:54:46+00:00",
+    "date": "2026-12-04T23:54:46+00:00"
+  },
+  {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "pubDate": "2026-12-04T23:34:10+00:00",
+    "date": "2026-12-04T23:34:10+00:00"
+  },
+  {
     "title": "November sponsors-only newsletter",
     "link": "https://simonwillison.net/2026/Dec/4/november/",
     "pubDate": "2026-12-04T18:48:52+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
     "pubDate": "2026-11-17T22:38:52+00:00",
     "date": "2026-11-17T22:38:52+00:00"
-  },
-  {
-    "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-    "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-    "pubDate": "2026-11-17T16:48:33+00:00",
-    "date": "2026-11-17T16:48:33+00:00"
-  },
-  {
-    "title": "Quoting Go Proverbs",
-    "link": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-    "pubDate": "2026-11-17T06:16:26+00:00",
-    "date": "2026-11-17T06:16:26+00:00"
   }
 ]

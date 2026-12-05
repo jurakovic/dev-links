@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-04 [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/)</small>  
+<small>2026-12-04 [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/)</small>  
 <small>2026-12-04 [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/)</small>  
 <small>2026-12-04 [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)</small>  
 <small>2026-12-03 [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-18 [The PSF end-of-year fundraiser](https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/)</small>  
 <small>2026-11-17 [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/)</small>  
 <small>2026-11-17 [GPT‑6.2 Astra and GPT‑6.2 Sol](https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/)</small>  
-<small>2026-11-17 [Running the full server-side Datasette Python app in the browser with service workers and Pyodide](https://simonwillison.net/2026/Nov/17/datasette-lite/)</small>  
-<small>2026-11-17 [Quoting Go Proverbs](https://simonwillison.net/2026/Nov/17/go-proverbs/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
