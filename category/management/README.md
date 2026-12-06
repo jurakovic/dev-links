@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-12-06 [lethain](../../blog/lethain.md)</small>  
+<small>[Approaching security as risks accelerate.](https://lethain.com/security-strategy/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-11-27 [lethain](../../blog/lethain.md)</small>  
 <small>[Shaping the industry through independent reproduction of results within our companies](https://lethain.com/independent-reproduction-of-results/)</small>
 
@@ -18,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-10-30 [lethain](../../blog/lethain.md)</small>  
 <small>[Self-reinforcing quality / adopting verification pattern](https://lethain.com/adopting-verification-pattern/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-10-17 [lethain](../../blog/lethain.md)</small>  
-<small>[Speeding up code review with \`small-change\`](https://lethain.com/small-changes/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/terriblesoftware.png) <small>2026-10-02 [terriblesoftware](../../blog/terriblesoftware.md)</small>  
 <small>[The Brain Sandwich](https://terriblesoftware.org/2026/10/02/the-brain-sandwich/)</small>
