@@ -1,6 +1,12 @@
 [
   {
-    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+    "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "pubDate": "2026-12-06T21:40:29+00:00",
+    "date": "2026-12-06T21:40:29+00:00"
+  },
+  {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
     "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
     "pubDate": "2026-12-05T23:57:34+00:00",
     "date": "2026-12-05T23:57:34+00:00"
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
     "pubDate": "2026-11-18T23:59:20+00:00",
     "date": "2026-11-18T23:59:20+00:00"
-  },
-  {
-    "title": "datasette-arrows 0.1a0",
-    "link": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-    "pubDate": "2026-11-18T17:09:59+00:00",
-    "date": "2026-11-18T17:09:59+00:00"
   }
 ]

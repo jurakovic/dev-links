@@ -8,7 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
-<small>2026-12-05 [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)</small>  
+<small>2026-12-06 [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)</small>  
+<small>2026-12-05 [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/)</small>  
 <small>2026-12-05 [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)</small>  
 <small>2026-12-05 [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)</small>  
 <small>2026-12-05 [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-11-20 [Token fraud is here and it’s BAD (YouTube)](https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/)</small>  
 <small>2026-11-19 [PostgreSQL 19 Released](https://simonwillison.net/2026/Nov/19/postgresql-19/)</small>  
 <small>2026-11-18 [llm-gemini 0.38](https://simonwillison.net/2026/Nov/18/llm-gemini/)</small>  
-<small>2026-11-18 [datasette-arrows 0.1a0](https://simonwillison.net/2026/Nov/18/datasette-arrows/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
