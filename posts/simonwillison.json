@@ -1,5 +1,17 @@
 [
   {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "pubDate": "2026-12-05T23:57:34+00:00",
+    "date": "2026-12-05T23:57:34+00:00"
+  },
+  {
+    "title": "datasette-llm 0.2a0",
+    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "pubDate": "2026-12-05T23:12:52+00:00",
+    "date": "2026-12-05T23:12:52+00:00"
+  },
+  {
     "title": "Quoting Joint statement from OpenAI and Anthropic",
     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
     "pubDate": "2026-12-05T18:13:53+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
     "pubDate": "2026-11-18T17:09:59+00:00",
     "date": "2026-11-18T17:09:59+00:00"
-  },
-  {
-    "title": "Quoting Daniel Stenberg",
-    "link": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-    "pubDate": "2026-11-18T15:58:27+00:00",
-    "date": "2026-11-18T15:58:27+00:00"
-  },
-  {
-    "title": "The PSF end-of-year fundraiser",
-    "link": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-    "pubDate": "2026-11-18T14:44:48+00:00",
-    "date": "2026-11-18T14:44:48+00:00"
   }
 ]

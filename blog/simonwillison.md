@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-05 [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)</small>  
+<small>2026-12-05 [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)</small>  
 <small>2026-12-05 [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)</small>  
 <small>2026-12-05 [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)</small>  
 <small>2026-12-04 [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-19 [PostgreSQL 19 Released](https://simonwillison.net/2026/Nov/19/postgresql-19/)</small>  
 <small>2026-11-18 [llm-gemini 0.38](https://simonwillison.net/2026/Nov/18/llm-gemini/)</small>  
 <small>2026-11-18 [datasette-arrows 0.1a0](https://simonwillison.net/2026/Nov/18/datasette-arrows/)</small>  
-<small>2026-11-18 [Quoting Daniel Stenberg](https://simonwillison.net/2026/Nov/18/daniel-stenberg/)</small>  
-<small>2026-11-18 [The PSF end-of-year fundraiser](https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
