@@ -1,5 +1,11 @@
 [
   {
+    "title": "The Five Most-Wanted Features on VS Code's 'On Deck' List",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/07/the-five-most-wanted-features-on-vs-codes-on-deck-list.aspx",
+    "pubDate": "2026-12-07T08:00:00+00:00",
+    "date": "2026-12-07T17:01:20+00:00"
+  },
+  {
     "title": "TypeScript 7.1 RC Brings Its Native Compiler to Browsers",
     "link": "https://visualstudiomagazine.com/articles/2026/12/04/typescript-7-1-rc-brings-its-native-compiler-to-browsers.aspx",
     "pubDate": "2026-12-04T19:24:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/aws-shows-how-to-deploy-blazor-server-apps-on-ecs-with-fargate.aspx",
     "pubDate": "2026-10-28T20:01:00+00:00",
     "date": "2026-10-28T20:01:00+00:00"
-  },
-  {
-    "title": "Microsoft Plans Multi-Gigawatt Azure Maia AI Deployments Starting in 2027",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/microsoft-plans-multi-gigawatt-azure-maia-ai-deployments-starting-in-2027.aspx",
-    "pubDate": "2026-10-28T19:51:00+00:00",
-    "date": "2026-10-28T19:51:00+00:00"
   }
 ]
