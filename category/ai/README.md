@@ -5,6 +5,9 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-07 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-07 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-06 [simonwillison](../../blog/simonwillison.md)</small>  
@@ -15,9 +18,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-05 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-05 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>

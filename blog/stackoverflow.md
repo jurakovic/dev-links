@@ -6,6 +6,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-07 [Why git blame is not enough to trace a production bug](https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/)</small>  
+<small>2026-12-07 [AI won't replace project managers, but it is reshaping how work gets done](https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/)</small>  
+<small>2026-12-07 [Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right](https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/)</small>  
 <small>2026-12-04 [Making an AI agent cite a source for every claim](https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/)</small>  
 <small>2026-12-04 [Escaping the "large language molasses" of the agentic web](https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/)</small>  
 <small>2026-12-02 [Closing the knowledge loop](https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/)</small>  
@@ -53,8 +56,5 @@
 <small>2026-10-09 [A Treatise on Model Oriented Programming Languages](https://stackoverflow.blog/2026/10/09/a-treatise-on-model-oriented-programming-languages/)</small>  
 <small>2026-10-09 [Taking a look under your agent’s hood](https://stackoverflow.blog/2026/10/09/taking-a-look-under-your-agent-s-hood/)</small>  
 <small>2026-10-08 [Part 5: Operating an LLM system: observability, cost, routing, and the platform underneath](https://stackoverflow.blog/2026/10/08/part-5-operating-an-llm-system-observability-cost-routing-and-the-platform-underneath/)</small>  
-<small>2026-10-08 [A green exit code is not evidence that the work happened](https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/)</small>  
-<small>2026-10-07 [Part 4: Safety and governance for LLM systems: guardrails, PII, audit, and memory](https://stackoverflow.blog/2026/10/07/part-4-safety-and-governance-for-llm-systems-guardrails-pii-audit-and-memory/)</small>  
-<small>2026-10-07 [Part 3: Knowing when your agent doesn’t know: the confidence layer](https://stackoverflow.blog/2026/10/07/part-3-knowing-when-your-agent-doesn-t-know-the-confidence-layer/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

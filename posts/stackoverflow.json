@@ -1,5 +1,23 @@
 [
   {
+    "title": "Why git blame is not enough to trace a production bug",
+    "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+    "pubDate": "2026-12-07T21:39:08+00:00",
+    "date": "2026-12-07T21:39:08+00:00"
+  },
+  {
+    "title": "AI won't replace project managers, but it is reshaping how work gets done",
+    "link": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
+    "pubDate": "2026-12-07T17:57:41+00:00",
+    "date": "2026-12-07T17:57:41+00:00"
+  },
+  {
+    "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+    "link": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+    "pubDate": "2026-12-07T17:47:39+00:00",
+    "date": "2026-12-07T17:47:39+00:00"
+  },
+  {
     "title": "Making an AI agent cite a source for every claim",
     "link": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
     "pubDate": "2026-12-03T23:07:14+00:00",
@@ -280,23 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/08/part-5-operating-an-llm-system-observability-cost-routing-and-the-platform-underneath/",
     "pubDate": "2026-10-08T20:08:53+00:00",
     "date": "2026-10-08T20:08:53+00:00"
-  },
-  {
-    "title": "A green exit code is not evidence that the work happened",
-    "link": "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
-    "pubDate": "2026-10-08T14:00:00+00:00",
-    "date": "2026-10-08T14:00:00+00:00"
-  },
-  {
-    "title": "Part 4: Safety and governance for LLM systems: guardrails, PII, audit, and memory",
-    "link": "https://stackoverflow.blog/2026/10/07/part-4-safety-and-governance-for-llm-systems-guardrails-pii-audit-and-memory/",
-    "pubDate": "2026-10-07T20:48:55+00:00",
-    "date": "2026-10-07T20:48:55+00:00"
-  },
-  {
-    "title": "Part 3: Knowing when your agent doesn’t know: the confidence layer",
-    "link": "https://stackoverflow.blog/2026/10/07/part-3-knowing-when-your-agent-doesn-t-know-the-confidence-layer/",
-    "pubDate": "2026-10-07T20:40:29+00:00",
-    "date": "2026-10-07T20:40:29+00:00"
   }
 ]
