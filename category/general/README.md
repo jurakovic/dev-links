@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-07 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-05 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>
 
@@ -42,9 +45,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-25 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[You Don’t Get Paid For What You Did, But For What You’re Going To Do](https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-23 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[Notes on OpenAI's perplexity reveal](https://seangoedecke.com/notes-on-openais-perplexity-reveal/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-22 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Three Hundred Thousand](https://third-bit.com/2026/11/22/three-hundred-thousand/)</small>

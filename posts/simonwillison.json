@@ -1,5 +1,11 @@
 [
   {
+    "title": "LLM UI Smells & How to Avoid Them",
+    "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "pubDate": "2026-12-07T05:33:18+00:00",
+    "date": "2026-12-07T05:33:18+00:00"
+  },
+  {
     "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
     "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
     "pubDate": "2026-12-06T21:40:29+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
     "pubDate": "2026-11-19T20:43:57+00:00",
     "date": "2026-11-19T20:43:57+00:00"
-  },
-  {
-    "title": "llm-gemini 0.38",
-    "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-    "pubDate": "2026-11-18T23:59:20+00:00",
-    "date": "2026-11-18T23:59:20+00:00"
   }
 ]

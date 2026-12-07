@@ -8,6 +8,7 @@
 
 <small>Australian engineer who has worked at GitHub. Widely shared posts on how large tech companies actually work, staff-level engineering, and AI; also wrote a book about how the industry changed after 2021.</small>
 
+<small>2026-12-07 [Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/)</small>  
 <small>2026-12-04 [AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/)</small>  
 <small>2026-12-01 [You have to be disagreeable to use AI well](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)</small>  
 <small>2026-11-29 [Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/)</small>  
