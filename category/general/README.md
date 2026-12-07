@@ -272,7 +272,7 @@
 <small>[Entrepreneurialism](https://neilonsoftware.com/2023/09/08/entrepreneurialism/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) <small>2023-07-25 [neilonsoftware](../../blog/neilonsoftware.md)</small>  
-<small>[How to Migrate from a Legacy System](https://neilonsoftware.com/2023/07/25/how-to-migrate-from-a-legacy-system/)</small>
+<small>[How to Migrate from a Legacy System](https://www.neilonsoftware.com/2023/07/25/how-to-migrate-from-a-legacy-system/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sizovs.png) <small>2023-03-12 [sizovs](../../blog/sizovs.md)</small>  
 <small>[Choose boring tools](https://sizovs.net/boring/)</small>
