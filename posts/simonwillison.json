@@ -1,5 +1,17 @@
 [
   {
+    "title": "datasette-llm 0.3a0",
+    "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "pubDate": "2026-12-07T07:03:41+00:00",
+    "date": "2026-12-08T05:01:18+00:00"
+  },
+  {
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "link": "https://simonwillison.net/2026/Dec/7/llm/",
+    "pubDate": "2026-12-07T23:57:32+00:00",
+    "date": "2026-12-07T23:57:32+00:00"
+  },
+  {
     "title": "A web app for running live transcription through Cohere Transcribe 2",
     "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "pubDate": "2026-12-07T21:46:56+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
     "pubDate": "2026-11-20T19:21:49+00:00",
     "date": "2026-11-20T19:21:49+00:00"
-  },
-  {
-    "title": "Quoting Levent Alpöge",
-    "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-    "pubDate": "2026-11-20T16:30:48+00:00",
-    "date": "2026-11-20T16:30:48+00:00"
-  },
-  {
-    "title": "Token fraud is here and it’s BAD (YouTube)",
-    "link": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-    "pubDate": "2026-11-20T02:49:57+00:00",
-    "date": "2026-11-20T02:49:57+00:00"
   }
 ]
