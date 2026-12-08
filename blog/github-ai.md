@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) [The GitHub Blog: AI & ML](https://github.blog/ai-and-ml/) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-08 [Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)</small>  
 <small>2026-12-07 [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)</small>  
 <small>2026-12-02 [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)</small>  
 <small>2026-11-30 [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)</small>  

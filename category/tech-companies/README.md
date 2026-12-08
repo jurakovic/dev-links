@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-08 [github-ai](../../blog/github-ai.md)</small>  
+<small>[Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-08 [github-eng](../../blog/github-eng.md)</small>  
+<small>[Secure your repository in two minutes with gh secure](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-08 [stackoverflow](../../blog/stackoverflow.md)</small>  
 <small>[The real economics of AI inference](https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/)</small>
 
@@ -48,12 +54,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-11-30 [github-eng](../../blog/github-eng.md)</small>  
 <small>[Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-11-25 [github-ai](../../blog/github-ai.md)</small>  
-<small>[Art of play in the age of AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-11-25 [github-eng](../../blog/github-eng.md)</small>  
-<small>[Art of play in the age of AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/netflix.png) <small>2026-11-17 [netflix](../../blog/netflix.md)</small>  
 <small>[Engineering AI Discover](https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4)</small>

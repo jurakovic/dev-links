@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-08 [swizec](../../blog/swizec.md)</small>  
+<small>[If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
+<small>[In the Short Run, I'm Unemployed](https://third-bit.com/2026/12/08/in-the-short-run-im-unemployed/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Workshop Proposal](https://third-bit.com/2026/12/08/workshop-proposal/)</small>
 
@@ -51,9 +57,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-25 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[You Don’t Get Paid For What You Did, But For What You’re Going To Do](https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-22 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Three Hundred Thousand](https://third-bit.com/2026/11/22/three-hundred-thousand/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-20 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: November 20](https://martinfowler.com/fragments/2026-11-20.html)</small>
@@ -117,9 +120,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-10-14 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Red-Green-Refactor Moves Into the Harness](https://paulhammant.com/2026/10/14/red-green-refactor-moves-into-the-harness/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-10-08 [swizec](../../blog/swizec.md)</small>  
-<small>[When code is cheap, judgement becomes the job](https://swizec.com/blog/when-code-is-cheap-judgement-becomes-the-job)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nooneshappy.png) <small>2026-09-28 [nooneshappy](../../blog/nooneshappy.md)</small>  
 <small>[Anthropic’s Claude Max Plans Are Misleading at Best](https://nooneshappy.com/article/anthropics-claude-max-plans-are-misleading-at-best/)</small>

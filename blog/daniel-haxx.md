@@ -8,6 +8,7 @@
 
 <small>Founder and lead developer of curl, which has been a full-time job through wolfSSL. Has been active in the IETF HTTP and QUIC working groups. The blog covers curl releases, security vulnerabilities, open-source maintenance and the flood of AI-generated bug reports.</small>
 
+<small>2026-12-08 [A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)</small>  
 <small>2026-11-18 [curl on OSS-Scanner](https://daniel.haxx.se/blog/2026/11/18/curl-on-oss-scanner/)</small>  
 <small>2026-11-17 [The curl 30 years gource](https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/)</small>  
 <small>2026-11-16 [Actual curl rewrites in rust](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/)</small>  

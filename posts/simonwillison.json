@@ -1,5 +1,17 @@
 [
   {
+    "title": "Earshot: speech to text that stays on your device",
+    "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+    "pubDate": "2026-12-08T22:38:00+00:00",
+    "date": "2026-12-08T22:38:00+00:00"
+  },
+  {
+    "title": "Quoting Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "pubDate": "2026-12-08T19:17:25+00:00",
+    "date": "2026-12-08T19:17:25+00:00"
+  },
+  {
     "title": "datasette-llm 0.3a0",
     "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
     "pubDate": "2026-12-07T07:03:41+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/21/muru/",
     "pubDate": "2026-11-21T23:56:28+00:00",
     "date": "2026-11-21T23:56:28+00:00"
-  },
-  {
-    "title": "llm-gemini 0.38.1",
-    "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-    "pubDate": "2026-11-20T03:01:57+00:00",
-    "date": "2026-11-21T23:01:28+00:00"
-  },
-  {
-    "title": "Quoting Ravi Vakil",
-    "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-    "pubDate": "2026-11-20T19:21:49+00:00",
-    "date": "2026-11-20T19:21:49+00:00"
   }
 ]

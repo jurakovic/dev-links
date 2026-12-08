@@ -1,5 +1,11 @@
 [
   {
+    "title": ".NET and .NET Framework December 2026 servicing updates",
+    "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+    "pubDate": "2026-12-08T22:35:06+00:00",
+    "date": "2026-12-08T22:35:06+00:00"
+  },
+  {
     "title": "Add semantic search to Jellyfin with the .NET AI stack",
     "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
     "pubDate": "2026-12-07T18:05:00+00:00",

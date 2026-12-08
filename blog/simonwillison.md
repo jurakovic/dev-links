@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-08 [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)</small>  
+<small>2026-12-08 [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)</small>  
 <small>2026-12-08 [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>  
 <small>2026-12-07 [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)</small>  
 <small>2026-12-07 [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-23 [Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)</small>  
 <small>2026-11-23 [datasette 1.0a44](https://simonwillison.net/2026/Nov/23/datasette/)</small>  
 <small>2026-11-21 [Muru](https://simonwillison.net/2026/Nov/21/muru/)</small>  
-<small>2026-11-21 [llm-gemini 0.38.1](https://simonwillison.net/2026/Nov/20/llm-gemini/)</small>  
-<small>2026-11-20 [Quoting Ravi Vakil](https://simonwillison.net/2026/Nov/20/ravi-vakil/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

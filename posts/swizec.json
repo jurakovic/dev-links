@@ -1,5 +1,11 @@
 [
   {
+    "title": "If you liked it you shoulda put a linter on it",
+    "link": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
+    "pubDate": "2026-12-08T00:00:00+00:00",
+    "date": "2026-12-08T23:01:49+00:00"
+  },
+  {
     "title": "Hillclimbing your prompts",
     "link": "https://swizec.com/blog/hillclimbing-your-prompts",
     "pubDate": "2026-11-25T00:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://swizec.com/blog/small-projects-clear-scope",
     "pubDate": "2026-01-10T00:00:00+00:00",
     "date": "2026-01-10T00:00:00+00:00"
-  },
-  {
-    "title": "A better way to end-to-end test your webapp",
-    "link": "https://swizec.com/blog/a-better-way-to-end-to-end-test-your-webapp",
-    "pubDate": "2026-01-06T00:00:00+00:00",
-    "date": "2026-01-06T00:00:00+00:00"
   }
 ]
