@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-08 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Frozen Evidence Registry](https://agentic-patterns.com/patterns/frozen-evidence-registry)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-08 [vtrivedy](../../blog/vtrivedy.md)</small>  
+<small>[A Short Guide to Responsible Tokenmaxxing Over the Holidays](https://vtrivedy.com/posts/tokenmaxxing-over-the-holidays/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>
 
@@ -63,9 +69,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Dual LLM Pattern](https://agentic-patterns.com/patterns/dual-llm-pattern)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Dual-Speed Realtime Architecture (Talker-Reasoner)](https://agentic-patterns.com/patterns/dual-speed-talker-reasoner-architecture)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-25 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>
@@ -258,9 +261,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2025-11-25 [vtrivedy](../../blog/vtrivedy.md)</small>  
 <small>[Agents Should Be More Opinionated](https://vtrivedy.com/posts/agents-should-be-more-opinionated/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2025-10-24 [vtrivedy](../../blog/vtrivedy.md)</small>  
-<small>[The Modern Planning Agent is Really a Dynamic, Adaptive Workflow Generator](https://vtrivedy.com/posts/modern-planning-agent-dynamic-adaptive-workflow-generator/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steipete.png) <small>2025-10-14 [steipete](../../blog/steipete.md)</small>  
 <small>[Just Talk To It - the no-bs Way of Agentic Engineering](https://steipete.me/posts/just-talk-to-it/)</small>

@@ -1,5 +1,11 @@
 [
   {
+    "title": "The real economics of AI inference",
+    "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+    "pubDate": "2026-12-08T08:40:00+00:00",
+    "date": "2026-12-08T08:40:00+00:00"
+  },
+  {
     "title": "Why git blame is not enough to trace a production bug",
     "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
     "pubDate": "2026-12-07T21:39:08+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/09/taking-a-look-under-your-agent-s-hood/",
     "pubDate": "2026-10-09T07:40:00+00:00",
     "date": "2026-10-09T07:40:00+00:00"
-  },
-  {
-    "title": "Part 5: Operating an LLM system: observability, cost, routing, and the platform underneath",
-    "link": "https://stackoverflow.blog/2026/10/08/part-5-operating-an-llm-system-observability-cost-routing-and-the-platform-underneath/",
-    "pubDate": "2026-10-08T20:08:53+00:00",
-    "date": "2026-10-08T20:08:53+00:00"
   }
 ]

@@ -8,6 +8,7 @@
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 
+<small>2026-12-08 [Frozen Evidence Registry](https://agentic-patterns.com/patterns/frozen-evidence-registry)</small>  
 <small>2026-11-26 [Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>  
 <small>2026-11-26 [Debiased LLM-as-a-Judge Evaluation](https://agentic-patterns.com/patterns/debiased-llm-as-a-judge-evaluation)</small>  
 <small>2026-11-26 [Delegated User Authorization (OAuth Token Exchange)](https://agentic-patterns.com/patterns/delegated-user-auth-token-exchange)</small>  
