@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Workshop Proposal](https://third-bit.com/2026/12/08/workshop-proposal/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-08 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Human Need: Flow](https://newsletter.kentbeck.com/p/human-need-flow)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-07 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/)</small>
 
@@ -49,9 +55,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-22 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Three Hundred Thousand](https://third-bit.com/2026/11/22/three-hundred-thousand/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-22 [third-bit](../../blog/third-bit.md)</small>  
-<small>[My Latest Theory](https://third-bit.com/2026/11/22/my-latest-theory/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-20 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: November 20](https://martinfowler.com/fragments/2026-11-20.html)</small>
 
@@ -78,9 +81,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-12 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[“Toil” is Contextual](https://newsletter.kentbeck.com/p/toil-is-contextual)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-09 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Thinkie: What Fact?](https://newsletter.kentbeck.com/p/thinkie-what-fact)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-07 [swizec](../../blog/swizec.md)</small>  
 <small>[How do we auto-approve and merge 60% of PRs?](https://swizec.com/blog/how-do-we-auto-approve-and-merge-60p-of-prs)</small>

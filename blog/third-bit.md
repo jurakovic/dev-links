@@ -8,6 +8,7 @@
 
 <small>Co-founder of Software Carpentry; editor of Beautiful Code, Making Software and The Architecture of Open Source Applications, and author of Teaching Tech Together and Software Design by Example. Has worked at the University of Toronto, RStudio and Plotly, and posted in September 2026 about looking for work. Writes about teaching programming and research software, about Frml, a small language written to learn how program verification works, and about using LLMs to generate and describe lessons.</small>
 
+<small>2026-12-08 [Workshop Proposal](https://third-bit.com/2026/12/08/workshop-proposal/)</small>  
 <small>2026-12-03 [Bram in Brief](https://third-bit.com/2026/12/03/bram-in-brief/)</small>  
 <small>2026-11-29 [LLM Summaries of Lessons](https://third-bit.com/2026/11/29/llm-summaries-of-lessons/)</small>  
 <small>2026-11-28 [Describing a Lesson](https://third-bit.com/2026/11/28/describing-a-lesson/)</small>  
