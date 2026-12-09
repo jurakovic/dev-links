@@ -8,6 +8,8 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-09 [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>  
+<small>2026-12-08 [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)</small>  
 <small>2026-12-08 [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)</small>  
 <small>2026-12-08 [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)</small>  
 <small>2026-12-08 [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>  
@@ -56,7 +58,5 @@
 <small>2026-11-23 [Ladybird's first alpha release](https://simonwillison.net/2026/Nov/23/ladybird/)</small>  
 <small>2026-11-23 [llm-glm 0.1](https://simonwillison.net/2026/Nov/23/llm-glm/)</small>  
 <small>2026-11-23 [Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)</small>  
-<small>2026-11-23 [datasette 1.0a44](https://simonwillison.net/2026/Nov/23/datasette/)</small>  
-<small>2026-11-21 [Muru](https://simonwillison.net/2026/Nov/21/muru/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

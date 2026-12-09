@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-09 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)</small>
 
@@ -24,12 +30,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-07 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-07 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>
