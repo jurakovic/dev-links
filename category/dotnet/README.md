@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-09 [dotnet](../../blog/dotnet.md)</small>  
+<small>[Serve open models with vLLM, .NET, and Aspire](https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-08 [dotnet](../../blog/dotnet.md)</small>  
 <small>[.NET and .NET Framework December 2026 servicing updates](https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/)</small>
 
@@ -87,9 +90,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-11-24 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Invariant culture string interpolation with \[InterpolatedStringHandler\]](https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-23 [dotnet](../../blog/dotnet.md)</small>  
-<small>[Run local models in your .NET apps with Llama on Windows](https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/devlead.png) <small>2026-11-22 [devlead](../../blog/devlead.md)</small>  
 <small>[Community projects at .NET Conf 2026, my favorites](https://www.devlead.se/posts/2026/2026-11-22-dotnetconf-2026-community-projects)</small>

@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-09 [techtrenches](../../blog/techtrenches.md)</small>  
+<small>[Ownership Is What They Call It When Nobody Else Is Left](https://techtrenches.dev/p/ownership-is-what-they-call-it-when)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-09 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)</small>
 
@@ -102,9 +105,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-11-06 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[Is Planned Obsolescence in Electronic Music Hardware going the way of the Dodo?](http://willemvandenende.com/blog/engineering/is-planned-obsolescence-in-electronic-music-hardware-going-the-way-of-the-dodo)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-11-04 [techtrenches](../../blog/techtrenches.md)</small>  
-<small>[Who Checks the Boring Layer](https://techtrenches.dev/p/who-checks-the-boring-layer)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-11-04 [brethorsting](../../blog/brethorsting.md)</small>  
 <small>[Prompting Is Programming](https://www.brethorsting.com/blog/2026/11/prompting-is-programming/)</small>

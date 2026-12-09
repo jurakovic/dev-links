@@ -1,5 +1,17 @@
 [
   {
+    "title": "Creative coding from algoraves to quantum computing",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "pubDate": "2026-12-09T18:29:37+00:00",
+    "date": "2026-12-09T18:29:37+00:00"
+  },
+  {
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "pubDate": "2026-12-09T17:01:50+00:00",
+    "date": "2026-12-09T17:01:50+00:00"
+  },
+  {
     "title": "Secure your repository in two minutes with gh secure",
     "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
     "pubDate": "2026-12-08T20:06:26+00:00",

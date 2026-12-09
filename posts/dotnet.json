@@ -1,5 +1,11 @@
 [
   {
+    "title": "Serve open models with vLLM, .NET, and Aspire",
+    "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+    "pubDate": "2026-12-09T18:05:00+00:00",
+    "date": "2026-12-09T18:05:00+00:00"
+  },
+  {
     "title": ".NET and .NET Framework December 2026 servicing updates",
     "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
     "pubDate": "2026-12-08T22:35:06+00:00",

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Speck: We moved the agent, not the work",
+    "link": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+    "pubDate": "2026-12-09T18:24:35+00:00",
+    "date": "2026-12-09T18:24:35+00:00"
+  },
+  {
     "title": "Shipyard: How We Built Slack’s Next-Generation EC2 Platform",
     "link": "https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/",
     "pubDate": "2026-07-14T16:10:08+00:00",
