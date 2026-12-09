@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-09 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Separate Idea Generation from Evaluation](https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-08 [swizec](../../blog/swizec.md)</small>  
 <small>[If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>
 
@@ -81,9 +84,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-12 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Bliki: Generated Glossary](https://martinfowler.com/bliki/GeneratedGlossary.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-12 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[“Toil” is Contextual](https://newsletter.kentbeck.com/p/toil-is-contextual)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-07 [swizec](../../blog/swizec.md)</small>  
 <small>[How do we auto-approve and merge 60% of PRs?](https://swizec.com/blog/how-do-we-auto-approve-and-merge-60p-of-prs)</small>

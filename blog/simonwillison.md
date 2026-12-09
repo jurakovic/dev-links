@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-09 [Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)</small>  
 <small>2026-12-09 [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)</small>  
 <small>2026-12-09 [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)</small>  
 <small>2026-12-09 [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-11-24 [datasette-charts 0.1a0](https://simonwillison.net/2026/Nov/23/datasette-charts/)</small>  
 <small>2026-11-24 [datasette-agent 0.7a1](https://simonwillison.net/2026/Nov/24/datasette-agent/)</small>  
 <small>2026-11-23 [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54/)</small>  
-<small>2026-11-23 [Ladybird's first alpha release](https://simonwillison.net/2026/Nov/23/ladybird/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

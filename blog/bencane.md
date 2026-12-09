@@ -8,6 +8,7 @@
 
 <small>Has been a Distinguished Engineer at American Express, working on the architecture of its payments platform. Short posts on distributed systems, reliability and architecture: timeouts, retries, queues, latency and gRPC.</small>
 
+<small>2026-12-09 [Influence is an engineering skill](https://bencane.com/posts/2026-12-09-influence-is-an-engineering-skill/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-12-02 [Designing for Migration](https://bencane.com/posts/2026-12-02-designing-for-migration/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-11-25 [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-11-19 [Before improving a system, decide how you’ll measure the result](https://bencane.com/posts/2026-11-18-measure-to-improve/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
