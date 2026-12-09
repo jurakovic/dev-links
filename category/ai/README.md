@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-09 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Progressive Document Navigation and Deterministic Verification](https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-09 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-09 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-09 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>
 
@@ -12,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-08 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Consequence-Family Coverage Audit](https://agentic-patterns.com/patterns/consequence-family-coverage-audit)</small>
@@ -27,9 +33,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-08 [vtrivedy](../../blog/vtrivedy.md)</small>  
 <small>[A Short Guide to Responsible Tokenmaxxing Over the Holidays](https://vtrivedy.com/posts/tokenmaxxing-over-the-holidays/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-08 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>
@@ -66,9 +69,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Debiased LLM-as-a-Judge Evaluation](https://agentic-patterns.com/patterns/debiased-llm-as-a-judge-evaluation)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-25 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>

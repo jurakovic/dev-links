@@ -1,5 +1,17 @@
 [
   {
+    "title": "datasette 0.65.7",
+    "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+    "pubDate": "2026-12-08T03:34:43+00:00",
+    "date": "2026-12-09T11:01:18+00:00"
+  },
+  {
+    "title": "datasette 1.0a48",
+    "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "pubDate": "2026-12-09T05:52:48+00:00",
+    "date": "2026-12-09T05:52:48+00:00"
+  },
+  {
     "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
     "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
     "pubDate": "2026-12-09T04:01:29+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
     "pubDate": "2026-11-23T21:46:35+00:00",
     "date": "2026-11-23T21:46:35+00:00"
-  },
-  {
-    "title": "llm-glm 0.1",
-    "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-    "pubDate": "2026-11-23T20:19:15+00:00",
-    "date": "2026-11-23T20:19:15+00:00"
-  },
-  {
-    "title": "Select Styling Specimens",
-    "link": "https://simonwillison.net/2026/Nov/22/select-styling/",
-    "pubDate": "2026-11-22T19:45:06+00:00",
-    "date": "2026-11-23T05:01:16+00:00"
   }
 ]

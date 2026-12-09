@@ -1,5 +1,11 @@
 [
   {
+    "title": "Azure SQL Managed Instance: Prepare for SQL Server 2022 update policy retirement",
+    "link": "https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-prepare-for-sql-server-2022-update/ba-p/4580379",
+    "pubDate": "2026-12-08T20:12:55+00:00",
+    "date": "2026-12-09T11:01:12+00:00"
+  },
+  {
     "title": "From Discovery to Defense: Advancing Security Across Azure Databases with AI",
     "link": "https://techcommunity.microsoft.com/t5/azure-sql-blog/from-discovery-to-defense-advancing-security-across-azure/ba-p/4572233",
     "pubDate": "2026-12-01T15:25:43+00:00",

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Progressive Document Navigation and Deterministic Verification",
+    "link": "https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification",
+    "pubDate": "2026-12-09T00:00:00+00:00",
+    "date": "2026-12-09T11:01:37+00:00"
+  },
+  {
     "title": "Consequence-Family Coverage Audit",
     "link": "https://agentic-patterns.com/patterns/consequence-family-coverage-audit",
     "pubDate": "2026-12-08T00:00:00+00:00",
