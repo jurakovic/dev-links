@@ -4,6 +4,21 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Compounding Engineering Pattern](https://agentic-patterns.com/patterns/compounding-engineering-pattern)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Context Window Anxiety Management](https://agentic-patterns.com/patterns/context-window-anxiety-management)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Deterministic Security Scanning Build Loop](https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Elapsed-Time Signals](https://agentic-patterns.com/patterns/elapsed-time-signals)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Feature List as Immutable Contract](https://agentic-patterns.com/patterns/feature-list-as-immutable-contract)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-10 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)</small>
 
@@ -21,18 +36,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-09 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Ownership Is What They Call It When Nobody Else Is Left](https://techtrenches.dev/p/ownership-is-what-they-call-it-when)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-09 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Progressive Document Navigation and Deterministic Verification](https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-08 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Consequence-Family Coverage Audit](https://agentic-patterns.com/patterns/consequence-family-coverage-audit)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-08 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Workspace-Native Multi-Agent Orchestration](https://agentic-patterns.com/patterns/workspace-native-multi-agent-orchestration)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-08 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Frozen Evidence Registry](https://agentic-patterns.com/patterns/frozen-evidence-registry)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-08 [vtrivedy](../../blog/vtrivedy.md)</small>  
 <small>[A Short Guide to Responsible Tokenmaxxing Over the Holidays](https://vtrivedy.com/posts/tokenmaxxing-over-the-holidays/)</small>
@@ -69,9 +72,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-11-26 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Nobody Read the Thread](https://techtrenches.dev/p/nobody-read-the-thread)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-11-26 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-25 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>

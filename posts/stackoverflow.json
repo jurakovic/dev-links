@@ -1,5 +1,11 @@
 [
   {
+    "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+    "link": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+    "pubDate": "2026-12-10T18:00:00+00:00",
+    "date": "2026-12-10T17:01:42+00:00"
+  },
+  {
     "title": "The real economics of AI inference",
     "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
     "pubDate": "2026-12-08T08:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/09/a-treatise-on-model-oriented-programming-languages/",
     "pubDate": "2026-10-09T14:59:04+00:00",
     "date": "2026-10-09T14:59:04+00:00"
-  },
-  {
-    "title": "Taking a look under your agent’s hood",
-    "link": "https://stackoverflow.blog/2026/10/09/taking-a-look-under-your-agent-s-hood/",
-    "pubDate": "2026-10-09T07:40:00+00:00",
-    "date": "2026-10-09T07:40:00+00:00"
   }
 ]

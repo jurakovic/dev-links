@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-10 [No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?](https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/)</small>  
 <small>2026-12-08 [The real economics of AI inference](https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/)</small>  
 <small>2026-12-07 [Why git blame is not enough to trace a production bug](https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/)</small>  
 <small>2026-12-07 [AI won't replace project managers, but it is reshaping how work gets done](https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-13 [Keep calm and call clone with Rust](https://stackoverflow.blog/2026/10/13/keep-calm-and-call-clone-with-rust/)</small>  
 <small>2026-10-12 [Beyond the AI noise: How Stack Overflow is rethinking tech hiring](https://stackoverflow.blog/2026/10/12/beyond-the-ai-noise-how-stack-overflow-is-rethinking-tech-hiring/)</small>  
 <small>2026-10-09 [A Treatise on Model Oriented Programming Languages](https://stackoverflow.blog/2026/10/09/a-treatise-on-model-oriented-programming-languages/)</small>  
-<small>2026-10-09 [Taking a look under your agent’s hood](https://stackoverflow.blog/2026/10/09/taking-a-look-under-your-agent-s-hood/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

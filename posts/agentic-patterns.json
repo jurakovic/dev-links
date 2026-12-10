@@ -1,5 +1,59 @@
 [
   {
+    "title": "Compounding Engineering Pattern",
+    "link": "https://agentic-patterns.com/patterns/compounding-engineering-pattern",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Context Window Anxiety Management",
+    "link": "https://agentic-patterns.com/patterns/context-window-anxiety-management",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Deterministic Security Scanning Build Loop",
+    "link": "https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Elapsed-Time Signals",
+    "link": "https://agentic-patterns.com/patterns/elapsed-time-signals",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Feature List as Immutable Contract",
+    "link": "https://agentic-patterns.com/patterns/feature-list-as-immutable-contract",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Harness Problem Report Tool",
+    "link": "https://agentic-patterns.com/patterns/harness-problem-report-tool",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Progressive Autonomy with Model Evolution",
+    "link": "https://agentic-patterns.com/patterns/progressive-autonomy-with-model-evolution",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Sub-Agent Spawning",
+    "link": "https://agentic-patterns.com/patterns/sub-agent-spawning",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
+    "title": "Tool Use Steering via Prompting",
+    "link": "https://agentic-patterns.com/patterns/tool-use-steering-via-prompting",
+    "pubDate": "2026-12-10T00:00:00+00:00",
+    "date": "2026-12-10T17:02:01+00:00"
+  },
+  {
     "title": "Progressive Document Navigation and Deterministic Verification",
     "link": "https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification",
     "pubDate": "2026-12-09T00:00:00+00:00",

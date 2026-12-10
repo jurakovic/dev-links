@@ -8,6 +8,15 @@
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 
+<small>2026-12-10 [Compounding Engineering Pattern](https://agentic-patterns.com/patterns/compounding-engineering-pattern)</small>  
+<small>2026-12-10 [Context Window Anxiety Management](https://agentic-patterns.com/patterns/context-window-anxiety-management)</small>  
+<small>2026-12-10 [Deterministic Security Scanning Build Loop](https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop)</small>  
+<small>2026-12-10 [Elapsed-Time Signals](https://agentic-patterns.com/patterns/elapsed-time-signals)</small>  
+<small>2026-12-10 [Feature List as Immutable Contract](https://agentic-patterns.com/patterns/feature-list-as-immutable-contract)</small>  
+<small>2026-12-10 [Harness Problem Report Tool](https://agentic-patterns.com/patterns/harness-problem-report-tool)</small>  
+<small>2026-12-10 [Progressive Autonomy with Model Evolution](https://agentic-patterns.com/patterns/progressive-autonomy-with-model-evolution)</small>  
+<small>2026-12-10 [Sub-Agent Spawning](https://agentic-patterns.com/patterns/sub-agent-spawning)</small>  
+<small>2026-12-10 [Tool Use Steering via Prompting](https://agentic-patterns.com/patterns/tool-use-steering-via-prompting)</small>  
 <small>2026-12-09 [Progressive Document Navigation and Deterministic Verification](https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification)</small>  
 <small>2026-12-08 [Consequence-Family Coverage Audit](https://agentic-patterns.com/patterns/consequence-family-coverage-audit)</small>  
 <small>2026-12-08 [Workspace-Native Multi-Agent Orchestration](https://agentic-patterns.com/patterns/workspace-native-multi-agent-orchestration)</small>  

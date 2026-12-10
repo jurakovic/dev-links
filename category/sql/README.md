@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-10 [brentozar](../../blog/brentozar.md)</small>  
+<small>[\[Video\] Office Hours Fireside Chat in Las Vegas](https://www.brentozar.com/archive/2026/12/video-office-hours-fireside-chat-in-las-vegas/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-09 [brentozar](../../blog/brentozar.md)</small>  
 <small>[How to Do a Free Database Health Check with ChatGPT, Claude, or Copilot](https://www.brentozar.com/archive/2026/12/how-to-do-a-free-database-health-check-with-chatgpt-claude-or-copilot/)</small>
 
@@ -24,9 +27,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-01 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
 <small>[From Discovery to Defense: Advancing Security Across Azure Databases with AI](https://techcommunity.microsoft.com/t5/azure-sql-blog/from-discovery-to-defense-advancing-security-across-azure/ba-p/4572233)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-01 [brentozar](../../blog/brentozar.md)</small>  
-<small>[Who’s Hiring Database People? December 2026 Edition](https://www.brentozar.com/archive/2026/12/whos-hiring-database-people-december-2026-edition/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-30 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Your server wasn’t slow, it was waiting. We fixed it with this paper](https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/)</small>
