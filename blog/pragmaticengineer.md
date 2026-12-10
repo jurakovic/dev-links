@@ -8,6 +8,7 @@
 
 <small>Writes The Pragmatic Engineer, which became the most popular tech newsletter on Substack. Previously an engineering manager at Uber and an engineer at Skyscanner and Skype/Microsoft. Author of The Software Engineer's Guidebook and host of The Pragmatic Engineer podcast. The feed carries the newsletter's posts, such as the "The Pulse" news roundups on AI at tech companies, layoffs and outages.</small>
 
+<small>2026-12-10 [The Pulse: new gig offers devs $150-$250/hour to train AI models](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/)</small>  
 <small>2026-12-03 [The Pulse: Is Amazon’s writing culture collapsing because of AI?](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/)</small>  
 <small>2026-11-19 [The Pulse: What can we learn from the Railway hack?](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/)</small>  
 <small>2026-11-12 [The Pulse: Details of incident.io’s AI spend](https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/)</small>  

@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-10 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-10 [third-bit](../../blog/third-bit.md)</small>  
+<small>[PyCon 2027 Tutorial Proposal](https://third-bit.com/2026/12/10/pycon-tutorial-proposal/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-10 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
+<small>[The Pulse: new gig offers devs $150-$250/hour to train AI models](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-09 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Separate Idea Generation from Evaluation](https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9)</small>
 
@@ -48,12 +57,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-29 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-28 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Describing a Lesson](https://third-bit.com/2026/11/28/describing-a-lesson/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-11-27 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[Who gets to decide if something is written by AI?](https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-25 [swizec](../../blog/swizec.md)</small>  
 <small>[Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>
@@ -108,9 +111,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-10-23 [daverupert](../../blog/daverupert.md)</small>  
 <small>[Bad at email](https://daverupert.com/2026/10/bad-at-email/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-10-22 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
-<small>[The Pulse: Anthropic builds its own source control system](https://blog.pragmaticengineer.com/the-pulse-anthropic-builds-its-own-source-control-system/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-10-20 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Coding Agents Guess Which Tests to Run. They Should Look It Up.](https://paulhammant.com/2026/10/20/agents-guess-which-tests-to-run/)</small>
