@@ -1,5 +1,29 @@
 [
   {
+    "title": "PSF Fundraiser campaign for 2026",
+    "link": "https://simonwillison.net/2026/Dec/10/donate/",
+    "pubDate": "2026-12-10T01:39:20+00:00",
+    "date": "2026-12-10T01:39:20+00:00"
+  },
+  {
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "pubDate": "2026-12-09T23:56:27+00:00",
+    "date": "2026-12-09T23:56:27+00:00"
+  },
+  {
+    "title": "datasette-llama-server-mac 1.1.1a0",
+    "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "pubDate": "2026-12-09T22:58:54+00:00",
+    "date": "2026-12-09T22:58:54+00:00"
+  },
+  {
+    "title": "datasette-llama-server 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "pubDate": "2026-12-09T22:49:53+00:00",
+    "date": "2026-12-09T22:49:53+00:00"
+  },
+  {
     "title": "Datasette release notes to Markdown",
     "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
     "pubDate": "2026-12-07T02:22:36+00:00",
@@ -274,29 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
     "pubDate": "2026-11-24T16:53:59+00:00",
     "date": "2026-11-24T23:01:22+00:00"
-  },
-  {
-    "title": "datasette-charts 0.2a0",
-    "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-    "pubDate": "2026-11-24T04:24:29+00:00",
-    "date": "2026-11-24T11:01:22+00:00"
-  },
-  {
-    "title": "datasette-charts 0.1a0",
-    "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-    "pubDate": "2026-11-23T00:37:20+00:00",
-    "date": "2026-11-24T05:01:19+00:00"
-  },
-  {
-    "title": "datasette-agent 0.7a1",
-    "link": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-    "pubDate": "2026-11-24T03:45:57+00:00",
-    "date": "2026-11-24T03:45:57+00:00"
-  },
-  {
-    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-    "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-    "pubDate": "2026-11-23T23:40:49+00:00",
-    "date": "2026-11-23T23:40:49+00:00"
   }
 ]

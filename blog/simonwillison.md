@@ -8,6 +8,10 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-10 [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)</small>  
+<small>2026-12-09 [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)</small>  
+<small>2026-12-09 [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)</small>  
+<small>2026-12-09 [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)</small>  
 <small>2026-12-09 [Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)</small>  
 <small>2026-12-09 [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)</small>  
 <small>2026-12-09 [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)</small>  
@@ -54,9 +58,5 @@
 <small>2026-11-25 [Quoting Scott Aaronson](https://simonwillison.net/2026/Nov/25/scott-aaronson/)</small>  
 <small>2026-11-24 [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)</small>  
 <small>2026-11-24 [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)</small>  
-<small>2026-11-24 [datasette-charts 0.2a0](https://simonwillison.net/2026/Nov/24/datasette-charts/)</small>  
-<small>2026-11-24 [datasette-charts 0.1a0](https://simonwillison.net/2026/Nov/23/datasette-charts/)</small>  
-<small>2026-11-24 [datasette-agent 0.7a1](https://simonwillison.net/2026/Nov/24/datasette-agent/)</small>  
-<small>2026-11-23 [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://simonwillison.net/2026/Nov/23/glm-54/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
