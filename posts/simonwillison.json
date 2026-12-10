@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Claude Model 4",
+    "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "pubDate": "2026-12-10T07:35:15+00:00",
+    "date": "2026-12-10T07:35:15+00:00"
+  },
+  {
     "title": "PSF Fundraiser campaign for 2026",
     "link": "https://simonwillison.net/2026/Dec/10/donate/",
     "pubDate": "2026-12-10T01:39:20+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
     "pubDate": "2026-11-24T23:02:07+00:00",
     "date": "2026-11-24T23:02:07+00:00"
-  },
-  {
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-    "pubDate": "2026-11-24T16:53:59+00:00",
-    "date": "2026-11-24T23:01:22+00:00"
   }
 ]

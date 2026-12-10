@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-10 [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)</small>  
 <small>2026-12-10 [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)</small>  
 <small>2026-12-09 [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)</small>  
 <small>2026-12-09 [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-11-26 [datasette-charts 0.2a1](https://simonwillison.net/2026/Nov/24/datasette-charts-2/)</small>  
 <small>2026-11-25 [Quoting Scott Aaronson](https://simonwillison.net/2026/Nov/25/scott-aaronson/)</small>  
 <small>2026-11-24 [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)</small>  
-<small>2026-11-24 [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
