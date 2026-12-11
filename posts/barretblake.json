@@ -1,5 +1,11 @@
 [
   {
+    "title": "Your Year in Code: A 2026 Retro",
+    "link": "https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/",
+    "pubDate": "2026-12-11T13:00:00+00:00",
+    "date": "2026-12-11T13:00:00+00:00"
+  },
+  {
     "title": "What I Learned Letting AI Agents Run My Side Project for a Month",
     "link": "https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/",
     "pubDate": "2026-12-04T14:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/05/class-vs-struct-vs-record/",
     "pubDate": "2025-05-23T00:00:00+00:00",
     "date": "2025-05-23T00:00:00+00:00"
-  },
-  {
-    "title": "Past Is Not Prologue - #ScifiDevCon2025",
-    "link": "https://barretblake.dev/posts/development/2025/05/past-is-not-prologue-scifidevcon2025/",
-    "pubDate": "2025-05-20T13:14:26+00:00",
-    "date": "2025-05-20T13:14:26+00:00"
   }
 ]

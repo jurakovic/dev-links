@@ -1,5 +1,11 @@
 [
   {
+    "title": "Dispatches from O'Reilly: The interfaces are arriving",
+    "link": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
+    "pubDate": "2026-12-11T16:26:38+00:00",
+    "date": "2026-12-11T16:26:38+00:00"
+  },
+  {
     "title": "Turning watts into tokens without melting the rack",
     "link": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
     "pubDate": "2026-12-11T08:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/13/keep-calm-and-call-clone-with-rust/",
     "pubDate": "2026-10-13T07:40:00+00:00",
     "date": "2026-10-13T07:40:00+00:00"
-  },
-  {
-    "title": "Beyond the AI noise: How Stack Overflow is rethinking tech hiring",
-    "link": "https://stackoverflow.blog/2026/10/12/beyond-the-ai-noise-how-stack-overflow-is-rethinking-tech-hiring/",
-    "pubDate": "2026-10-12T14:00:00+00:00",
-    "date": "2026-10-12T14:00:00+00:00"
   }
 ]

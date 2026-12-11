@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-11 [barretblake](../../blog/barretblake.md)</small>  
+<small>[Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-11 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[What does an agent do when it sleeps?](https://bartwullems.blogspot.com/2026/12/what-does-agent-do-when-it-sleeps.html)</small>
 
@@ -168,9 +171,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-08-27 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Debugging my new network, when 10 Gigabit Ethernet Runs at 300 Megabits](https://www.hanselman.com/blog/debugging-my-new-network-when-10-gigabit-ethernet-runs-at-300-megabits)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-08-27 [barretblake](../../blog/barretblake.md)</small>  
-<small>[Multi-Tenant .NET, Part 4: Moving Day](https://barretblake.dev/posts/development/2026/08/multi-tenant-moving-day/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-08-23 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Migrating a Synology NAS to a UniFi UNAS Pro 8 with Robocopy, SMB Multichannel, and Surprising Performance Traps](https://www.hanselman.com/blog/migrating-a-synology-nas-to-a-unifi-unas-pro-8-with-robocopy-smb-multichannel-and-surprising-performance-traps)</small>

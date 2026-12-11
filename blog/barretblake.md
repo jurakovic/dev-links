@@ -8,6 +8,7 @@
 
 <small>.NET and Azure developer whose site also has podcasts and a "Silly Little Apps" section. Posts include a Multi-Tenant .NET series, self-hosted GitHub Actions runners, FastEndpoints, and who owns the architecture when AI writes the code.</small>
 
+<small>2026-12-11 [Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>  
 <small>2026-12-04 [What I Learned Letting AI Agents Run My Side Project for a Month](https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/)</small>  
 <small>2026-11-11 [File-Based Apps in .NET 11: Room to Grow](https://barretblake.dev/posts/development/2026/11/file-based-apps-dotnet-11/)</small>  
 <small>2026-09-23 [AI Wrote the Code. Now Who Owns the Architecture?](https://barretblake.dev/posts/development/2026/09/ai-wrote-the-code/)</small>  
@@ -57,6 +58,5 @@
 <small>2025-06-02 [Technical Debt - The Project Killer](https://barretblake.dev/posts/development/2025/06/technical-debt-the-project-killer/)</small>  
 <small>2025-05-30 [Getting Started with Entity Framework Core in .NET Aspire](https://barretblake.dev/posts/development/2025/06/getting-started-with-entity-framework-core-in-dotnet-aspire/)</small>  
 <small>2025-05-23 [C# - Class vs Struct vs Record](https://barretblake.dev/posts/development/2025/05/class-vs-struct-vs-record/)</small>  
-<small>2025-05-20 [Past Is Not Prologue - #ScifiDevCon2025](https://barretblake.dev/posts/development/2025/05/past-is-not-prologue-scifidevcon2025/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
