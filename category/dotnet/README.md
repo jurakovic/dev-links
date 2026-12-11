@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [visualstudio](../../blog/visualstudio.md)</small>  
+<small>[Anticipating complexity without overengineering your .NET applications](https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-09 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Serve open models with vLLM, .NET, and Aspire](https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/)</small>
 
@@ -81,9 +84,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Visual Studio November Update – Faster Workflows, Better Reviews](https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [visualstudio](../../blog/visualstudio.md)</small>  
-<small>[Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription](https://devblogs.microsoft.com/visualstudio/beyond-the-prompt-discovering-trusted-technical-perspectives-with-your-visual-studio-subscription/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Introducing DocumentExtractionClient (preview): Extract documents in .NET](https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/)</small>

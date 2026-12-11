@@ -1,5 +1,17 @@
 [
   {
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "pubDate": "2026-12-10T23:29:13+00:00",
+    "date": "2026-12-10T23:29:13+00:00"
+  },
+  {
+    "title": "sqlite-utils 4.3",
+    "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "pubDate": "2026-12-10T23:17:18+00:00",
+    "date": "2026-12-10T23:17:18+00:00"
+  },
+  {
     "title": "Quoting Claude Model 4",
     "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
     "pubDate": "2026-12-10T07:35:15+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
     "pubDate": "2026-11-24T06:07:19+00:00",
     "date": "2026-11-26T05:01:26+00:00"
-  },
-  {
-    "title": "Quoting Scott Aaronson",
-    "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-    "pubDate": "2026-11-25T23:26:32+00:00",
-    "date": "2026-11-25T23:26:32+00:00"
-  },
-  {
-    "title": "Three LLM inflection points in twelve months",
-    "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "pubDate": "2026-11-24T23:02:07+00:00",
-    "date": "2026-11-24T23:02:07+00:00"
   }
 ]

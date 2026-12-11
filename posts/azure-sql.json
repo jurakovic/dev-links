@@ -1,5 +1,11 @@
 [
   {
+    "title": "Year in Review: Microsoft SQL updates in 2026",
+    "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
+    "pubDate": "2026-12-10T17:37:42+00:00",
+    "date": "2026-12-11T05:01:11+00:00"
+  },
+  {
     "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
     "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
     "pubDate": "2026-11-30T11:47:37+00:00",
