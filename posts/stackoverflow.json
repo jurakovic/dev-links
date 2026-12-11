@@ -1,5 +1,11 @@
 [
   {
+    "title": "Turning watts into tokens without melting the rack",
+    "link": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+    "pubDate": "2026-12-11T08:40:00+00:00",
+    "date": "2026-12-11T08:40:00+00:00"
+  },
+  {
     "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
     "link": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
     "pubDate": "2026-12-10T18:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/12/beyond-the-ai-noise-how-stack-overflow-is-rethinking-tech-hiring/",
     "pubDate": "2026-10-12T14:00:00+00:00",
     "date": "2026-10-12T14:00:00+00:00"
-  },
-  {
-    "title": "A Treatise on Model Oriented Programming Languages",
-    "link": "https://stackoverflow.blog/2026/10/09/a-treatise-on-model-oriented-programming-languages/",
-    "pubDate": "2026-10-09T14:59:04+00:00",
-    "date": "2026-10-09T14:59:04+00:00"
   }
 ]

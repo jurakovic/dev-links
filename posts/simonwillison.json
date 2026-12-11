@@ -1,5 +1,11 @@
 [
   {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "pubDate": "2026-12-11T08:30:19+00:00",
+    "date": "2026-12-11T08:30:19+00:00"
+  },
+  {
     "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
     "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
     "pubDate": "2026-12-10T23:29:13+00:00",
@@ -291,12 +297,6 @@
     "title": "datasette-charts 0.3a0",
     "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
     "pubDate": "2026-11-25T18:16:50+00:00",
-    "date": "2026-11-26T05:01:26+00:00"
-  },
-  {
-    "title": "datasette-charts 0.2a1",
-    "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-    "pubDate": "2026-11-24T06:07:19+00:00",
     "date": "2026-11-26T05:01:26+00:00"
   }
 ]

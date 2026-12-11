@@ -8,6 +8,7 @@
 
 <small>Co-founder of Cmpnd, which builds on DSPy, and editor of O'Reilly's The Context Engineering Handbook. Previously ran strategy and data science at PlaceIQ and then Precisely, and has advised the Overture Maps Foundation. Known for context-engineering posts such as "How Long Contexts Fail"; also writes about agent harnesses, system prompts and "prompt debt".</small>
 
+<small>2026-12-11 [The Revenge of the Slow: Pace Layers &amp; AI Progress](https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html)</small>  
 <small>2026-12-03 [Silicon Valley Embraces the Franchise Player](https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html)</small>  
 <small>2026-11-27 [Proactivity Can Read as Sabotage](https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html)</small>  
 <small>2026-11-24 [Using AI Without Losing Your Humanity](https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html)</small>  
