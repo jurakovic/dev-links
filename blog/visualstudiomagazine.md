@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) [Visual Studio Magazine](https://visualstudiomagazine.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-11 [GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits](https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx)</small>  
 <small>2026-12-07 [The Five Most-Wanted Features on VS Code's 'On Deck' List](https://visualstudiomagazine.com/articles/2026/12/07/the-five-most-wanted-features-on-vs-codes-on-deck-list.aspx)</small>  
 <small>2026-12-04 [TypeScript 7.1 RC Brings Its Native Compiler to Browsers](https://visualstudiomagazine.com/articles/2026/12/04/typescript-7-1-rc-brings-its-native-compiler-to-browsers.aspx)</small>  
 <small>2026-12-04 [Visual Studio Adds Fonts and Colors Grid, Previews Shortcut Editor](https://visualstudiomagazine.com/articles/2026/12/04/visual-studio-adds-fonts-and-colors-grid-previews-shortcut-editor.aspx)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-28 [GitHub Copilot Lets VS Code Developers Dial AI Suggestions Up or Down](https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-lets-vs-code-developers-dial-ai-suggestions-up-or-down.aspx)</small>  
 <small>2026-10-28 [Visual Studio Live! Taps AI Expert Eric D. Boyd to Help Shape 2027 Conferences](https://visualstudiomagazine.com/articles/2026/10/28/visual-studio-live-taps-ai-expert-eric-d-boyd-to-help-shape-2027-conferences.aspx)</small>  
 <small>2026-10-28 [VS Code 1.144 Unleashes Copilot Fusion, AI Image Generation and Computer Use](https://visualstudiomagazine.com/articles/2026/10/28/vs-code-1-144-unleashes-copilot-fusion-ai-image-generation-and-computer-use.aspx)</small>  
-<small>2026-10-28 [AWS Shows How to Deploy Blazor Server Apps on ECS with Fargate](https://visualstudiomagazine.com/articles/2026/10/28/aws-shows-how-to-deploy-blazor-server-apps-on-ecs-with-fargate.aspx)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

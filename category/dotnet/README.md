@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-11 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
+<small>[GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits](https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-11 [barretblake](../../blog/barretblake.md)</small>  
 <small>[Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>
 
@@ -75,9 +78,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-27 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-25 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
-<small>[VS Code Tries To Catch Up with Claude & Co. in Computer Use](https://visualstudiomagazine.com/articles/2026/11/24/vs-code-tries-to-catch-up-in-computer-use.aspx)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-11-24 [ardalis](../../blog/ardalis.md)</small>  
 <small>[Developer Docs Deserve Their Own Folder](https://ardalis.com/developer-docs-deserve-their-own-folder/)</small>
