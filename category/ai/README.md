@@ -5,6 +5,12 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Agent SDK for Programmatic Control](https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-12 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
+<small>[Debugging Routers](https://lucumr.pocoo.org/2026/12/12/debugging-routers/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent-Driven Research](https://agentic-patterns.com/patterns/agent-driven-research)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
@@ -15,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[AI-Assisted Code Review / Verification](https://agentic-patterns.com/patterns/ai-assisted-code-review-verification)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Code-Over-API (Code Mode)](https://agentic-patterns.com/patterns/code-over-api-pattern)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>
@@ -135,9 +138,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-10-13 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-10-06 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
-<small>[What is Codemode](https://lucumr.pocoo.org/2026/10/6/codemode/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-10-02 [nikiforovall](../../blog/nikiforovall.md)</small>  
 <small>[Claude Code Hub 1.0: Your Own Command Center](https://nikiforovall.blog/ai/2026/10/02/claude-code-hub-1-0.html)</small>

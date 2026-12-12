@@ -8,6 +8,7 @@
 
 <small>.NET and Azure developer whose site also has podcasts and a "Silly Little Apps" section. Posts include a Multi-Tenant .NET series, self-hosted GitHub Actions runners, FastEndpoints, and who owns the architecture when AI writes the code.</small>
 
+<small>2026-12-12 [C# Advent 2026 - The Train Under the Tree](https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/)</small>  
 <small>2026-12-11 [Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>  
 <small>2026-12-04 [What I Learned Letting AI Agents Run My Side Project for a Month](https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/)</small>  
 <small>2026-11-11 [File-Based Apps in .NET 11: Room to Grow](https://barretblake.dev/posts/development/2026/11/file-based-apps-dotnet-11/)</small>  
@@ -57,6 +58,5 @@
 <small>2025-06-06 [Power Automate Connector - Azure AI Document Intelligence](https://barretblake.dev/posts/development/2025/06/power-automate-connector-azure-ai-document-intelligence/)</small>  
 <small>2025-06-02 [Technical Debt - The Project Killer](https://barretblake.dev/posts/development/2025/06/technical-debt-the-project-killer/)</small>  
 <small>2025-05-30 [Getting Started with Entity Framework Core in .NET Aspire](https://barretblake.dev/posts/development/2025/06/getting-started-with-entity-framework-core-in-dotnet-aspire/)</small>  
-<small>2025-05-23 [C# - Class vs Struct vs Record](https://barretblake.dev/posts/development/2025/05/class-vs-struct-vs-record/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

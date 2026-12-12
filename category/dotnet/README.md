@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-12 [barretblake](../../blog/barretblake.md)</small>  
+<small>[C# Advent 2026 - The Train Under the Tree](https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-11 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits](https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx)</small>
 
@@ -156,9 +159,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-09-22 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Experimental support for Device Bound Session Credentials (DBSC) in ASP.NET Core: Exploring the .NET 11 preview - Part 8](https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-09-18 [barretblake](../../blog/barretblake.md)</small>  
-<small>[Your PC Is a Build Agent: Part 2](https://barretblake.dev/posts/development/2026/09/self-hosted-part-2/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/rickstrahl.png) <small>2026-09-14 [rickstrahl](../../blog/rickstrahl.md)</small>  
 <small>[Protecting File Access in the wwwroot Folder in ASP.NET](https://weblog.west-wind.com/posts/2026/Sep/14/Protecting-File-Access-in-the-wwwroot-Folder-in-ASPNET)</small>

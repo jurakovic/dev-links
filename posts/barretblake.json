@@ -1,5 +1,11 @@
 [
   {
+    "title": "C# Advent 2026 - The Train Under the Tree",
+    "link": "https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/",
+    "pubDate": "2026-12-12T17:00:00+00:00",
+    "date": "2026-12-12T23:01:34+00:00"
+  },
+  {
     "title": "Your Year in Code: A 2026 Retro",
     "link": "https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/",
     "pubDate": "2026-12-11T13:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/06/getting-started-with-entity-framework-core-in-dotnet-aspire/",
     "pubDate": "2025-05-30T14:00:35+00:00",
     "date": "2025-05-30T14:00:35+00:00"
-  },
-  {
-    "title": "C# - Class vs Struct vs Record",
-    "link": "https://barretblake.dev/posts/development/2025/05/class-vs-struct-vs-record/",
-    "pubDate": "2025-05-23T00:00:00+00:00",
-    "date": "2025-05-23T00:00:00+00:00"
   }
 ]
