@@ -8,6 +8,7 @@
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 
+<small>2026-12-12 [Agent-First Tooling and Logging](https://agentic-patterns.com/patterns/agent-first-tooling-and-logging)</small>  
 <small>2026-12-12 [Agent-Powered Codebase Q&A / Onboarding](https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding)</small>  
 <small>2026-12-12 [AI-Assisted Code Review / Verification](https://agentic-patterns.com/patterns/ai-assisted-code-review-verification)</small>  
 <small>2026-12-12 [Code-Over-API (Code Mode)](https://agentic-patterns.com/patterns/code-over-api-pattern)</small>  
@@ -57,6 +58,5 @@
 <small>2026-10-14 [Dynamic Context Injection](https://agentic-patterns.com/patterns/dynamic-context-injection)</small>  
 <small>2026-10-14 [Fair-Share Task Queues with Heartbeat Leases](https://agentic-patterns.com/patterns/fair-share-task-queues-with-heartbeat-leases)</small>  
 <small>2026-10-13 [Agent SDK for Programmatic Control](https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control)</small>  
-<small>2026-10-13 [Agent-Driven Research](https://agentic-patterns.com/patterns/agent-driven-research)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

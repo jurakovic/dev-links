@@ -1,5 +1,11 @@
 [
   {
+    "title": "Agent-First Tooling and Logging",
+    "link": "https://agentic-patterns.com/patterns/agent-first-tooling-and-logging",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T11:01:51+00:00"
+  },
+  {
     "title": "Agent-Powered Codebase Q&A / Onboarding",
     "link": "https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding",
     "pubDate": "2026-12-12T00:00:00+00:00",
@@ -290,12 +296,6 @@
   {
     "title": "Agent SDK for Programmatic Control",
     "link": "https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent-Driven Research",
-    "link": "https://agentic-patterns.com/patterns/agent-driven-research",
     "pubDate": "2026-10-13T00:00:00+00:00",
     "date": "2026-10-13T00:00:00+00:00"
   }

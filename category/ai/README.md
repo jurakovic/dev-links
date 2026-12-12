@@ -5,6 +5,9 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Agent-First Tooling and Logging](https://agentic-patterns.com/patterns/agent-first-tooling-and-logging)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent-Powered Codebase Q&A / Onboarding](https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
@@ -15,9 +18,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Conditional Parallel Tool Execution](https://agentic-patterns.com/patterns/parallel-tool-execution)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Context Window Auto-Compaction](https://agentic-patterns.com/patterns/context-window-auto-compaction)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>
