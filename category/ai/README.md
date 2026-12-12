@@ -4,6 +4,30 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Agent-Powered Codebase Q&A / Onboarding](https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[AI-Assisted Code Review / Verification](https://agentic-patterns.com/patterns/ai-assisted-code-review-verification)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Code-Over-API (Code Mode)](https://agentic-patterns.com/patterns/code-over-api-pattern)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Conditional Parallel Tool Execution](https://agentic-patterns.com/patterns/parallel-tool-execution)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Context Window Auto-Compaction](https://agentic-patterns.com/patterns/context-window-auto-compaction)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-11 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-11 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Engineers Should Report To Product](https://www.chrismdp.com/your-engineers-should-report-to-product/)</small>
 
@@ -15,30 +39,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-10 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-10 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Compounding Engineering Pattern](https://agentic-patterns.com/patterns/compounding-engineering-pattern)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Context Window Anxiety Management](https://agentic-patterns.com/patterns/context-window-anxiety-management)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Deterministic Security Scanning Build Loop](https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Elapsed-Time Signals](https://agentic-patterns.com/patterns/elapsed-time-signals)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-10 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Feature List as Immutable Contract](https://agentic-patterns.com/patterns/feature-list-as-immutable-contract)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-10 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-10 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-09 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Ownership Is What They Call It When Nobody Else Is Left](https://techtrenches.dev/p/ownership-is-what-they-call-it-when)</small>

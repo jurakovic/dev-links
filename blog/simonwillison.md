@@ -8,6 +8,9 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-12 [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>  
+<small>2026-12-12 [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)</small>  
+<small>2026-12-11 [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)</small>  
 <small>2026-12-11 [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)</small>  
 <small>2026-12-10 [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)</small>  
 <small>2026-12-10 [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-11-28 [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>  
 <small>2026-11-27 [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)</small>  
 <small>2026-11-26 [The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/)</small>  
-<small>2026-11-26 [Quoting Jack Despain Zhou](https://simonwillison.net/2026/Nov/26/jack-despain-zhou/)</small>  
-<small>2026-11-26 [sqlite3\_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync/)</small>  
-<small>2026-11-26 [datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

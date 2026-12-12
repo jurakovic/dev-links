@@ -1,5 +1,65 @@
 [
   {
+    "title": "Agent-Powered Codebase Q&A / Onboarding",
+    "link": "https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "AI-Assisted Code Review / Verification",
+    "link": "https://agentic-patterns.com/patterns/ai-assisted-code-review-verification",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Code-Over-API (Code Mode)",
+    "link": "https://agentic-patterns.com/patterns/code-over-api-pattern",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Conditional Parallel Tool Execution",
+    "link": "https://agentic-patterns.com/patterns/parallel-tool-execution",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Context Window Auto-Compaction",
+    "link": "https://agentic-patterns.com/patterns/context-window-auto-compaction",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Context-Minimization Pattern",
+    "link": "https://agentic-patterns.com/patterns/context-minimization-pattern",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Continuous Autonomous Task Loop Pattern",
+    "link": "https://agentic-patterns.com/patterns/continuous-autonomous-task-loop-pattern",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "CriticGPT-Style Code Review",
+    "link": "https://agentic-patterns.com/patterns/criticgpt-style-evaluation",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Dual-Use Tool Design",
+    "link": "https://agentic-patterns.com/patterns/dual-use-tool-design",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
+    "title": "Egress Lockdown (No-Exfiltration Channel)",
+    "link": "https://agentic-patterns.com/patterns/egress-lockdown-no-exfiltration-channel",
+    "pubDate": "2026-12-12T00:00:00+00:00",
+    "date": "2026-12-12T05:01:34+00:00"
+  },
+  {
     "title": "Compounding Engineering Pattern",
     "link": "https://agentic-patterns.com/patterns/compounding-engineering-pattern",
     "pubDate": "2026-12-10T00:00:00+00:00",
@@ -96,6 +156,12 @@
     "date": "2026-11-26T11:01:52+00:00"
   },
   {
+    "title": "Durable Execution & Step Checkpointing",
+    "link": "https://agentic-patterns.com/patterns/durable-execution-step-checkpointing",
+    "pubDate": "2026-11-25T00:00:00+00:00",
+    "date": "2026-11-26T11:01:52+00:00"
+  },
+  {
     "title": "Dual LLM Pattern",
     "link": "https://agentic-patterns.com/patterns/dual-llm-pattern",
     "pubDate": "2026-11-25T00:00:00+00:00",
@@ -104,12 +170,6 @@
   {
     "title": "Dual-Speed Realtime Architecture (Talker-Reasoner)",
     "link": "https://agentic-patterns.com/patterns/dual-speed-talker-reasoner-architecture",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Durable Execution & Step Checkpointing",
-    "link": "https://agentic-patterns.com/patterns/durable-execution-step-checkpointing",
     "pubDate": "2026-11-25T00:00:00+00:00",
     "date": "2026-11-26T11:01:52+00:00"
   },
@@ -228,74 +288,14 @@
     "date": "2026-10-14T00:00:00+00:00"
   },
   {
-    "title": "Agent-Driven Research",
-    "link": "https://agentic-patterns.com/patterns/agent-driven-research",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent-First Tool Discovery",
-    "link": "https://agentic-patterns.com/patterns/agent-first-tool-discovery",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent-First Tooling and Logging",
-    "link": "https://agentic-patterns.com/patterns/agent-first-tooling-and-logging",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Abstracted Code Representation for Review",
-    "link": "https://agentic-patterns.com/patterns/abstracted-code-representation-for-review",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Action Caching & Replay Pattern",
-    "link": "https://agentic-patterns.com/patterns/action-caching-replay",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Action-Selector Pattern",
-    "link": "https://agentic-patterns.com/patterns/action-selector-pattern",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Adaptive Sandbox Fan-Out Controller",
-    "link": "https://agentic-patterns.com/patterns/adaptive-sandbox-fanout-controller",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent Circuit Breaker",
-    "link": "https://agentic-patterns.com/patterns/agent-circuit-breaker",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent Modes by Model Personality",
-    "link": "https://agentic-patterns.com/patterns/agent-modes-by-model-personality",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
-    "title": "Agent Reinforcement Fine-Tuning (Agent RFT)",
-    "link": "https://agentic-patterns.com/patterns/agent-reinforcement-fine-tuning",
-    "pubDate": "2026-10-13T00:00:00+00:00",
-    "date": "2026-10-13T00:00:00+00:00"
-  },
-  {
     "title": "Agent SDK for Programmatic Control",
     "link": "https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control",
     "pubDate": "2026-10-13T00:00:00+00:00",
     "date": "2026-10-13T00:00:00+00:00"
   },
   {
-    "title": "Agent-Assisted Scaffolding",
-    "link": "https://agentic-patterns.com/patterns/agent-assisted-scaffolding",
+    "title": "Agent-Driven Research",
+    "link": "https://agentic-patterns.com/patterns/agent-driven-research",
     "pubDate": "2026-10-13T00:00:00+00:00",
     "date": "2026-10-13T00:00:00+00:00"
   }
