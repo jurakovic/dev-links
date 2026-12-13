@@ -1,5 +1,17 @@
 [
   {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "pubDate": "2026-12-12T23:54:53+00:00",
+    "date": "2026-12-12T23:54:53+00:00"
+  },
+  {
+    "title": "datasette-auth-atproto 0.1",
+    "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "pubDate": "2026-12-12T23:35:39+00:00",
+    "date": "2026-12-12T23:35:39+00:00"
+  },
+  {
     "title": "GPT-6.3 Astra",
     "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
     "pubDate": "2026-12-11T22:30:41+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
     "pubDate": "2026-11-27T00:26:17+00:00",
     "date": "2026-11-28T05:01:18+00:00"
-  },
-  {
-    "title": "datasette-charts 0.4a0",
-    "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-    "pubDate": "2026-11-27T23:57:17+00:00",
-    "date": "2026-11-27T23:57:17+00:00"
-  },
-  {
-    "title": "The New York Times warns photographers not to update Photoshop over AI features",
-    "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-    "pubDate": "2026-11-26T05:08:46+00:00",
-    "date": "2026-11-26T17:01:22+00:00"
   }
 ]
