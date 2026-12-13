@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-13 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[AI cyberattacks will be good for software engineers](https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-12 [swizec](../../blog/swizec.md)</small>  
 <small>[Vibe coding is the new spreadsheet](https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet)</small>
 
@@ -54,9 +57,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-03 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Bram in Brief](https://third-bit.com/2026/12/03/bram-in-brief/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-01 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[You have to be disagreeable to use AI well](https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-29 [third-bit](../../blog/third-bit.md)</small>  
 <small>[LLM Summaries of Lessons](https://third-bit.com/2026/11/29/llm-summaries-of-lessons/)</small>

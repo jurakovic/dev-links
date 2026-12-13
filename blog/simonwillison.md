@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-13 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)</small>  
 <small>2026-12-12 [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)</small>  
 <small>2026-12-12 [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)</small>  
 <small>2026-12-12 [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
 <small>2026-11-29 [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)</small>  
 <small>2026-11-28 [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)</small>  
-<small>2026-11-28 [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

@@ -1,5 +1,11 @@
 [
   {
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "pubDate": "2026-12-13T22:16:51+00:00",
+    "date": "2026-12-13T22:16:51+00:00"
+  },
+  {
     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
     "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
     "pubDate": "2026-12-12T23:54:53+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
     "pubDate": "2026-11-28T17:45:40+00:00",
     "date": "2026-11-28T17:45:40+00:00"
-  },
-  {
-    "title": "datasette-mcp 0.4",
-    "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-    "pubDate": "2026-11-27T00:26:17+00:00",
-    "date": "2026-11-28T05:01:18+00:00"
   }
 ]
