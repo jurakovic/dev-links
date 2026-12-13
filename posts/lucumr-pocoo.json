@@ -1,5 +1,11 @@
 [
   {
+    "title": "A Language For Nobody",
+    "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "pubDate": "2026-12-13T00:00:00+00:00",
+    "date": "2026-12-13T17:05:55+00:00"
+  },
+  {
     "title": "Debugging Routers",
     "link": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
     "pubDate": "2026-12-12T00:00:00+00:00",

@@ -8,6 +8,7 @@
 
 <small>Creator of Flask, Jinja, Click and Werkzeug, and of the Rust libraries insta and MiniJinja. Spent about ten years at Sentry, then co-founded Earendil in 2025 (the company Mario Zechner joined). Writes about agentic coding, what AI does to programmers, Rust and open source.</small>
 
+<small>2026-12-13 [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)</small>  
 <small>2026-12-12 [Debugging Routers](https://lucumr.pocoo.org/2026/12/12/debugging-routers/)</small>  
 <small>2026-11-29 [Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>  
 <small>2026-11-25 [Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/)</small>  
