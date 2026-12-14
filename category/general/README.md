@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-14 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Human Need: Beauty](https://newsletter.kentbeck.com/p/human-need-beauty)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-13 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[AI cyberattacks will be good for software engineers](https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/)</small>
 
@@ -63,9 +66,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-25 [swizec](../../blog/swizec.md)</small>  
 <small>[Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-11-25 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[You Don’t Get Paid For What You Did, But For What You’re Going To Do](https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-20 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: November 20](https://martinfowler.com/fragments/2026-11-20.html)</small>

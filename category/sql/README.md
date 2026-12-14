@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-14 [brentozar](../../blog/brentozar.md)</small>  
+<small>[Thoughts From the 2027 Data Professional Salary Survey So Far](https://www.brentozar.com/archive/2026/12/thoughts-from-the-2027-data-professional-salary-survey-so-far/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Year in Review: Microsoft SQL updates in 2026](https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/)</small>
 
@@ -24,9 +27,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlperformance.png) <small>2026-12-03 [sqlperformance](../../blog/sqlperformance.md)</small>  
 <small>[Killing a tempdb killer – Part 2](https://sqlperformance.com/2026/12/tempdb/killing-a-tempdb-killer-part-2)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-02 [brentozar](../../blog/brentozar.md)</small>  
-<small>[Are You Underpaid? Are You Using AI? It’s Time for the Annual Data Salary Survey.](https://www.brentozar.com/archive/2026/12/are-you-underpaid-are-you-using-ai-its-time-for-the-annual-data-salary-survey/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-01 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
 <small>[From Discovery to Defense: Advancing Security Across Azure Databases with AI](https://techcommunity.microsoft.com/t5/azure-sql-blog/from-discovery-to-defense-advancing-security-across-azure/ba-p/4572233)</small>

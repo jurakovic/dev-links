@@ -1,5 +1,11 @@
 [
   {
+    "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+    "link": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
+    "pubDate": "2026-12-14T16:04:08+00:00",
+    "date": "2026-12-14T16:04:08+00:00"
+  },
+  {
     "title": "Dispatches from O'Reilly: The interfaces are arriving",
     "link": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
     "pubDate": "2026-12-11T16:26:38+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/13/why-your-sandbox-never-quite-matches-production-and-why-that-s-fine/",
     "pubDate": "2026-10-13T16:35:35+00:00",
     "date": "2026-10-13T16:35:35+00:00"
-  },
-  {
-    "title": "Keep calm and call clone with Rust",
-    "link": "https://stackoverflow.blog/2026/10/13/keep-calm-and-call-clone-with-rust/",
-    "pubDate": "2026-10-13T07:40:00+00:00",
-    "date": "2026-10-13T07:40:00+00:00"
   }
 ]
