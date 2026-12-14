@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-14 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
+<small>[Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse](https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-14 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Are we there yet? Measuring your AI adoption with the GitHub Insights view](https://bartwullems.blogspot.com/2026/12/are-we-there-yet-measuring-your-ai.html)</small>
 
@@ -72,9 +75,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-12-01 [ardalis](../../blog/ardalis.md)</small>  
 <small>[10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-11-30 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
-<small>[Visual Studio November Update Adds Copilot Autopilot, Grouped PR Reviews](https://visualstudiomagazine.com/articles/2026/11/30/visual-studio-november-update-adds-copilot-autopilot-grouped-pr-reviews.aspx)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-30 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Build for What’s Next: A New Compatibility Model for Visual Studio Extensions](https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/)</small>

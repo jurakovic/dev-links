@@ -1,5 +1,11 @@
 [
   {
+    "title": "Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx",
+    "pubDate": "2026-12-14T20:00:00+00:00",
+    "date": "2026-12-14T20:00:00+00:00"
+  },
+  {
     "title": "GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits",
     "link": "https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx",
     "pubDate": "2026-12-11T16:56:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/visual-studio-live-taps-ai-expert-eric-d-boyd-to-help-shape-2027-conferences.aspx",
     "pubDate": "2026-10-28T20:36:00+00:00",
     "date": "2026-10-28T20:36:00+00:00"
-  },
-  {
-    "title": "VS Code 1.144 Unleashes Copilot Fusion, AI Image Generation and Computer Use",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/vs-code-1-144-unleashes-copilot-fusion-ai-image-generation-and-computer-use.aspx",
-    "pubDate": "2026-10-28T20:11:00+00:00",
-    "date": "2026-10-28T20:11:00+00:00"
   }
 ]

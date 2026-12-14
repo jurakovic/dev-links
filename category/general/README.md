@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-14 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Twelve Books for 2026](https://third-bit.com/2026/12/14/twelve-books-this-year/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-14 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Beauty](https://newsletter.kentbeck.com/p/human-need-beauty)</small>
 
@@ -60,9 +63,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-03 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Bram in Brief](https://third-bit.com/2026/12/03/bram-in-brief/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-11-29 [third-bit](../../blog/third-bit.md)</small>  
-<small>[LLM Summaries of Lessons](https://third-bit.com/2026/11/29/llm-summaries-of-lessons/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-25 [swizec](../../blog/swizec.md)</small>  
 <small>[Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>
