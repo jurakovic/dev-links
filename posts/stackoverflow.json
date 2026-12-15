@@ -1,5 +1,11 @@
 [
   {
+    "title": "Data is a civil liberties issue",
+    "link": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+    "pubDate": "2026-12-15T08:40:00+00:00",
+    "date": "2026-12-15T08:40:00+00:00"
+  },
+  {
     "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
     "link": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
     "pubDate": "2026-12-14T16:04:08+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/14/your-next-job-doesn-t-have-a-title-yet-emerging-role-skills-q-and-a-with-corey-hymel-of-andela/",
     "pubDate": "2026-10-14T17:12:00+00:00",
     "date": "2026-10-14T17:12:00+00:00"
-  },
-  {
-    "title": "Why Your Sandbox Never Quite Matches Production (And Why That's Fine)",
-    "link": "https://stackoverflow.blog/2026/10/13/why-your-sandbox-never-quite-matches-production-and-why-that-s-fine/",
-    "pubDate": "2026-10-13T16:35:35+00:00",
-    "date": "2026-10-13T16:35:35+00:00"
   }
 ]
