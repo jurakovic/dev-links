@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-15 [paulhammant](../../blog/paulhammant.md)</small>  
+<small>[Agilists and Waterfallers Both Direct Agents Now](https://paulhammant.com/2026/12/14/agilists-and-waterfallers-both-direct-agents-now/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-14 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Twelve Books for 2026](https://third-bit.com/2026/12/14/twelve-books-this-year/)</small>
 
@@ -171,9 +174,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hillelwayne.png) <small>2026-07-29 [hillelwayne](../../blog/hillelwayne.md)</small>  
 <small>[Logic for Programmers is Now Available](https://www.hillelwayne.com/post/lfp/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-07-26 [paulhammant](../../blog/paulhammant.md)</small>  
-<small>[Charting AI Today: What It Leaves Behind](https://paulhammant.com/2026/07/26/charting-ai-today/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nooneshappy.png) <small>2026-07-21 [nooneshappy](../../blog/nooneshappy.md)</small>  
 <small>[With AI, The Oddly Specific Survives](https://nooneshappy.com/article/with-ai-the-oddly-specific-survives/)</small>

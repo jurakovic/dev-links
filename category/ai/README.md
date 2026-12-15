@@ -4,6 +4,30 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[402-First Machine Payments (Price-Before-Work Tool Purchases)](https://agentic-patterns.com/patterns/402-first-machine-payments)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Action Caching & Replay Pattern](https://agentic-patterns.com/patterns/action-caching-replay)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Action-Selector Pattern](https://agentic-patterns.com/patterns/action-selector-pattern)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Adaptive Sandbox Fan-Out Controller](https://agentic-patterns.com/patterns/adaptive-sandbox-fanout-controller)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
+<small>[Agent Circuit Breaker](https://agentic-patterns.com/patterns/agent-circuit-breaker)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-14 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-13 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)</small>
 
@@ -13,32 +37,8 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-13 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Agent SDK for Programmatic Control](https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-12 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Debugging Routers](https://lucumr.pocoo.org/2026/12/12/debugging-routers/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Agent-Driven Research](https://agentic-patterns.com/patterns/agent-driven-research)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Agent-First Tooling and Logging](https://agentic-patterns.com/patterns/agent-first-tooling-and-logging)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Agent-Powered Codebase Q&A / Onboarding](https://agentic-patterns.com/patterns/agent-powered-codebase-qa-onboarding)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-12 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[AI-Assisted Code Review / Verification](https://agentic-patterns.com/patterns/ai-assisted-code-review-verification)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-12 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-11 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Engineers Should Report To Product](https://www.chrismdp.com/your-engineers-should-report-to-product/)</small>

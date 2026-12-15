@@ -1,5 +1,119 @@
 [
   {
+    "title": "402-First Machine Payments (Price-Before-Work Tool Purchases)",
+    "link": "https://agentic-patterns.com/patterns/402-first-machine-payments",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Action Caching & Replay Pattern",
+    "link": "https://agentic-patterns.com/patterns/action-caching-replay",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Action-Selector Pattern",
+    "link": "https://agentic-patterns.com/patterns/action-selector-pattern",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Adaptive Sandbox Fan-Out Controller",
+    "link": "https://agentic-patterns.com/patterns/adaptive-sandbox-fanout-controller",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Agent Circuit Breaker",
+    "link": "https://agentic-patterns.com/patterns/agent-circuit-breaker",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Agent Reinforcement Fine-Tuning (Agent RFT)",
+    "link": "https://agentic-patterns.com/patterns/agent-reinforcement-fine-tuning",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Anti-Reward-Hacking Grader Design",
+    "link": "https://agentic-patterns.com/patterns/anti-reward-hacking-grader-design",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Authenticated Authority Channel",
+    "link": "https://agentic-patterns.com/patterns/authenticated-authority-channel",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Budget-Aware Model Routing with Hard Cost Caps",
+    "link": "https://agentic-patterns.com/patterns/budget-aware-model-routing-with-hard-cost-caps",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Canary Rollout and Automatic Rollback for Agent Policy Changes",
+    "link": "https://agentic-patterns.com/patterns/canary-rollout-and-automatic-rollback-for-agent-policy-changes",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Codebase Optimization for Agents",
+    "link": "https://agentic-patterns.com/patterns/codebase-optimization-for-agents",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Commitment Ledger with Reality-Gated Credit",
+    "link": "https://agentic-patterns.com/patterns/commitment-ledger-reality-gated-credit",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Cross-Agent Lesson Sharing via Git",
+    "link": "https://agentic-patterns.com/patterns/cross-agent-lesson-sharing",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Design-Time File Partition as Concurrency Control",
+    "link": "https://agentic-patterns.com/patterns/design-time-file-partition",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Deterministic Grader in the Loop",
+    "link": "https://agentic-patterns.com/patterns/deterministic-grader-in-the-loop",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Deterministic Zero-LLM Orchestration",
+    "link": "https://agentic-patterns.com/patterns/deterministic-zero-llm-orchestration",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Discrete Phase Separation",
+    "link": "https://agentic-patterns.com/patterns/discrete-phase-separation",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Distributed Execution with Cloud Workers",
+    "link": "https://agentic-patterns.com/patterns/distributed-execution-cloud-workers",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
+    "title": "Exact-Action Authorization Binding",
+    "link": "https://agentic-patterns.com/patterns/exact-action-authorization-binding",
+    "pubDate": "2026-12-14T00:00:00+00:00",
+    "date": "2026-12-15T05:01:45+00:00"
+  },
+  {
     "title": "Agent SDK for Programmatic Control",
     "link": "https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control",
     "pubDate": "2026-12-12T00:00:00+00:00",
@@ -156,6 +270,12 @@
     "date": "2026-12-08T11:01:51+00:00"
   },
   {
+    "title": "Explicit Posterior-Sampling Planner",
+    "link": "https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner",
+    "pubDate": "2026-11-25T00:00:00+00:00",
+    "date": "2026-11-26T11:01:52+00:00"
+  },
+  {
     "title": "Anchored Structured Context Compaction",
     "link": "https://agentic-patterns.com/patterns/anchored-structured-context-compaction",
     "pubDate": "2026-11-25T00:00:00+00:00",
@@ -178,125 +298,5 @@
     "link": "https://agentic-patterns.com/patterns/durable-execution-step-checkpointing",
     "pubDate": "2026-11-25T00:00:00+00:00",
     "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Dual LLM Pattern",
-    "link": "https://agentic-patterns.com/patterns/dual-llm-pattern",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Dual-Speed Realtime Architecture (Talker-Reasoner)",
-    "link": "https://agentic-patterns.com/patterns/dual-speed-talker-reasoner-architecture",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Episodic Memory Retrieval & Injection",
-    "link": "https://agentic-patterns.com/patterns/episodic-memory-retrieval-injection",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Explicit Posterior-Sampling Planner",
-    "link": "https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Hybrid GUI & Visual Grounding",
-    "link": "https://agentic-patterns.com/patterns/hybrid-gui-visual-grounding",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "LLM Map-Reduce Pattern",
-    "link": "https://agentic-patterns.com/patterns/llm-map-reduce-pattern",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Memory Consolidation, Decay & Contradiction Resolution",
-    "link": "https://agentic-patterns.com/patterns/memory-consolidation-decay-contradiction",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Milestone Escrow for Agent Resource Funding",
-    "link": "https://agentic-patterns.com/patterns/milestone-escrow-agent-funding",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Multi-Tenant Agent & Memory Isolation",
-    "link": "https://agentic-patterns.com/patterns/multi-tenant-agent-isolation",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Reflection Loop",
-    "link": "https://agentic-patterns.com/patterns/reflection",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Trajectory & State-Invariant Evaluation",
-    "link": "https://agentic-patterns.com/patterns/trajectory-and-state-invariant-evaluation",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Versioned Constitution Governance",
-    "link": "https://agentic-patterns.com/patterns/versioned-constitution-governance",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Voice Agent Turn-Taking & Barge-In Handling",
-    "link": "https://agentic-patterns.com/patterns/voice-agent-turn-taking-barge-in",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Shared Core with Native Shells",
-    "link": "https://agentic-patterns.com/patterns/shared-core-native-shells",
-    "pubDate": "2026-11-13T00:00:00+00:00",
-    "date": "2026-11-13T00:00:00+00:00"
-  },
-  {
-    "title": "Credential-Free Outbox",
-    "link": "https://agentic-patterns.com/patterns/credential-free-outbox",
-    "pubDate": "2026-11-08T00:00:00+00:00",
-    "date": "2026-11-08T00:00:00+00:00"
-  },
-  {
-    "title": "Human-in-the-Loop Approval Framework",
-    "link": "https://agentic-patterns.com/patterns/human-in-loop-approval-framework",
-    "pubDate": "2026-11-06T00:00:00+00:00",
-    "date": "2026-11-06T00:00:00+00:00"
-  },
-  {
-    "title": "Intent-Level Cost Attribution",
-    "link": "https://agentic-patterns.com/patterns/intent-level-cost-attribution",
-    "pubDate": "2026-10-20T00:00:00+00:00",
-    "date": "2026-10-20T00:00:00+00:00"
-  },
-  {
-    "title": "Fleet Cost Simulation Before Dispatch",
-    "link": "https://agentic-patterns.com/patterns/fleet-cost-simulation-before-dispatch",
-    "pubDate": "2026-10-17T00:00:00+00:00",
-    "date": "2026-10-17T00:00:00+00:00"
-  },
-  {
-    "title": "Curated Code Context Window",
-    "link": "https://agentic-patterns.com/patterns/curated-code-context-window",
-    "pubDate": "2026-10-14T00:00:00+00:00",
-    "date": "2026-10-14T00:00:00+00:00"
-  },
-  {
-    "title": "Dynamic Context Injection",
-    "link": "https://agentic-patterns.com/patterns/dynamic-context-injection",
-    "pubDate": "2026-10-14T00:00:00+00:00",
-    "date": "2026-10-14T00:00:00+00:00"
   }
 ]

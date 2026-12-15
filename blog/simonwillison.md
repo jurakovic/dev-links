@@ -8,6 +8,9 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-15 [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)</small>  
+<small>2026-12-15 [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)</small>  
+<small>2026-12-14 [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)</small>  
 <small>2026-12-13 [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)</small>  
 <small>2026-12-13 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)</small>  
 <small>2026-12-12 [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-12-01 [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)</small>  
 <small>2026-11-30 [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)</small>  
 <small>2026-11-30 [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)</small>  
-<small>2026-11-30 [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)</small>  
-<small>2026-11-29 [Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)</small>  
-<small>2026-11-29 [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

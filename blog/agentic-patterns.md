@@ -8,6 +8,25 @@
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 
+<small>2026-12-15 [402-First Machine Payments (Price-Before-Work Tool Purchases)](https://agentic-patterns.com/patterns/402-first-machine-payments)</small>  
+<small>2026-12-15 [Action Caching & Replay Pattern](https://agentic-patterns.com/patterns/action-caching-replay)</small>  
+<small>2026-12-15 [Action-Selector Pattern](https://agentic-patterns.com/patterns/action-selector-pattern)</small>  
+<small>2026-12-15 [Adaptive Sandbox Fan-Out Controller](https://agentic-patterns.com/patterns/adaptive-sandbox-fanout-controller)</small>  
+<small>2026-12-15 [Agent Circuit Breaker](https://agentic-patterns.com/patterns/agent-circuit-breaker)</small>  
+<small>2026-12-15 [Agent Reinforcement Fine-Tuning (Agent RFT)](https://agentic-patterns.com/patterns/agent-reinforcement-fine-tuning)</small>  
+<small>2026-12-15 [Anti-Reward-Hacking Grader Design](https://agentic-patterns.com/patterns/anti-reward-hacking-grader-design)</small>  
+<small>2026-12-15 [Authenticated Authority Channel](https://agentic-patterns.com/patterns/authenticated-authority-channel)</small>  
+<small>2026-12-15 [Budget-Aware Model Routing with Hard Cost Caps](https://agentic-patterns.com/patterns/budget-aware-model-routing-with-hard-cost-caps)</small>  
+<small>2026-12-15 [Canary Rollout and Automatic Rollback for Agent Policy Changes](https://agentic-patterns.com/patterns/canary-rollout-and-automatic-rollback-for-agent-policy-changes)</small>  
+<small>2026-12-15 [Codebase Optimization for Agents](https://agentic-patterns.com/patterns/codebase-optimization-for-agents)</small>  
+<small>2026-12-15 [Commitment Ledger with Reality-Gated Credit](https://agentic-patterns.com/patterns/commitment-ledger-reality-gated-credit)</small>  
+<small>2026-12-15 [Cross-Agent Lesson Sharing via Git](https://agentic-patterns.com/patterns/cross-agent-lesson-sharing)</small>  
+<small>2026-12-15 [Design-Time File Partition as Concurrency Control](https://agentic-patterns.com/patterns/design-time-file-partition)</small>  
+<small>2026-12-15 [Deterministic Grader in the Loop](https://agentic-patterns.com/patterns/deterministic-grader-in-the-loop)</small>  
+<small>2026-12-15 [Deterministic Zero-LLM Orchestration](https://agentic-patterns.com/patterns/deterministic-zero-llm-orchestration)</small>  
+<small>2026-12-15 [Discrete Phase Separation](https://agentic-patterns.com/patterns/discrete-phase-separation)</small>  
+<small>2026-12-15 [Distributed Execution with Cloud Workers](https://agentic-patterns.com/patterns/distributed-execution-cloud-workers)</small>  
+<small>2026-12-15 [Exact-Action Authorization Binding](https://agentic-patterns.com/patterns/exact-action-authorization-binding)</small>  
 <small>2026-12-12 [Agent SDK for Programmatic Control](https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control)</small>  
 <small>2026-12-12 [Agent-Driven Research](https://agentic-patterns.com/patterns/agent-driven-research)</small>  
 <small>2026-12-12 [Agent-First Tooling and Logging](https://agentic-patterns.com/patterns/agent-first-tooling-and-logging)</small>  
@@ -34,29 +53,10 @@
 <small>2026-12-08 [Consequence-Family Coverage Audit](https://agentic-patterns.com/patterns/consequence-family-coverage-audit)</small>  
 <small>2026-12-08 [Workspace-Native Multi-Agent Orchestration](https://agentic-patterns.com/patterns/workspace-native-multi-agent-orchestration)</small>  
 <small>2026-12-08 [Frozen Evidence Registry](https://agentic-patterns.com/patterns/frozen-evidence-registry)</small>  
+<small>2026-11-26 [Explicit Posterior-Sampling Planner](https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner)</small>  
 <small>2026-11-26 [Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>  
 <small>2026-11-26 [Debiased LLM-as-a-Judge Evaluation](https://agentic-patterns.com/patterns/debiased-llm-as-a-judge-evaluation)</small>  
 <small>2026-11-26 [Delegated User Authorization (OAuth Token Exchange)](https://agentic-patterns.com/patterns/delegated-user-auth-token-exchange)</small>  
 <small>2026-11-26 [Durable Execution & Step Checkpointing](https://agentic-patterns.com/patterns/durable-execution-step-checkpointing)</small>  
-<small>2026-11-26 [Dual LLM Pattern](https://agentic-patterns.com/patterns/dual-llm-pattern)</small>  
-<small>2026-11-26 [Dual-Speed Realtime Architecture (Talker-Reasoner)](https://agentic-patterns.com/patterns/dual-speed-talker-reasoner-architecture)</small>  
-<small>2026-11-26 [Episodic Memory Retrieval & Injection](https://agentic-patterns.com/patterns/episodic-memory-retrieval-injection)</small>  
-<small>2026-11-26 [Explicit Posterior-Sampling Planner](https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner)</small>  
-<small>2026-11-26 [Hybrid GUI & Visual Grounding](https://agentic-patterns.com/patterns/hybrid-gui-visual-grounding)</small>  
-<small>2026-11-26 [LLM Map-Reduce Pattern](https://agentic-patterns.com/patterns/llm-map-reduce-pattern)</small>  
-<small>2026-11-26 [Memory Consolidation, Decay & Contradiction Resolution](https://agentic-patterns.com/patterns/memory-consolidation-decay-contradiction)</small>  
-<small>2026-11-26 [Milestone Escrow for Agent Resource Funding](https://agentic-patterns.com/patterns/milestone-escrow-agent-funding)</small>  
-<small>2026-11-26 [Multi-Tenant Agent & Memory Isolation](https://agentic-patterns.com/patterns/multi-tenant-agent-isolation)</small>  
-<small>2026-11-26 [Reflection Loop](https://agentic-patterns.com/patterns/reflection)</small>  
-<small>2026-11-26 [Trajectory & State-Invariant Evaluation](https://agentic-patterns.com/patterns/trajectory-and-state-invariant-evaluation)</small>  
-<small>2026-11-26 [Versioned Constitution Governance](https://agentic-patterns.com/patterns/versioned-constitution-governance)</small>  
-<small>2026-11-26 [Voice Agent Turn-Taking & Barge-In Handling](https://agentic-patterns.com/patterns/voice-agent-turn-taking-barge-in)</small>  
-<small>2026-11-13 [Shared Core with Native Shells](https://agentic-patterns.com/patterns/shared-core-native-shells)</small>  
-<small>2026-11-08 [Credential-Free Outbox](https://agentic-patterns.com/patterns/credential-free-outbox)</small>  
-<small>2026-11-06 [Human-in-the-Loop Approval Framework](https://agentic-patterns.com/patterns/human-in-loop-approval-framework)</small>  
-<small>2026-10-20 [Intent-Level Cost Attribution](https://agentic-patterns.com/patterns/intent-level-cost-attribution)</small>  
-<small>2026-10-17 [Fleet Cost Simulation Before Dispatch](https://agentic-patterns.com/patterns/fleet-cost-simulation-before-dispatch)</small>  
-<small>2026-10-14 [Curated Code Context Window](https://agentic-patterns.com/patterns/curated-code-context-window)</small>  
-<small>2026-10-14 [Dynamic Context Injection](https://agentic-patterns.com/patterns/dynamic-context-injection)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

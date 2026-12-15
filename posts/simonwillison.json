@@ -1,5 +1,23 @@
 [
   {
+    "title": "Quoting Sarah Drasner",
+    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "pubDate": "2026-12-14T23:01:10+00:00",
+    "date": "2026-12-15T05:01:19+00:00"
+  },
+  {
+    "title": "sqlite-utils 4.4",
+    "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "pubDate": "2026-12-14T22:41:58+00:00",
+    "date": "2026-12-15T05:01:19+00:00"
+  },
+  {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "pubDate": "2026-12-14T23:52:55+00:00",
+    "date": "2026-12-14T23:52:55+00:00"
+  },
+  {
     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
     "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
     "pubDate": "2026-12-13T23:45:15+00:00",
@@ -280,23 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
     "pubDate": "2026-11-29T22:28:22+00:00",
     "date": "2026-11-30T05:01:28+00:00"
-  },
-  {
-    "title": "datasette-charts 0.5a0",
-    "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-    "pubDate": "2026-11-28T02:50:55+00:00",
-    "date": "2026-11-30T05:01:28+00:00"
-  },
-  {
-    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-    "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "pubDate": "2026-11-29T23:58:09+00:00",
-    "date": "2026-11-29T23:58:09+00:00"
-  },
-  {
-    "title": "datasette-charts-pie 0.1a0",
-    "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-    "pubDate": "2026-11-28T06:28:23+00:00",
-    "date": "2026-11-29T05:01:20+00:00"
   }
 ]
