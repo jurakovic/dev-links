@@ -1,5 +1,11 @@
 [
   {
+    "title": "Ask HN: How do I stop getting dumber",
+    "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "pubDate": "2026-12-15T15:58:40+00:00",
+    "date": "2026-12-15T23:01:23+00:00"
+  },
+  {
     "title": "Quoting Sarah Drasner",
     "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
     "pubDate": "2026-12-14T23:01:10+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
     "pubDate": "2026-11-30T19:57:27+00:00",
     "date": "2026-11-30T19:57:27+00:00"
-  },
-  {
-    "title": "sqlite-utils 4.2.2",
-    "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-    "pubDate": "2026-11-29T22:28:22+00:00",
-    "date": "2026-11-30T05:01:28+00:00"
   }
 ]

@@ -1,5 +1,11 @@
 [
   {
+    "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+    "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+    "pubDate": "2026-12-15T18:05:00+00:00",
+    "date": "2026-12-15T18:05:00+00:00"
+  },
+  {
     "title": "Serve open models with vLLM, .NET, and Aspire",
     "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
     "pubDate": "2026-12-09T18:05:00+00:00",

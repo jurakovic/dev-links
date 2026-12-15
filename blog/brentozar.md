@@ -8,6 +8,7 @@
 
 <small>SQL Server consultant and trainer, Microsoft Certified Master and founder of Brent Ozar Unlimited. Best known for the free First Responder Kit (sp\_Blitz and related scripts). Blogs on performance tuning, Office Hours sessions and SQL Server news.</small>
 
+<small>2026-12-15 [I’m Teaching an All-Day Workshop at the Summit Denver in October!](https://www.brentozar.com/archive/2026/12/im-teaching-an-all-day-workshop-at-the-summit-denver-in-october/)</small>  
 <small>2026-12-15 [Query Exercise Answer: Tuning a Slow Query with a Weird Plan](https://www.brentozar.com/archive/2026/12/query-exercise-answer-tuning-a-slow-query-with-a-weird-plan/)</small>  
 <small>2026-12-14 [Thoughts From the 2027 Data Professional Salary Survey So Far](https://www.brentozar.com/archive/2026/12/thoughts-from-the-2027-data-professional-salary-survey-so-far/)</small>  
 <small>2026-12-10 [\[Video\] Office Hours Fireside Chat in Las Vegas](https://www.brentozar.com/archive/2026/12/video-office-hours-fireside-chat-in-las-vegas/)</small>  

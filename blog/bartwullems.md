@@ -8,6 +8,7 @@
 
 <small>Belgian application architect and Microsoft MVP. Short, practical notes on ASP.NET Core, Azure DevOps, authentication (ADFS, Entra ID), logging, and AI coding tools and MCP.</small>
 
+<small>2026-12-15 [Tracking AI adoption in your teams with AI Engineering Fluency](https://bartwullems.blogspot.com/2026/12/tracking-ai-adoption-in-your-teams-with.html)</small>  
 <small>2026-12-14 [Are we there yet? Measuring your AI adoption with the GitHub Insights view](https://bartwullems.blogspot.com/2026/12/are-we-there-yet-measuring-your-ai.html)</small>  
 <small>2026-12-11 [What does an agent do when it sleeps?](https://bartwullems.blogspot.com/2026/12/what-does-agent-do-when-it-sleeps.html)</small>  
 <small>2026-12-04 [Managing Copilot plugins and marketplaces for your GitHub team](https://bartwullems.blogspot.com/2026/12/managing-copilot-plugins-and.html)</small>  

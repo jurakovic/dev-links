@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-15 [steven-giesel](../../blog/steven-giesel.md)</small>  
+<small>[Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-15 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Tracking AI adoption in your teams with AI Engineering Fluency](https://bartwullems.blogspot.com/2026/12/tracking-ai-adoption-in-your-teams-with.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-15 [dotnet](../../blog/dotnet.md)</small>  
+<small>[Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-14 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse](https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx)</small>
 
@@ -61,9 +70,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-02 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Customize Visual Studio with our latest settings updates!](https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-02 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Sending GitHub Copilot telemetry to Application Insights](https://bartwullems.blogspot.com/2026/12/sending-github-copilot-telemetry-to.html)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-01 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/)</small>
 
@@ -90,9 +96,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Visual Studio November Update – Faster Workflows, Better Reviews](https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [dotnet](../../blog/dotnet.md)</small>  
-<small>[Introducing DocumentExtractionClient (preview): Extract documents in .NET](https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-11-24 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Invariant culture string interpolation with \[InterpolatedStringHandler\]](https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/)</small>
@@ -132,9 +135,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-10-29 [ardalis](../../blog/ardalis.md)</small>  
 <small>[Some Ardalis Packages Are Going Commercial: What You Need to Know](https://ardalis.com/some-ardalis-packages-going-commercial/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-10-28 [steven-giesel](../../blog/steven-giesel.md)</small>  
-<small>[Goldfish in Claude](https://steven-giesel.com/blogPost/3a583eb3-fd7a-47f0-a45c-1818f6a33b0d)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-10-20 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[An introduction to Compact Binary Object Representation (CBOR) in .NET](https://andrewlock.net/an-introduction-to-compact-binary-object-notation-in-dotnet/)</small>

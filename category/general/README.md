@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-15 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Abstinence Solutions](https://third-bit.com/2026/12/15/abstinence-solutions/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-15 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)</small>
 
@@ -66,9 +69,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-03 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Post-IDE For Humans](https://newsletter.kentbeck.com/p/post-ide-for-humans)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-03 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Bram in Brief](https://third-bit.com/2026/12/03/bram-in-brief/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-25 [swizec](../../blog/swizec.md)</small>  
 <small>[Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>

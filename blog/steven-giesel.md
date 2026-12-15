@@ -8,6 +8,7 @@
 
 <small>Switzerland-based .NET developer and Microsoft MVP. Maintains bUnit and wrote IfItQuacks, a duck-typing library for C#. Short posts on new C# and .NET features, Blazor, and the occasional rant.</small>
 
+<small>2026-12-15 [Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>  
 <small>2026-12-01 [A personal note: Carton, moving old CMS websites to Umbraco on .NET](https://steven-giesel.com/blogPost/84df31ff-f7a7-4d8e-9480-e3ab6fa5bd66)</small>  
 <small>2026-11-27 [Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>  
 <small>2026-11-10 [NCronJob - It got a dashboard and v5](https://steven-giesel.com/blogPost/ce7d36fb-3174-4d33-95e0-4a36cd2e6daf)</small>  
@@ -57,6 +58,5 @@
 <small>2025-09-01 [Divide and Conquer the Database](https://steven-giesel.com/blogPost/c0562c02-9073-46f2-8f66-00e4ebd7c9e3)</small>  
 <small>2025-08-25 [Quick one: Difference between collection expressions and collection initializer](https://steven-giesel.com/blogPost/fea0b033-ccf5-4197-b62c-ffd8ca6d79c7)</small>  
 <small>2025-08-18 [Two more LINQ extensions in dotnet 10](https://steven-giesel.com/blogPost/5d88d808-03ac-431a-82fa-756b59b38a7d)</small>  
-<small>2025-08-11 [How to not return all properties in SqlRaw](https://steven-giesel.com/blogPost/c6bea409-9e49-4915-8529-8a8a8574ba80)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

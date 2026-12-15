@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-15 [pauldix](../../blog/pauldix.md)</small>  
+<small>[Elements of a Software Factory](https://pauldix.com/elements-of-a-software-factory)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-09 [bencane](../../blog/bencane.md)</small>  
 <small>[Influence is an engineering skill](https://bencane.com/posts/2026-12-09-influence-is-an-engineering-skill/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
 
@@ -60,9 +63,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/bcantrill-dtrace.png) <small>2026-09-05 [bcantrill-dtrace](../../blog/bcantrill-dtrace.md)</small>  
 <small>[The revolt of the reader](https://bcantrill.dtrace.org/2026/09/05/the-revolt-of-the-reader/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-08-25 [pauldix](../../blog/pauldix.md)</small>  
-<small>[The end of programming](https://pauldix.com/the-end-of-programming)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-07-28 [antirez](../../blog/antirez.md)</small>  
 <small>[The real AI risk is inside the labs](http://antirez.com/news/172)</small>

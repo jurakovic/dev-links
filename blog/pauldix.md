@@ -8,6 +8,7 @@
 
 <small>Founder of InfluxData and creator of the InfluxDB time-series database. Writes about AI and programming, such as software factories and "the end of programming"; the site says it also covers databases, distributed systems and open source.</small>
 
+<small>2026-12-15 [Elements of a Software Factory](https://pauldix.com/elements-of-a-software-factory)</small>  
 <small>2026-12-03 [Reflections on uneven AI dispersion](https://pauldix.com/reflections-on-uneven-ai-dispersion)</small>  
 <small>2026-11-15 [I built an email service, or, why the bar for software is going up](https://pauldix.com/i-built-an-email-service)</small>  
 <small>2026-11-04 [The Software Factory and the Inevitability of Recursively Self-Improving Software](https://pauldix.com/the-software-factory-and-the-inevitability-of-rsi-software)</small>  

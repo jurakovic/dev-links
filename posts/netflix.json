@@ -1,5 +1,17 @@
 [
   {
+    "title": "Isolating, observing and controlling AI agents",
+    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "pubDate": "2026-12-15T18:05:53+00:00",
+    "date": "2026-12-15T18:05:53+00:00"
+  },
+  {
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+    "pubDate": "2026-12-15T18:05:43+00:00",
+    "date": "2026-12-15T18:05:43+00:00"
+  },
+  {
     "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
     "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
     "pubDate": "2026-12-11T17:01:03+00:00",
