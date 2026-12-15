@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-15 [brentozar](../../blog/brentozar.md)</small>  
+<small>[Query Exercise Answer: Tuning a Slow Query with a Weird Plan](https://www.brentozar.com/archive/2026/12/query-exercise-answer-tuning-a-slow-query-with-a-weird-plan/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-14 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Thoughts From the 2027 Data Professional Salary Survey So Far](https://www.brentozar.com/archive/2026/12/thoughts-from-the-2027-data-professional-salary-survey-so-far/)</small>
 
@@ -21,9 +24,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-08 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Query Exercise: Tune a Slow Query with a Weird Plan](https://www.brentozar.com/archive/2026/12/query-exercise-tune-a-slow-query-with-a-weird-plan/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-03 [brentozar](../../blog/brentozar.md)</small>  
-<small>[\[Video\] Office Hours and Home Office Studio Tour](https://www.brentozar.com/archive/2026/12/video-office-hours-and-home-office-studio-tour/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlperformance.png) <small>2026-12-03 [sqlperformance](../../blog/sqlperformance.md)</small>  
 <small>[Killing a tempdb killer – Part 2](https://sqlperformance.com/2026/12/tempdb/killing-a-tempdb-killer-part-2)</small>
