@@ -8,6 +8,9 @@
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 
+<small>2026-12-16 [Agent-Assisted Scaffolding](https://agentic-patterns.com/patterns/agent-assisted-scaffolding)</small>  
+<small>2026-12-16 [Asynchronous Coding Agent Pipeline](https://agentic-patterns.com/patterns/asynchronous-coding-agent-pipeline)</small>  
+<small>2026-12-16 [Background Agent with CI Feedback](https://agentic-patterns.com/patterns/background-agent-ci)</small>  
 <small>2026-12-15 [402-First Machine Payments (Price-Before-Work Tool Purchases)](https://agentic-patterns.com/patterns/402-first-machine-payments)</small>  
 <small>2026-12-15 [Action Caching & Replay Pattern](https://agentic-patterns.com/patterns/action-caching-replay)</small>  
 <small>2026-12-15 [Action-Selector Pattern](https://agentic-patterns.com/patterns/action-selector-pattern)</small>  
@@ -27,7 +30,6 @@
 <small>2026-12-15 [Discrete Phase Separation](https://agentic-patterns.com/patterns/discrete-phase-separation)</small>  
 <small>2026-12-15 [Distributed Execution with Cloud Workers](https://agentic-patterns.com/patterns/distributed-execution-cloud-workers)</small>  
 <small>2026-12-15 [Exact-Action Authorization Binding](https://agentic-patterns.com/patterns/exact-action-authorization-binding)</small>  
-<small>2026-12-15 [Abstracted Code Representation for Review](https://agentic-patterns.com/patterns/abstracted-code-representation-for-review)</small>  
 <small>2026-12-15 [Agent Modes by Model Personality](https://agentic-patterns.com/patterns/agent-modes-by-model-personality)</small>  
 <small>2026-12-15 [Agent-First Tool Discovery](https://agentic-patterns.com/patterns/agent-first-tool-discovery)</small>  
 <small>2026-12-15 [Agent-Friendly Workflow Design](https://agentic-patterns.com/patterns/agent-friendly-workflow-design)</small>  
@@ -35,6 +37,7 @@
 <small>2026-12-15 [Artifact-Driven Analysis Pipeline Orchestration](https://agentic-patterns.com/patterns/multi-step-analysis-pipeline-orchestration)</small>  
 <small>2026-12-15 [Autonomous Workflow Agent Architecture](https://agentic-patterns.com/patterns/autonomous-workflow-agent-architecture)</small>  
 <small>2026-12-15 [Board-Mediated Async Inter-Agent Coordination](https://agentic-patterns.com/patterns/board-mediated-inter-agent-coordination)</small>  
+<small>2026-12-15 [Abstracted Code Representation for Review](https://agentic-patterns.com/patterns/abstracted-code-representation-for-review)</small>  
 <small>2026-12-15 [Capability-Escrow-Receipt](https://agentic-patterns.com/patterns/capability-escrow-receipt)</small>  
 <small>2026-12-15 [Chain-of-Thought Monitoring & Interruption](https://agentic-patterns.com/patterns/chain-of-thought-monitoring-interruption)</small>  
 <small>2026-12-15 [Classify-Then-Act for Background Agents](https://agentic-patterns.com/patterns/classify-then-act-for-background-agents)</small>  
@@ -55,8 +58,5 @@
 <small>2026-12-12 [Code-Over-API (Code Mode)](https://agentic-patterns.com/patterns/code-over-api-pattern)</small>  
 <small>2026-12-12 [Conditional Parallel Tool Execution](https://agentic-patterns.com/patterns/parallel-tool-execution)</small>  
 <small>2026-12-12 [Context Window Auto-Compaction](https://agentic-patterns.com/patterns/context-window-auto-compaction)</small>  
-<small>2026-12-12 [Context-Minimization Pattern](https://agentic-patterns.com/patterns/context-minimization-pattern)</small>  
-<small>2026-12-12 [Continuous Autonomous Task Loop Pattern](https://agentic-patterns.com/patterns/continuous-autonomous-task-loop-pattern)</small>  
-<small>2026-12-12 [CriticGPT-Style Code Review](https://agentic-patterns.com/patterns/criticgpt-style-evaluation)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

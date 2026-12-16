@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) [Visual Studio Magazine](https://visualstudiomagazine.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-16 [OpenSilver 3.4 Brings 104 New WPF APIs to the Browser](https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx)</small>  
 <small>2026-12-16 [Microsoft Confirms Worm Exploiting ASP.NET NemesIIS Flaw](https://visualstudiomagazine.com/articles/2026/12/16/microsoft-confirms-worm-exploiting-aspnet-nemesiis-flaw.aspx)</small>  
 <small>2026-12-14 [Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse](https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx)</small>  
 <small>2026-12-11 [GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits](https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-28 [GitHub Secret Scanning Adds Encoded-Token Revocation, Audit Log Change](https://visualstudiomagazine.com/articles/2026/10/28/github-secret-scanning-adds-encoded-token-revocation-audit-log-change.aspx)</small>  
 <small>2026-10-28 [GitHub Copilot Usage Metrics Now Identify Custom Skills, Agents and MCP Servers](https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-usage-metrics-now-identify-custom-skills-agents-and-mcp-servers.aspx)</small>  
 <small>2026-10-28 [GitHub Copilot Turns Microsoft Teams Bug Notifications Into Pull Requests](https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-turns-microsoft-teams-bug-notifications-into-pull-requests.aspx)</small>  
-<small>2026-10-28 [GitHub Copilot Lets VS Code Developers Dial AI Suggestions Up or Down](https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-lets-vs-code-developers-dial-ai-suggestions-up-or-down.aspx)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
