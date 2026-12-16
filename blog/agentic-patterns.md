@@ -27,6 +27,26 @@
 <small>2026-12-15 [Discrete Phase Separation](https://agentic-patterns.com/patterns/discrete-phase-separation)</small>  
 <small>2026-12-15 [Distributed Execution with Cloud Workers](https://agentic-patterns.com/patterns/distributed-execution-cloud-workers)</small>  
 <small>2026-12-15 [Exact-Action Authorization Binding](https://agentic-patterns.com/patterns/exact-action-authorization-binding)</small>  
+<small>2026-12-15 [Abstracted Code Representation for Review](https://agentic-patterns.com/patterns/abstracted-code-representation-for-review)</small>  
+<small>2026-12-15 [Agent Modes by Model Personality](https://agentic-patterns.com/patterns/agent-modes-by-model-personality)</small>  
+<small>2026-12-15 [Agent-First Tool Discovery](https://agentic-patterns.com/patterns/agent-first-tool-discovery)</small>  
+<small>2026-12-15 [Agent-Friendly Workflow Design](https://agentic-patterns.com/patterns/agent-friendly-workflow-design)</small>  
+<small>2026-12-15 [Agentic Search Over Vector Embeddings](https://agentic-patterns.com/patterns/agentic-search-over-vector-embeddings)</small>  
+<small>2026-12-15 [Artifact-Driven Analysis Pipeline Orchestration](https://agentic-patterns.com/patterns/multi-step-analysis-pipeline-orchestration)</small>  
+<small>2026-12-15 [Autonomous Workflow Agent Architecture](https://agentic-patterns.com/patterns/autonomous-workflow-agent-architecture)</small>  
+<small>2026-12-15 [Board-Mediated Async Inter-Agent Coordination](https://agentic-patterns.com/patterns/board-mediated-inter-agent-coordination)</small>  
+<small>2026-12-15 [Capability-Escrow-Receipt](https://agentic-patterns.com/patterns/capability-escrow-receipt)</small>  
+<small>2026-12-15 [Chain-of-Thought Monitoring & Interruption](https://agentic-patterns.com/patterns/chain-of-thought-monitoring-interruption)</small>  
+<small>2026-12-15 [Classify-Then-Act for Background Agents](https://agentic-patterns.com/patterns/classify-then-act-for-background-agents)</small>  
+<small>2026-12-15 [CLI-Native Agent Orchestration](https://agentic-patterns.com/patterns/cli-native-agent-orchestration)</small>  
+<small>2026-12-15 [Code-Then-Execute Pattern](https://agentic-patterns.com/patterns/code-then-execute-pattern)</small>  
+<small>2026-12-15 [Credential-Free Outbox](https://agentic-patterns.com/patterns/credential-free-outbox)</small>  
+<small>2026-12-15 [Cross-Cycle Consensus Relay](https://agentic-patterns.com/patterns/cross-cycle-consensus-relay)</small>  
+<small>2026-12-15 [Cross-Domain Agent Conflict Resolution](https://agentic-patterns.com/patterns/cross-domain-agent-conflict-resolution)</small>  
+<small>2026-12-15 [Cryptographic Governance Audit Trail](https://agentic-patterns.com/patterns/cryptographic-governance-audit-trail)</small>  
+<small>2026-12-15 [Custom Sandboxed Background Agent](https://agentic-patterns.com/patterns/custom-sandboxed-background-agent)</small>  
+<small>2026-12-15 [Dead-Man's Switch for Scheduled Agent Jobs](https://agentic-patterns.com/patterns/dead-mans-switch-for-scheduled-agent-jobs)</small>  
+<small>2026-12-15 [Declarative Multi-Agent Topology Definition](https://agentic-patterns.com/patterns/declarative-multi-agent-topology-definition)</small>  
 <small>2026-12-12 [Agent SDK for Programmatic Control](https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control)</small>  
 <small>2026-12-12 [Agent-Driven Research](https://agentic-patterns.com/patterns/agent-driven-research)</small>  
 <small>2026-12-12 [Agent-First Tooling and Logging](https://agentic-patterns.com/patterns/agent-first-tooling-and-logging)</small>  
@@ -38,25 +58,5 @@
 <small>2026-12-12 [Context-Minimization Pattern](https://agentic-patterns.com/patterns/context-minimization-pattern)</small>  
 <small>2026-12-12 [Continuous Autonomous Task Loop Pattern](https://agentic-patterns.com/patterns/continuous-autonomous-task-loop-pattern)</small>  
 <small>2026-12-12 [CriticGPT-Style Code Review](https://agentic-patterns.com/patterns/criticgpt-style-evaluation)</small>  
-<small>2026-12-12 [Dual-Use Tool Design](https://agentic-patterns.com/patterns/dual-use-tool-design)</small>  
-<small>2026-12-12 [Egress Lockdown (No-Exfiltration Channel)](https://agentic-patterns.com/patterns/egress-lockdown-no-exfiltration-channel)</small>  
-<small>2026-12-10 [Compounding Engineering Pattern](https://agentic-patterns.com/patterns/compounding-engineering-pattern)</small>  
-<small>2026-12-10 [Context Window Anxiety Management](https://agentic-patterns.com/patterns/context-window-anxiety-management)</small>  
-<small>2026-12-10 [Deterministic Security Scanning Build Loop](https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop)</small>  
-<small>2026-12-10 [Elapsed-Time Signals](https://agentic-patterns.com/patterns/elapsed-time-signals)</small>  
-<small>2026-12-10 [Feature List as Immutable Contract](https://agentic-patterns.com/patterns/feature-list-as-immutable-contract)</small>  
-<small>2026-12-10 [Harness Problem Report Tool](https://agentic-patterns.com/patterns/harness-problem-report-tool)</small>  
-<small>2026-12-10 [Progressive Autonomy with Model Evolution](https://agentic-patterns.com/patterns/progressive-autonomy-with-model-evolution)</small>  
-<small>2026-12-10 [Sub-Agent Spawning](https://agentic-patterns.com/patterns/sub-agent-spawning)</small>  
-<small>2026-12-10 [Tool Use Steering via Prompting](https://agentic-patterns.com/patterns/tool-use-steering-via-prompting)</small>  
-<small>2026-12-09 [Progressive Document Navigation and Deterministic Verification](https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification)</small>  
-<small>2026-12-08 [Consequence-Family Coverage Audit](https://agentic-patterns.com/patterns/consequence-family-coverage-audit)</small>  
-<small>2026-12-08 [Workspace-Native Multi-Agent Orchestration](https://agentic-patterns.com/patterns/workspace-native-multi-agent-orchestration)</small>  
-<small>2026-12-08 [Frozen Evidence Registry](https://agentic-patterns.com/patterns/frozen-evidence-registry)</small>  
-<small>2026-11-26 [Explicit Posterior-Sampling Planner](https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner)</small>  
-<small>2026-11-26 [Anchored Structured Context Compaction](https://agentic-patterns.com/patterns/anchored-structured-context-compaction)</small>  
-<small>2026-11-26 [Debiased LLM-as-a-Judge Evaluation](https://agentic-patterns.com/patterns/debiased-llm-as-a-judge-evaluation)</small>  
-<small>2026-11-26 [Delegated User Authorization (OAuth Token Exchange)](https://agentic-patterns.com/patterns/delegated-user-auth-token-exchange)</small>  
-<small>2026-11-26 [Durable Execution & Step Checkpointing](https://agentic-patterns.com/patterns/durable-execution-step-checkpointing)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

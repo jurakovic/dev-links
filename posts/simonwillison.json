@@ -1,5 +1,29 @@
 [
   {
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "pubDate": "2026-12-15T22:58:14+00:00",
+    "date": "2026-12-16T05:01:21+00:00"
+  },
+  {
+    "title": "datasette-agent-sandbox 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+    "pubDate": "2026-12-15T22:50:58+00:00",
+    "date": "2026-12-16T05:01:21+00:00"
+  },
+  {
+    "title": "datasette-secrets 0.3a1",
+    "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+    "pubDate": "2026-12-15T22:27:05+00:00",
+    "date": "2026-12-16T05:01:21+00:00"
+  },
+  {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "pubDate": "2026-12-15T23:54:07+00:00",
+    "date": "2026-12-15T23:54:07+00:00"
+  },
+  {
     "title": "Ask HN: How do I stop getting dumber",
     "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
     "pubDate": "2026-12-15T15:58:40+00:00",
@@ -274,29 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/1/datasette/",
     "pubDate": "2026-12-01T00:04:32+00:00",
     "date": "2026-12-01T23:01:24+00:00"
-  },
-  {
-    "title": "ty 1.0",
-    "link": "https://simonwillison.net/2026/Dec/1/ty/",
-    "pubDate": "2026-12-01T21:53:09+00:00",
-    "date": "2026-12-01T21:53:09+00:00"
-  },
-  {
-    "title": "AT Protocol: The Spaces Public Beta is Now Live",
-    "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-    "pubDate": "2026-12-01T20:48:54+00:00",
-    "date": "2026-12-01T20:48:54+00:00"
-  },
-  {
-    "title": "Quoting Josh Dunsterville",
-    "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-    "pubDate": "2026-12-01T16:10:18+00:00",
-    "date": "2026-12-01T16:10:18+00:00"
-  },
-  {
-    "title": "Week Progress",
-    "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-    "pubDate": "2026-11-30T19:57:27+00:00",
-    "date": "2026-11-30T19:57:27+00:00"
   }
 ]

@@ -4,6 +4,18 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/)</small>
 
@@ -24,18 +36,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent Circuit Breaker](https://agentic-patterns.com/patterns/agent-circuit-breaker)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-14 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-13 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-13 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)</small>

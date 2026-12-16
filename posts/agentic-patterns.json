@@ -114,6 +114,126 @@
     "date": "2026-12-15T05:01:45+00:00"
   },
   {
+    "title": "Abstracted Code Representation for Review",
+    "link": "https://agentic-patterns.com/patterns/abstracted-code-representation-for-review",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Agent Modes by Model Personality",
+    "link": "https://agentic-patterns.com/patterns/agent-modes-by-model-personality",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Agent-First Tool Discovery",
+    "link": "https://agentic-patterns.com/patterns/agent-first-tool-discovery",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Agent-Friendly Workflow Design",
+    "link": "https://agentic-patterns.com/patterns/agent-friendly-workflow-design",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Agentic Search Over Vector Embeddings",
+    "link": "https://agentic-patterns.com/patterns/agentic-search-over-vector-embeddings",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Artifact-Driven Analysis Pipeline Orchestration",
+    "link": "https://agentic-patterns.com/patterns/multi-step-analysis-pipeline-orchestration",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Autonomous Workflow Agent Architecture",
+    "link": "https://agentic-patterns.com/patterns/autonomous-workflow-agent-architecture",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Board-Mediated Async Inter-Agent Coordination",
+    "link": "https://agentic-patterns.com/patterns/board-mediated-inter-agent-coordination",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Capability-Escrow-Receipt",
+    "link": "https://agentic-patterns.com/patterns/capability-escrow-receipt",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Chain-of-Thought Monitoring & Interruption",
+    "link": "https://agentic-patterns.com/patterns/chain-of-thought-monitoring-interruption",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Classify-Then-Act for Background Agents",
+    "link": "https://agentic-patterns.com/patterns/classify-then-act-for-background-agents",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "CLI-Native Agent Orchestration",
+    "link": "https://agentic-patterns.com/patterns/cli-native-agent-orchestration",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Code-Then-Execute Pattern",
+    "link": "https://agentic-patterns.com/patterns/code-then-execute-pattern",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Credential-Free Outbox",
+    "link": "https://agentic-patterns.com/patterns/credential-free-outbox",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Cross-Cycle Consensus Relay",
+    "link": "https://agentic-patterns.com/patterns/cross-cycle-consensus-relay",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Cross-Domain Agent Conflict Resolution",
+    "link": "https://agentic-patterns.com/patterns/cross-domain-agent-conflict-resolution",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Cryptographic Governance Audit Trail",
+    "link": "https://agentic-patterns.com/patterns/cryptographic-governance-audit-trail",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Custom Sandboxed Background Agent",
+    "link": "https://agentic-patterns.com/patterns/custom-sandboxed-background-agent",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Dead-Man's Switch for Scheduled Agent Jobs",
+    "link": "https://agentic-patterns.com/patterns/dead-mans-switch-for-scheduled-agent-jobs",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "title": "Declarative Multi-Agent Topology Definition",
+    "link": "https://agentic-patterns.com/patterns/declarative-multi-agent-topology-definition",
+    "pubDate": "2026-12-15T00:00:00+00:00",
+    "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
     "title": "Agent SDK for Programmatic Control",
     "link": "https://agentic-patterns.com/patterns/agent-sdk-for-programmatic-control",
     "pubDate": "2026-12-12T00:00:00+00:00",
@@ -178,125 +298,5 @@
     "link": "https://agentic-patterns.com/patterns/criticgpt-style-evaluation",
     "pubDate": "2026-12-12T00:00:00+00:00",
     "date": "2026-12-12T05:01:34+00:00"
-  },
-  {
-    "title": "Dual-Use Tool Design",
-    "link": "https://agentic-patterns.com/patterns/dual-use-tool-design",
-    "pubDate": "2026-12-12T00:00:00+00:00",
-    "date": "2026-12-12T05:01:34+00:00"
-  },
-  {
-    "title": "Egress Lockdown (No-Exfiltration Channel)",
-    "link": "https://agentic-patterns.com/patterns/egress-lockdown-no-exfiltration-channel",
-    "pubDate": "2026-12-12T00:00:00+00:00",
-    "date": "2026-12-12T05:01:34+00:00"
-  },
-  {
-    "title": "Compounding Engineering Pattern",
-    "link": "https://agentic-patterns.com/patterns/compounding-engineering-pattern",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Context Window Anxiety Management",
-    "link": "https://agentic-patterns.com/patterns/context-window-anxiety-management",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Deterministic Security Scanning Build Loop",
-    "link": "https://agentic-patterns.com/patterns/deterministic-security-scanning-build-loop",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Elapsed-Time Signals",
-    "link": "https://agentic-patterns.com/patterns/elapsed-time-signals",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Feature List as Immutable Contract",
-    "link": "https://agentic-patterns.com/patterns/feature-list-as-immutable-contract",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Harness Problem Report Tool",
-    "link": "https://agentic-patterns.com/patterns/harness-problem-report-tool",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Progressive Autonomy with Model Evolution",
-    "link": "https://agentic-patterns.com/patterns/progressive-autonomy-with-model-evolution",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Sub-Agent Spawning",
-    "link": "https://agentic-patterns.com/patterns/sub-agent-spawning",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Tool Use Steering via Prompting",
-    "link": "https://agentic-patterns.com/patterns/tool-use-steering-via-prompting",
-    "pubDate": "2026-12-10T00:00:00+00:00",
-    "date": "2026-12-10T17:02:01+00:00"
-  },
-  {
-    "title": "Progressive Document Navigation and Deterministic Verification",
-    "link": "https://agentic-patterns.com/patterns/progressive-document-navigation-and-verification",
-    "pubDate": "2026-12-09T00:00:00+00:00",
-    "date": "2026-12-09T11:01:37+00:00"
-  },
-  {
-    "title": "Consequence-Family Coverage Audit",
-    "link": "https://agentic-patterns.com/patterns/consequence-family-coverage-audit",
-    "pubDate": "2026-12-08T00:00:00+00:00",
-    "date": "2026-12-08T17:01:50+00:00"
-  },
-  {
-    "title": "Workspace-Native Multi-Agent Orchestration",
-    "link": "https://agentic-patterns.com/patterns/workspace-native-multi-agent-orchestration",
-    "pubDate": "2026-12-08T00:00:00+00:00",
-    "date": "2026-12-08T17:01:50+00:00"
-  },
-  {
-    "title": "Frozen Evidence Registry",
-    "link": "https://agentic-patterns.com/patterns/frozen-evidence-registry",
-    "pubDate": "2026-12-08T00:00:00+00:00",
-    "date": "2026-12-08T11:01:51+00:00"
-  },
-  {
-    "title": "Explicit Posterior-Sampling Planner",
-    "link": "https://agentic-patterns.com/patterns/explicit-posterior-sampling-planner",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Anchored Structured Context Compaction",
-    "link": "https://agentic-patterns.com/patterns/anchored-structured-context-compaction",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Debiased LLM-as-a-Judge Evaluation",
-    "link": "https://agentic-patterns.com/patterns/debiased-llm-as-a-judge-evaluation",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Delegated User Authorization (OAuth Token Exchange)",
-    "link": "https://agentic-patterns.com/patterns/delegated-user-auth-token-exchange",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
-  },
-  {
-    "title": "Durable Execution & Step Checkpointing",
-    "link": "https://agentic-patterns.com/patterns/durable-execution-step-checkpointing",
-    "pubDate": "2026-11-25T00:00:00+00:00",
-    "date": "2026-11-26T11:01:52+00:00"
   }
 ]
