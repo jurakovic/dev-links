@@ -8,6 +8,7 @@
 
 <small>Belgian application architect and Microsoft MVP. Short, practical notes on ASP.NET Core, Azure DevOps, authentication (ADFS, Entra ID), logging, and AI coding tools and MCP.</small>
 
+<small>2026-12-16 [To decide or not to decide. That is the question](https://bartwullems.blogspot.com/2026/12/to-decide-or-not-to-decide-that-is.html)</small>  
 <small>2026-12-15 [Tracking AI adoption in your teams with AI Engineering Fluency](https://bartwullems.blogspot.com/2026/12/tracking-ai-adoption-in-your-teams-with.html)</small>  
 <small>2026-12-14 [Are we there yet? Measuring your AI adoption with the GitHub Insights view](https://bartwullems.blogspot.com/2026/12/are-we-there-yet-measuring-your-ai.html)</small>  
 <small>2026-12-11 [What does an agent do when it sleeps?](https://bartwullems.blogspot.com/2026/12/what-does-agent-do-when-it-sleeps.html)</small>  

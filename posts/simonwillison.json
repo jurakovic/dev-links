@@ -1,5 +1,11 @@
 [
   {
+    "title": "datasette 1.0a49",
+    "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "pubDate": "2026-12-16T05:30:37+00:00",
+    "date": "2026-12-16T05:30:37+00:00"
+  },
+  {
     "title": "datasette-agent-sandbox-sprites 0.1a0",
     "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
     "pubDate": "2026-12-15T22:58:14+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
     "pubDate": "2026-12-01T23:08:10+00:00",
     "date": "2026-12-01T23:08:10+00:00"
-  },
-  {
-    "title": "datasette 1.0a45",
-    "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-    "pubDate": "2026-12-01T00:04:32+00:00",
-    "date": "2026-12-01T23:01:24+00:00"
   }
 ]
