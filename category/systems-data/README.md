@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-16 [bencane](../../blog/bencane.md)</small>  
+<small>[Autoscaling Down Needs Graceful Shutdown](https://bencane.com/posts/2026-12-16-autoscaling-down-needs-graceful-shutdown/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-15 [pauldix](../../blog/pauldix.md)</small>  
 <small>[Elements of a Software Factory](https://pauldix.com/elements-of-a-software-factory)</small>
 
@@ -39,9 +42,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-11-15 [pauldix](../../blog/pauldix.md)</small>  
 <small>[I built an email service, or, why the bar for software is going up](https://pauldix.com/i-built-an-email-service)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-11-12 [bencane](../../blog/bencane.md)</small>  
-<small>[How to make technical decisions more objectively](https://bencane.com/posts/2026-11-11-objective-decision-making/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-11-04 [pauldix](../../blog/pauldix.md)</small>  
 <small>[The Software Factory and the Inevitability of Recursively Self-Improving Software](https://pauldix.com/the-software-factory-and-the-inevitability-of-rsi-software)</small>

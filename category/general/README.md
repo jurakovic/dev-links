@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-16 [swizec](../../blog/swizec.md)</small>  
+<small>[Interview about AI agents, code review, and Owning What You Ship](https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-16 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Four Tables on the Danforth](https://third-bit.com/2026/12/16/four-tables-on-the-danforth/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-16 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Tired: Build/Buy, Wired: Own/Rent](https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-15 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Abstinence Solutions](https://third-bit.com/2026/12/15/abstinence-solutions/)</small>
 
@@ -46,9 +55,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
 <small>[In the Short Run, I'm Unemployed](https://third-bit.com/2026/12/08/in-the-short-run-im-unemployed/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Workshop Proposal](https://third-bit.com/2026/12/08/workshop-proposal/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-08 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Flow](https://newsletter.kentbeck.com/p/human-need-flow)</small>
 
@@ -66,9 +72,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-03 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: Is Amazon’s writing culture collapsing because of AI?](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-03 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Post-IDE For Humans](https://newsletter.kentbeck.com/p/post-ide-for-humans)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-25 [swizec](../../blog/swizec.md)</small>  
 <small>[Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>
@@ -93,9 +96,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-11-12 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: Details of incident.io’s AI spend](https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-07 [swizec](../../blog/swizec.md)</small>  
-<small>[How do we auto-approve and merge 60% of PRs?](https://swizec.com/blog/how-do-we-auto-approve-and-merge-60p-of-prs)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-11-07 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Feature Flag Servers: Where Do They Keep Your Toggles, and How Long Does a Flip Take?](https://paulhammant.com/2026/11/07/feature-flag-backing-stores-and-flip-latency/)</small>

@@ -8,6 +8,7 @@
 
 <small>Slovenian-born engineer based in San Francisco, formerly a tech lead at the health startup Tia. Author of Serverless Handbook, Senior Mindset and Scaling Fast, with a long-running newsletter. Writes about engineering in fast-growing startups, and about AI in teams: auto-merging PRs, code review load, and code becoming cheap.</small>
 
+<small>2026-12-16 [Interview about AI agents, code review, and Owning What You Ship](https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship)</small>  
 <small>2026-12-12 [Vibe coding is the new spreadsheet](https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet)</small>  
 <small>2026-12-08 [If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>  
 <small>2026-11-25 [Hillclimbing your prompts](https://swizec.com/blog/hillclimbing-your-prompts)</small>  
@@ -57,6 +58,5 @@
 <small>2026-01-31 [How you migrate is everything](https://swizec.com/blog/how-you-migrate-is-everything)</small>  
 <small>2026-01-24 [The future of software engineering is SRE](https://swizec.com/blog/the-future-of-software-engineering-is-sre)</small>  
 <small>2026-01-17 [A tough job market is the best time to start something](https://swizec.com/blog/a-tough-job-market-is-the-best-time-to-start-something)</small>  
-<small>2026-01-14 [Place good startup bets](https://swizec.com/blog/place-good-startup-bets)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

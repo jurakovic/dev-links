@@ -1,5 +1,11 @@
 [
   {
+    "title": "Microsoft Confirms Worm Exploiting ASP.NET NemesIIS Flaw",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/16/microsoft-confirms-worm-exploiting-aspnet-nemesiis-flaw.aspx",
+    "pubDate": "2026-12-16T17:00:00+00:00",
+    "date": "2026-12-16T17:00:00+00:00"
+  },
+  {
     "title": "Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse",
     "link": "https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx",
     "pubDate": "2026-12-14T20:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-lets-vs-code-developers-dial-ai-suggestions-up-or-down.aspx",
     "pubDate": "2026-10-28T20:49:00+00:00",
     "date": "2026-10-28T20:49:00+00:00"
-  },
-  {
-    "title": "Visual Studio Live! Taps AI Expert Eric D. Boyd to Help Shape 2027 Conferences",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/visual-studio-live-taps-ai-expert-eric-d-boyd-to-help-shape-2027-conferences.aspx",
-    "pubDate": "2026-10-28T20:36:00+00:00",
-    "date": "2026-10-28T20:36:00+00:00"
   }
 ]

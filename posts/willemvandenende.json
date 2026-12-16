@@ -1,5 +1,11 @@
 [
   {
+    "title": "Persona prompting for coding agents is no longer effective",
+    "link": "http://willemvandenende.com/blog/engineering/persona-prompting-for-coding-agents-does-not-work",
+    "pubDate": "2026-12-16T00:00:00+00:00",
+    "date": "2026-12-16T17:01:45+00:00"
+  },
+  {
     "title": "How to use Mosh to connect to several VMs on one bare metal server",
     "link": "http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server",
     "pubDate": "2026-12-02T00:00:00+00:00",

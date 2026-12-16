@@ -1,5 +1,11 @@
 [
   {
+    "title": "Interview about AI agents, code review, and Owning What You Ship",
+    "link": "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
+    "pubDate": "2026-12-16T00:00:00+00:00",
+    "date": "2026-12-16T17:01:39+00:00"
+  },
+  {
     "title": "Vibe coding is the new spreadsheet",
     "link": "https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet",
     "pubDate": "2026-12-12T00:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://swizec.com/blog/a-tough-job-market-is-the-best-time-to-start-something",
     "pubDate": "2026-01-17T00:00:00+00:00",
     "date": "2026-01-17T00:00:00+00:00"
-  },
-  {
-    "title": "Place good startup bets",
-    "link": "https://swizec.com/blog/place-good-startup-bets",
-    "pubDate": "2026-01-14T00:00:00+00:00",
-    "date": "2026-01-14T00:00:00+00:00"
   }
 ]
