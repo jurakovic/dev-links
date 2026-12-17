@@ -1,5 +1,29 @@
 [
   {
+    "title": "datasette-enrichments 0.7a0",
+    "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "pubDate": "2026-12-16T22:37:40+00:00",
+    "date": "2026-12-17T05:01:31+00:00"
+  },
+  {
+    "title": "xkcd 3338: Internet Friends",
+    "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "pubDate": "2026-12-16T22:17:40+00:00",
+    "date": "2026-12-17T05:01:31+00:00"
+  },
+  {
+    "title": "California Brown Pelican",
+    "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+    "pubDate": "2026-12-16T16:35:00+00:00",
+    "date": "2026-12-17T05:01:31+00:00"
+  },
+  {
+    "title": "Datasette Enrichments (Datasette Advent Day 16)",
+    "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "pubDate": "2026-12-16T23:54:15+00:00",
+    "date": "2026-12-16T23:54:15+00:00"
+  },
+  {
     "title": "datasette 1.0a49",
     "link": "https://simonwillison.net/2026/Dec/16/datasette/",
     "pubDate": "2026-12-16T05:30:37+00:00",
@@ -274,29 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
     "pubDate": "2026-12-03T05:06:41+00:00",
     "date": "2026-12-03T05:06:41+00:00"
-  },
-  {
-    "title": "Datasette Charts: Datasette Advent Day 2",
-    "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-    "pubDate": "2026-12-02T23:59:03+00:00",
-    "date": "2026-12-02T23:59:03+00:00"
-  },
-  {
-    "title": "datasette 1.0a47",
-    "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-    "pubDate": "2026-12-02T20:09:05+00:00",
-    "date": "2026-12-02T20:09:05+00:00"
-  },
-  {
-    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-    "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-    "pubDate": "2026-12-01T23:59:01+00:00",
-    "date": "2026-12-01T23:59:01+00:00"
-  },
-  {
-    "title": "datasette 1.0a46",
-    "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-    "pubDate": "2026-12-01T23:08:10+00:00",
-    "date": "2026-12-01T23:08:10+00:00"
   }
 ]

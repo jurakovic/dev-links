@@ -4,6 +4,18 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent-Assisted Scaffolding](https://agentic-patterns.com/patterns/agent-assisted-scaffolding)</small>
 
@@ -18,18 +30,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-16 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-15 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-15 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Everyone Has a Model. The Data Has a Doorman.](https://techtrenches.dev/p/everyone-has-a-model-the-data-has)</small>
