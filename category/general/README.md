@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-17 [martinfowler](../../blog/martinfowler.md)</small>  
+<small>[Owning the story and outsourcing visuals to AI](https://martinfowler.com/articles/never-send-slides/owning-the-story.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-17 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Human Need: Mastery](https://newsletter.kentbeck.com/p/human-need-mastery)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-17 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Student Projects Winter 2017](https://third-bit.com/2026/12/16/student-projects-winter-2017/)</small>
 
@@ -64,9 +70,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-05 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-04 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Human Needs &gt;&gt; Genie Needs](https://newsletter.kentbeck.com/p/human-needs-genie-needs)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-04 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/)</small>
 
@@ -84,9 +87,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-18 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Data Contracts](https://martinfowler.com/articles/data-contracts.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-17 [martinfowler](../../blog/martinfowler.md)</small>  
-<small>[Deterministic Simulation Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-14 [swizec](../../blog/swizec.md)</small>  
 <small>[Software has no value](https://swizec.com/blog/software-has-no-value)</small>

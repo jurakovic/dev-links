@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-17 [brentozar](../../blog/brentozar.md)</small>  
+<small>[The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage](https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-16 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Microsoft’s Pricing Changes Just Line Up With Inflation, That’s All.](https://www.brentozar.com/archive/2026/12/microsofts-pricing-changes-just-line-up-with-inflation-thats-all/)</small>
 
@@ -18,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Year in Review: Microsoft SQL updates in 2026](https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-10 [brentozar](../../blog/brentozar.md)</small>  
-<small>[\[Video\] Office Hours Fireside Chat in Las Vegas](https://www.brentozar.com/archive/2026/12/video-office-hours-fireside-chat-in-las-vegas/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-09 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
 <small>[Azure SQL Managed Instance: Prepare for SQL Server 2022 update policy retirement](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-prepare-for-sql-server-2022-update/ba-p/4580379)</small>

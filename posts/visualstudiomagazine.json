@@ -1,5 +1,11 @@
 [
   {
+    "title": "GitHub Copilot, Codex and Others Get Portable AI Agent Hooks",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx",
+    "pubDate": "2026-12-17T11:00:00+00:00",
+    "date": "2026-12-17T17:01:21+00:00"
+  },
+  {
     "title": "OpenSilver 3.4 Brings 104 New WPF APIs to the Browser",
     "link": "https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx",
     "pubDate": "2026-12-16T18:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-usage-metrics-now-identify-custom-skills-agents-and-mcp-servers.aspx",
     "pubDate": "2026-10-28T21:09:00+00:00",
     "date": "2026-10-28T21:09:00+00:00"
-  },
-  {
-    "title": "GitHub Copilot Turns Microsoft Teams Bug Notifications Into Pull Requests",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-turns-microsoft-teams-bug-notifications-into-pull-requests.aspx",
-    "pubDate": "2026-10-28T21:00:00+00:00",
-    "date": "2026-10-28T21:00:00+00:00"
   }
 ]
