@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-17 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-17 [third-bit](../../blog/third-bit.md)</small>  
+<small>[The Year That Was](https://third-bit.com/2026/12/17/the-year-that-was/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-17 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
+<small>[The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-17 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Owning the story and outsourcing visuals to AI](https://martinfowler.com/articles/never-send-slides/owning-the-story.html)</small>
 
@@ -49,9 +58,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-10 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-10 [third-bit](../../blog/third-bit.md)</small>  
-<small>[PyCon 2027 Tutorial Proposal](https://third-bit.com/2026/12/10/pycon-tutorial-proposal/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-10 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: new gig offers devs $150-$250/hour to train AI models](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/)</small>
 
@@ -69,9 +75,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-05 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-04 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-03 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: Is Amazon’s writing culture collapsing because of AI?](https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/)</small>
@@ -105,9 +108,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-11-03 [daverupert](../../blog/daverupert.md)</small>  
 <small>[Write mo'](https://daverupert.com/2026/11/write-mo/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-10-30 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
-<small>[The Pulse: Time to rethink software security because of AI?](https://blog.pragmaticengineer.com/the-pulse-time-to-rethink-software-security-because-of-ai/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/codinghorror.png) <small>2026-10-28 [codinghorror](../../blog/codinghorror.md)</small>  
 <small>[Suffering as a Feature](https://blog.codinghorror.com/suffering-as-a-feature/)</small>

@@ -8,6 +8,9 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-17 [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)</small>  
+<small>2026-12-17 [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)</small>  
+<small>2026-12-17 [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)</small>  
 <small>2026-12-17 [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)</small>  
 <small>2026-12-17 [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/)</small>  
 <small>2026-12-16 [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-12-04 [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/)</small>  
 <small>2026-12-04 [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/)</small>  
 <small>2026-12-04 [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/)</small>  
-<small>2026-12-04 [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)</small>  
-<small>2026-12-03 [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)</small>  
-<small>2026-12-03 [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

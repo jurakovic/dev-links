@@ -1,5 +1,23 @@
 [
   {
+    "title": "datasette-enrichments-re2 0.2a0",
+    "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+    "pubDate": "2026-12-17T01:02:01+00:00",
+    "date": "2026-12-17T23:01:23+00:00"
+  },
+  {
+    "title": "re2-pyodide v1.1.20261208",
+    "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+    "pubDate": "2026-12-17T00:42:42+00:00",
+    "date": "2026-12-17T23:01:23+00:00"
+  },
+  {
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "pubDate": "2026-12-17T21:14:21+00:00",
+    "date": "2026-12-17T21:14:21+00:00"
+  },
+  {
     "title": "xkcd 3338: Internet Friends",
     "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
     "pubDate": "2026-12-16T22:17:40+00:00",
@@ -280,23 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/4/november/",
     "pubDate": "2026-12-04T18:48:52+00:00",
     "date": "2026-12-04T18:48:52+00:00"
-  },
-  {
-    "title": "datasette-graphql 3.1a0",
-    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-    "pubDate": "2026-12-03T19:04:57+00:00",
-    "date": "2026-12-04T05:01:15+00:00"
-  },
-  {
-    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-    "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-    "pubDate": "2026-12-03T23:59:21+00:00",
-    "date": "2026-12-03T23:59:21+00:00"
-  },
-  {
-    "title": "Quoting Matthew Prince",
-    "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-    "pubDate": "2026-12-03T05:06:41+00:00",
-    "date": "2026-12-03T05:06:41+00:00"
   }
 ]
