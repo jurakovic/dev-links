@@ -51,8 +51,7 @@
 <outline type="rss" text="Will Larson" title="Irrational Exuberance" htmlUrl="https://lethain.com" xmlUrl="https://lethain.com/feeds/" />
 <outline type="rss" text="Edmond Lau" title="The Effective Engineer" htmlUrl="https://www.effectiveengineer.com/blog" xmlUrl="https://www.effectiveengineer.com/atom.xml" />
 <outline type="rss" text="The Stack Overflow Blog" title="The Stack Overflow Blog" htmlUrl="https://stackoverflow.blog" xmlUrl="https://stackoverflow.blog/feed" />
-<outline type="rss" text="The GitHub Blog: AI &amp; ML" title="The GitHub Blog: AI &amp; ML" htmlUrl="https://github.blog/ai-and-ml/" xmlUrl="https://github.blog/ai-and-ml/feed/" />
-<outline type="rss" text="The GitHub Blog: Engineering" title="The GitHub Blog: Engineering" htmlUrl="https://github.blog/category/engineering/" xmlUrl="https://github.blog/engineering/feed/" />
+<outline type="rss" text="The GitHub Blog" title="The GitHub Blog" htmlUrl="https://blog.github.com/" xmlUrl="https://blog.github.com/feed/" />
 <outline type="rss" text="Netflix TechBlog" title="Netflix TechBlog" htmlUrl="https://netflixtechblog.com" xmlUrl="https://netflixtechblog.com/feed" />
 <outline type="rss" text="Engineering at Slack" title="Engineering at Slack" htmlUrl="https://slack.engineering" xmlUrl="https://slack.engineering/feed/" />
 <outline type="rss" text="Greg Wilson" title="The Third Bit Blog" htmlUrl="https://third-bit.com/blog/" xmlUrl="https://third-bit.com/atom.xml" />

@@ -572,13 +572,8 @@ The Stack Overflow Blog
 <div id="stackoverflow" class="blog-posts"></div>
 
 ![icon](../favicons/github.png)
-The GitHub Blog: AI & ML  
-<https://github.blog/ai-and-ml/>  
-<div id="github-ai" class="blog-posts"></div>
-
-![icon](../favicons/github.png)
-The GitHub Blog: Engineering  
-<https://github.blog/category/engineering/>  
+The GitHub Blog  
+<https://blog.github.com/>  
 <div id="github-eng" class="blog-posts"></div>
 
 ![icon](../favicons/netflix.png)

@@ -633,25 +633,12 @@
         "selected": true
     },
     {
-        "id": "github-ai",
-        "author": "",
-        "title": "The GitHub Blog: AI & ML",
-        "description": "",
-        "url": "https://github.blog/ai-and-ml/",
-        "feed": "https://github.blog/ai-and-ml/feed/",
-        "extras": [],
-        "github": "",
-        "category": "tech-companies",
-        "icon": "github",
-        "selected": false
-    },
-    {
         "id": "github-eng",
         "author": "",
-        "title": "The GitHub Blog: Engineering",
+        "title": "The GitHub Blog",
         "description": "",
-        "url": "https://github.blog/category/engineering/",
-        "feed": "https://github.blog/engineering/feed/",
+        "url": "https://blog.github.com/",
+        "feed": "https://blog.github.com/feed/",
         "extras": [],
         "github": "",
         "category": "tech-companies",
