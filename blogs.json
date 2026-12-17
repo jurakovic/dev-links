@@ -1212,7 +1212,7 @@
         "title": "Agentic Patterns",
         "description": "Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.",
         "url": "https://www.agentic-patterns.com",
-        "feed": "https://www.agentic-patterns.com/rss.xml",
+        "feed": "",
         "extras": [],
         "github": "https://github.com/nibzard/awesome-agentic-patterns",
         "category": "ai-main",

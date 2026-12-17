@@ -369,7 +369,6 @@ Anthropic Engineering
 ![icon](favicons/agentic-patterns.png)
 Agentic Patterns  
 <https://www.agentic-patterns.com> ([GitHub](https://github.com/nibzard/awesome-agentic-patterns))  
-<div id="agentic-patterns" class="blog-posts"></div>
 
 <!-- END AI-MAIN -->
 
