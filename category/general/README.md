@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-17 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Student Projects Winter 2017](https://third-bit.com/2026/12/16/student-projects-winter-2017/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-16 [swizec](../../blog/swizec.md)</small>  
 <small>[Interview about AI agents, code review, and Owning What You Ship](https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship)</small>
 
@@ -51,9 +54,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-08 [swizec](../../blog/swizec.md)</small>  
 <small>[If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-08 [third-bit](../../blog/third-bit.md)</small>  
-<small>[In the Short Run, I'm Unemployed](https://third-bit.com/2026/12/08/in-the-short-run-im-unemployed/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-08 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Flow](https://newsletter.kentbeck.com/p/human-need-flow)</small>

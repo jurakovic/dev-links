@@ -8,10 +8,10 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
-<small>2026-12-17 [datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>  
 <small>2026-12-17 [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)</small>  
 <small>2026-12-17 [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/)</small>  
 <small>2026-12-16 [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>  
+<small>2026-12-16 [datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)</small>  
 <small>2026-12-16 [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)</small>  
 <small>2026-12-16 [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)</small>  
 <small>2026-12-16 [datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/)</small>  
