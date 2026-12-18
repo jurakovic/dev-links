@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-18 [stackoverflow](../../blog/stackoverflow.md)</small>  
+<small>[Prompts aren't guardrails: securing AI agents at the API layer](https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-18 [github-ai](../../blog/github-ai.md)</small>  
 <small>[Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/netflix.png) <small>2026-12-11 [netflix](../../blog/netflix.md)</small>  
 <small>[Inference in Netflix’s Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-11 [stackoverflow](../../blog/stackoverflow.md)</small>  
-<small>[Dispatches from O'Reilly: The interfaces are arriving](https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-10 [github-ai](../../blog/github-ai.md)</small>  
 <small>[Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)</small>

@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-18 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Are my (AI) skills any good?](https://bartwullems.blogspot.com/2026/12/are-my-ai-skills-any-good.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-18 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
+<small>[Research Spotlight: Smaller AI Models Approaching Frontier Performance](https://visualstudiomagazine.com/articles/2026/12/18/research-spotlight-smaller-ai-models-approaching-frontier-performance.aspx)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-18 [barretblake](../../blog/barretblake.md)</small>  
 <small>[The Boring Stack Is Winning](https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/)</small>
 
@@ -40,14 +46,8 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-12 [barretblake](../../blog/barretblake.md)</small>  
 <small>[C# Advent 2026 - The Train Under the Tree](https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-11 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
-<small>[GitHub Desktop 4.0 Adds Per-Account Authorship and Copilot-Assisted Commits](https://visualstudiomagazine.com/articles/2026/12/11/github-desktop-4-account-identities-and-copilot-commits.aspx)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-11 [barretblake](../../blog/barretblake.md)</small>  
 <small>[Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-11 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[What does an agent do when it sleeps?](https://bartwullems.blogspot.com/2026/12/what-does-agent-do-when-it-sleeps.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Anticipating complexity without overengineering your .NET applications](https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/)</small>

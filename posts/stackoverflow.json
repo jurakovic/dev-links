@@ -1,5 +1,11 @@
 [
   {
+    "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+    "link": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+    "pubDate": "2026-12-18T16:25:42+00:00",
+    "date": "2026-12-18T16:25:42+00:00"
+  },
+  {
     "title": "Understanding evals, Part 1: Machine learning evaluation",
     "link": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
     "pubDate": "2026-12-18T15:02:28+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/16/formal-methods-say-you-re-wrong/",
     "pubDate": "2026-10-16T07:40:00+00:00",
     "date": "2026-10-16T07:40:00+00:00"
-  },
-  {
-    "title": "MCP standardized tools. Now we need the infrastructure around them.",
-    "link": "https://stackoverflow.blog/2026/10/15/mcp-standardized-tools-now-we-need-the-infrastructure-around-them/",
-    "pubDate": "2026-10-15T20:39:29+00:00",
-    "date": "2026-10-15T20:39:29+00:00"
   }
 ]

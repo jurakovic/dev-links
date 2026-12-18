@@ -1,5 +1,11 @@
 [
   {
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "pubDate": "2026-12-18T21:31:00+00:00",
+    "date": "2026-12-18T21:31:00+00:00"
+  },
+  {
     "title": "Quoting Hang Xu",
     "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
     "pubDate": "2026-12-18T08:03:51+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
     "pubDate": "2026-12-05T23:12:52+00:00",
     "date": "2026-12-05T23:12:52+00:00"
-  },
-  {
-    "title": "Quoting Joint statement from OpenAI and Anthropic",
-    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "pubDate": "2026-12-05T18:13:53+00:00",
-    "date": "2026-12-05T18:13:53+00:00"
   }
 ]

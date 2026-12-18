@@ -1,5 +1,11 @@
 [
   {
+    "title": "Research Spotlight: Smaller AI Models Approaching Frontier Performance",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/18/research-spotlight-smaller-ai-models-approaching-frontier-performance.aspx",
+    "pubDate": "2026-12-18T17:55:00+00:00",
+    "date": "2026-12-18T17:55:00+00:00"
+  },
+  {
     "title": "GitHub Copilot, Codex and Others Get Portable AI Agent Hooks",
     "link": "https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx",
     "pubDate": "2026-12-17T11:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-secret-scanning-adds-encoded-token-revocation-audit-log-change.aspx",
     "pubDate": "2026-10-28T22:03:00+00:00",
     "date": "2026-10-28T22:03:00+00:00"
-  },
-  {
-    "title": "GitHub Copilot Usage Metrics Now Identify Custom Skills, Agents and MCP Servers",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-copilot-usage-metrics-now-identify-custom-skills-agents-and-mcp-servers.aspx",
-    "pubDate": "2026-10-28T21:09:00+00:00",
-    "date": "2026-10-28T21:09:00+00:00"
   }
 ]
