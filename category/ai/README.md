@@ -5,6 +5,12 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
@@ -12,12 +18,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-17 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent-Assisted Scaffolding](https://agentic-patterns.com/patterns/agent-assisted-scaffolding)</small>

@@ -1,5 +1,17 @@
 [
   {
+    "title": "Quoting Hang Xu",
+    "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "pubDate": "2026-12-18T08:03:51+00:00",
+    "date": "2026-12-18T08:03:51+00:00"
+  },
+  {
+    "title": "llm-openai-via-codex 0.1a1",
+    "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+    "pubDate": "2026-12-18T07:10:13+00:00",
+    "date": "2026-12-18T07:10:13+00:00"
+  },
+  {
     "title": "UK mountains in the Grand Canyon",
     "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
     "pubDate": "2026-12-17T22:32:19+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
     "pubDate": "2026-12-05T18:13:53+00:00",
     "date": "2026-12-05T18:13:53+00:00"
-  },
-  {
-    "title": "Quoting Lawrence Lessig",
-    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-    "pubDate": "2026-12-05T06:14:18+00:00",
-    "date": "2026-12-05T06:14:18+00:00"
-  },
-  {
-    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-    "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-    "pubDate": "2026-12-04T23:54:46+00:00",
-    "date": "2026-12-04T23:54:46+00:00"
   }
 ]
