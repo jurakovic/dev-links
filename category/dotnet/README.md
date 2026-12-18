@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-18 [barretblake](../../blog/barretblake.md)</small>  
+<small>[The Boring Stack Is Winning](https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-17 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[GitHub Copilot, Codex and Others Get Portable AI Agent Hooks](https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx)</small>
 
@@ -153,9 +156,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) <small>2026-09-29 [minidump](../../blog/minidump.md)</small>  
 <small>[The hidden trap of fixed buffers in C#](https://minidump.net/the-hidden-trap-of-fixed-buffers-in-csharp/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-09-23 [barretblake](../../blog/barretblake.md)</small>  
-<small>[AI Wrote the Code. Now Who Owns the Architecture?](https://barretblake.dev/posts/development/2026/09/ai-wrote-the-code/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-09-22 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Experimental support for Device Bound Session Credentials (DBSC) in ASP.NET Core: Exploring the .NET 11 preview - Part 8](https://andrewlock.net/exploring-the-dotnet-11-preview-8-experimental-support-for-device-bound-session-credentials-in-aspnetcore/)</small>

@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-18 [github-ai](../../blog/github-ai.md)</small>  
+<small>[Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-18 [github-eng](../../blog/github-eng.md)</small>  
+<small>[Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-18 [stackoverflow](../../blog/stackoverflow.md)</small>  
+<small>[Understanding evals, Part 1: Machine learning evaluation](https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-18 [stackoverflow](../../blog/stackoverflow.md)</small>  
 <small>[Harnessing the cache to make your favorite AI faster](https://stackoverflow.blog/2026/12/18/harnessing-the-cache/)</small>
 
@@ -43,20 +52,11 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-11 [stackoverflow](../../blog/stackoverflow.md)</small>  
 <small>[Dispatches from O'Reilly: The interfaces are arriving](https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-11 [stackoverflow](../../blog/stackoverflow.md)</small>  
-<small>[Turning watts into tokens without melting the rack](https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-10 [github-ai](../../blog/github-ai.md)</small>  
 <small>[Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-10 [github-eng](../../blog/github-eng.md)</small>  
 <small>[Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-10 [github-ai](../../blog/github-ai.md)</small>  
-<small>[GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-10 [github-eng](../../blog/github-eng.md)</small>  
-<small>[GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/slack.png) <small>2026-12-09 [slack](../../blog/slack.md)</small>  
 <small>[Speck: We moved the agent, not the work](https://slack.engineering/speck-we-moved-the-agent-not-the-work/)</small>

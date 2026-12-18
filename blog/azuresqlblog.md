@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Azure SQL Blog](https://techcommunity.microsoft.com/category/azuredatabases/blog/azuresqlblog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
+<small>2026-12-18 [Action required: Prepare Database Mail for upcoming Exchange Online authentication changes](https://techcommunity.microsoft.com/t5/azure-sql-blog/action-required-prepare-database-mail-for-upcoming-exchange/ba-p/4583670)</small>  
 <small>2026-12-09 [Azure SQL Managed Instance: Prepare for SQL Server 2022 update policy retirement](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-prepare-for-sql-server-2022-update/ba-p/4580379)</small>  
 <small>2026-12-01 [From Discovery to Defense: Advancing Security Across Azure Databases with AI](https://techcommunity.microsoft.com/t5/azure-sql-blog/from-discovery-to-defense-advancing-security-across-azure/ba-p/4572233)</small>  
 <small>2026-11-26 [AI-assisted Query Performance Tuning comes to SSMS GitHub Copilot Agent mode (in Preview)](https://techcommunity.microsoft.com/t5/azure-sql-blog/ai-assisted-query-performance-tuning-comes-to-ssms-github/ba-p/4575811)</small>  

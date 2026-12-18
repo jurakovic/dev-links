@@ -1,5 +1,11 @@
 [
   {
+    "title": "Understanding evals, Part 1: Machine learning evaluation",
+    "link": "https://stackoverflow.blog/2026/12/18/understanding-evals-part-1-machine-learning-evaluation/",
+    "pubDate": "2026-12-18T15:02:28+00:00",
+    "date": "2026-12-18T15:02:28+00:00"
+  },
+  {
     "title": "Harnessing the cache to make your favorite AI faster",
     "link": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
     "pubDate": "2026-12-18T08:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/15/mcp-standardized-tools-now-we-need-the-infrastructure-around-them/",
     "pubDate": "2026-10-15T20:39:29+00:00",
     "date": "2026-10-15T20:39:29+00:00"
-  },
-  {
-    "title": "Why your platform team shouldn't build an AI context layer (even though they probably could)",
-    "link": "https://stackoverflow.blog/2026/10/15/your-team-shouldnt-build-an-ai-context-layer/",
-    "pubDate": "2026-10-15T17:00:00+00:00",
-    "date": "2026-10-15T17:00:00+00:00"
   }
 ]

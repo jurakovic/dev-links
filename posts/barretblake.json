@@ -1,5 +1,11 @@
 [
   {
+    "title": "The Boring Stack Is Winning",
+    "link": "https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/",
+    "pubDate": "2026-12-18T13:00:00+00:00",
+    "date": "2026-12-18T13:00:00+00:00"
+  },
+  {
     "title": "C# Advent 2026 - The Train Under the Tree",
     "link": "https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/",
     "pubDate": "2026-12-12T17:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/06/technical-debt-the-project-killer/",
     "pubDate": "2025-06-02T13:55:39+00:00",
     "date": "2025-06-02T13:55:39+00:00"
-  },
-  {
-    "title": "Getting Started with Entity Framework Core in .NET Aspire",
-    "link": "https://barretblake.dev/posts/development/2025/06/getting-started-with-entity-framework-core-in-dotnet-aspire/",
-    "pubDate": "2025-05-30T14:00:35+00:00",
-    "date": "2025-05-30T14:00:35+00:00"
   }
 ]

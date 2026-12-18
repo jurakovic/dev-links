@@ -1,5 +1,11 @@
 [
   {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "pubDate": "2026-12-18T16:00:00+00:00",
+    "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
     "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
     "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
     "pubDate": "2026-12-17T23:34:10+00:00",
