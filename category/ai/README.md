@@ -4,23 +4,23 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[datasette-unsafe-root-for-all 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-18 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[You're Not Behind on AI](https://www.chrismdp.com/youre-not-behind-on-ai/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-18 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
 <small>[Agent-Assisted Scaffolding](https://agentic-patterns.com/patterns/agent-assisted-scaffolding)</small>

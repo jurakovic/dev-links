@@ -1,5 +1,11 @@
 [
   {
+    "title": "'VS Code Is Dead'? Developers Debate the IDE's Changing Role",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/18/vs-code-is-dead-developers-debate-the-ides-changing-role.aspx",
+    "pubDate": "2026-12-19T00:41:00+00:00",
+    "date": "2026-12-19T00:41:00+00:00"
+  },
+  {
     "title": "Research Spotlight: Smaller AI Models Approaching Frontier Performance",
     "link": "https://visualstudiomagazine.com/articles/2026/12/18/research-spotlight-smaller-ai-models-approaching-frontier-performance.aspx",
     "pubDate": "2026-12-18T17:55:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/visual-studio-marketplace-adds-secretless-extension-publishing.aspx",
     "pubDate": "2026-10-28T22:06:00+00:00",
     "date": "2026-10-28T22:06:00+00:00"
-  },
-  {
-    "title": "GitHub Secret Scanning Adds Encoded-Token Revocation, Audit Log Change",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/github-secret-scanning-adds-encoded-token-revocation-audit-log-change.aspx",
-    "pubDate": "2026-10-28T22:03:00+00:00",
-    "date": "2026-10-28T22:03:00+00:00"
   }
 ]

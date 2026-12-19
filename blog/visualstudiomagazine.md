@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) [Visual Studio Magazine](https://visualstudiomagazine.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-19 ['VS Code Is Dead'? Developers Debate the IDE's Changing Role](https://visualstudiomagazine.com/articles/2026/12/18/vs-code-is-dead-developers-debate-the-ides-changing-role.aspx)</small>  
 <small>2026-12-18 [Research Spotlight: Smaller AI Models Approaching Frontier Performance](https://visualstudiomagazine.com/articles/2026/12/18/research-spotlight-smaller-ai-models-approaching-frontier-performance.aspx)</small>  
 <small>2026-12-17 [GitHub Copilot, Codex and Others Get Portable AI Agent Hooks](https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx)</small>  
 <small>2026-12-16 [OpenSilver 3.4 Brings 104 New WPF APIs to the Browser](https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-28 [DirectX Raytracing Preview Targets Large, Dynamic Game Worlds](https://visualstudiomagazine.com/articles/2026/10/28/directx-raytracing-preview-targets-large-dynamic-game-worlds.aspx)</small>  
 <small>2026-10-28 [DirectX Agility SDK Adds Retail GPU Diagnostics, Previews New Raytracing](https://visualstudiomagazine.com/articles/2026/10/28/directx-agility-sdk-adds-retail-gpu-diagnostics-previews-new-raytracing.aspx)</small>  
 <small>2026-10-28 [Visual Studio Marketplace Adds Secretless Extension Publishing](https://visualstudiomagazine.com/articles/2026/10/28/visual-studio-marketplace-adds-secretless-extension-publishing.aspx)</small>  
-<small>2026-10-28 [GitHub Secret Scanning Adds Encoded-Token Revocation, Audit Log Change](https://visualstudiomagazine.com/articles/2026/10/28/github-secret-scanning-adds-encoded-token-revocation-audit-log-change.aspx)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

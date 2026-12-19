@@ -1,5 +1,29 @@
 [
   {
+    "title": "datasette-import-from-url 0.1a1",
+    "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "pubDate": "2026-12-18T19:58:31+00:00",
+    "date": "2026-12-19T05:01:23+00:00"
+  },
+  {
+    "title": "datasette-open-data-search 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "pubDate": "2026-12-18T19:54:46+00:00",
+    "date": "2026-12-19T05:01:23+00:00"
+  },
+  {
+    "title": "ijson-pyodide 3.6.0.post1",
+    "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "pubDate": "2026-12-18T17:30:39+00:00",
+    "date": "2026-12-19T05:01:23+00:00"
+  },
+  {
+    "title": "datasette-unsafe-root-for-all 0.1a0",
+    "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+    "pubDate": "2026-12-18T15:33:37+00:00",
+    "date": "2026-12-19T05:01:23+00:00"
+  },
+  {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
     "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
     "pubDate": "2026-12-18T21:31:00+00:00",
@@ -274,29 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
     "pubDate": "2026-12-07T21:46:56+00:00",
     "date": "2026-12-07T21:46:56+00:00"
-  },
-  {
-    "title": "LLM UI Smells & How to Avoid Them",
-    "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-    "pubDate": "2026-12-07T05:33:18+00:00",
-    "date": "2026-12-07T05:33:18+00:00"
-  },
-  {
-    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-    "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-    "pubDate": "2026-12-06T21:40:29+00:00",
-    "date": "2026-12-06T21:40:29+00:00"
-  },
-  {
-    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "pubDate": "2026-12-05T23:57:34+00:00",
-    "date": "2026-12-05T23:57:34+00:00"
-  },
-  {
-    "title": "datasette-llm 0.2a0",
-    "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "pubDate": "2026-12-05T23:12:52+00:00",
-    "date": "2026-12-05T23:12:52+00:00"
   }
 ]
