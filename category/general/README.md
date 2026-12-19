@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2026-12-19 [samwho](../../blog/samwho.md)</small>  
+<small>[1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-19 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Bootstrapping](https://third-bit.com/2026/12/19/bootstrapping/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-17 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)</small>
 
@@ -39,9 +45,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-15 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Agilists and Waterfallers Both Direct Agents Now](https://paulhammant.com/2026/12/14/agilists-and-waterfallers-both-direct-agents-now/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-14 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Twelve Books for 2026](https://third-bit.com/2026/12/14/twelve-books-this-year/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-14 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Beauty](https://newsletter.kentbeck.com/p/human-need-beauty)</small>
@@ -255,9 +258,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) <small>2024-11-08 [rhonabwy](../../blog/rhonabwy.md)</small>  
 <small>[Code Spelunking in DocC](https://rhonabwy.com/2024/11/07/code-spelunking-in-docc/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2024-06-01 [samwho](../../blog/samwho.md)</small>  
-<small>[A Commitment to Art and Dogs](https://samwho.dev/dogs/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) <small>2023-12-22 [neilonsoftware](../../blog/neilonsoftware.md)</small>  
 <small>[Fireside Stories #20: That time I was told I must have known someone to get a job.](https://neilonsoftware.com/2023/12/22/fireside-stories-20-that-time-i-was-told-i-must-have-known-someone-to-get-a-job/)</small>
