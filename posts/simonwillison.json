@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Maciej Cegłowski",
+    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "pubDate": "2026-12-19T21:53:24+00:00",
+    "date": "2026-12-19T21:53:24+00:00"
+  },
+  {
     "title": "datasette-import-from-url 0.1a1",
     "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
     "pubDate": "2026-12-18T19:58:31+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/7/llm/",
     "pubDate": "2026-12-07T23:57:32+00:00",
     "date": "2026-12-07T23:57:32+00:00"
-  },
-  {
-    "title": "A web app for running live transcription through Cohere Transcribe 2",
-    "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "pubDate": "2026-12-07T21:46:56+00:00",
-    "date": "2026-12-07T21:46:56+00:00"
   }
 ]

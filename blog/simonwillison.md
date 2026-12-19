@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-19 [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)</small>  
 <small>2026-12-19 [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)</small>  
 <small>2026-12-19 [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)</small>  
 <small>2026-12-19 [ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-12-08 [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)</small>  
 <small>2026-12-08 [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/)</small>  
 <small>2026-12-07 [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)</small>  
-<small>2026-12-07 [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
