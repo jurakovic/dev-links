@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-19 [vtrivedy](blog/vtrivedy.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
+<small>[Responsible Holiday Tokenmaxxing on the Eve of ASI](https://vtrivedy.com/posts/holiday-tokenmaxxing-on-eve-of-asi/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](blog/simonwillison.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
 <small>[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)</small>
 
@@ -300,8 +303,5 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-04 [barretblake](blog/barretblake.md) [<kbd class="tag tag-net">.NET</kbd>](category/dotnet/README.md)</small>  
 <small>[What I Learned Letting AI Agents Run My Side Project for a Month](https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](blog/chrismdp.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
-<small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>
 
 <sub><a href="#top">↑ Top</a></sub>

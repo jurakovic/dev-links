@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-19 [vtrivedy](../../blog/vtrivedy.md)</small>  
+<small>[Responsible Holiday Tokenmaxxing on the Eve of ASI](https://vtrivedy.com/posts/holiday-tokenmaxxing-on-eve-of-asi/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)</small>
 
@@ -258,9 +261,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2025-11-30 [mariozechner](../../blog/mariozechner.md)</small>  
 <small>[What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2025-11-25 [vtrivedy](../../blog/vtrivedy.md)</small>  
-<small>[Agents Should Be More Opinionated](https://vtrivedy.com/posts/agents-should-be-more-opinionated/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steipete.png) <small>2025-10-14 [steipete](../../blog/steipete.md)</small>  
 <small>[Just Talk To It - the no-bs Way of Agentic Engineering](https://steipete.me/posts/just-talk-to-it/)</small>
