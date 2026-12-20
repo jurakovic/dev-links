@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***azuresqlblog***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***azuresqlblog***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Azure SQL Blog](https://techcommunity.microsoft.com/category/azuredatabases/blog/azuresqlblog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/microsoft.png) [Azure SQL Blog](https://techcommunity.microsoft.com/category/azuredatabases/blog/azuresqlblog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>2026-12-18 [Azure SQL Data Sync Alternatives and How to Choose](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-data-sync-alternatives-and-how-to-choose/ba-p/4583708)</small>  
 <small>2026-12-18 [Action required: Prepare Database Mail for upcoming Exchange Online authentication changes](https://techcommunity.microsoft.com/t5/azure-sql-blog/action-required-prepare-database-mail-for-upcoming-exchange/ba-p/4583670)</small>  

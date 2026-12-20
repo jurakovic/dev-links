@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***martinfowler***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***martinfowler***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) [Martin Fowler](https://www.martinfowler.com/recent-changes.html) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/martinfowler.png) [Martin Fowler](https://www.martinfowler.com/recent-changes.html) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Author of Refactoring, Patterns of Enterprise Application Architecture and UML Distilled, a signatory of the Agile Manifesto and, for many years, Chief Scientist at Thoughtworks. The site also publishes long articles by Thoughtworks colleagues. Writes about software design, AI in software development (including write-ups of the 2026 Future of Software Development retreats Thoughtworks held) and giving talks, plus short "Fragments" link posts.</small>
 

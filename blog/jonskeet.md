@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***jonskeet***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***jonskeet***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) [Jon Skeet](https://codeblog.jonskeet.uk) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/wp.png) [Jon Skeet](https://codeblog.jonskeet.uk) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Long the top-ranked Stack Overflow user, and author of C# in Depth and the Noda Time library. Spent many years at Google on the .NET client libraries for Google Cloud, and wrote in July 2026 of being "between jobs". Writes about C# details such as records and immutable collections, and about hobby projects such as a UK election-results site (Election 2029).</small>
 

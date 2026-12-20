@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***agentic-patterns***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***agentic-patterns***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) [Agentic Patterns](https://www.agentic-patterns.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/agentic-patterns.png) [Agentic Patterns](https://www.agentic-patterns.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Curated by Nikola Balić (nibzard), who has built AI agents and tools (skillctl, Wire) and wrote The Agentic AI Handbook. The site is an open catalogue of agent patterns, built from the community awesome-agentic-patterns repository. The feed announces new and updated patterns.</small>
 

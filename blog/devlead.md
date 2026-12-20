@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***devlead***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***devlead***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/devlead.png) [Mattias Karlsson \| devlead](https://www.devlead.se) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/devlead.png) [Mattias Karlsson \| devlead](https://www.devlead.se) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Has been a partner and technical fellow at WCOM AB in Gothenburg. A maintainer of Cake (the C# build tool) and LitJSON, and of many other .NET packages, which together have more than a quarter of a billion NuGet downloads. Writes about .NET tooling, such as Cake.Sdk, file-based C# apps, Renovate and SLNX.</small>
 

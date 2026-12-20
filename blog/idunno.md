@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***idunno***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***idunno***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/idunno.png) [Barry Dorrans \| Ramblings from a .NET Security PM](https://idunno.org) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/idunno.png) [Barry Dorrans \| Ramblings from a .NET Security PM](https://idunno.org) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Author of Beginning ASP.NET Security, who has been the security technical program manager for .NET at Microsoft. Writes about .NET security and the software supply chain: SSRF, CVEs, SBOMs, package signing and Dependabot.</small>
 

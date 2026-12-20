@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***hanselman***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***hanselman***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) [Scott Hanselman](https://www.hanselman.com/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/hanselman.png) [Scott Hanselman](https://www.hanselman.com/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Has been VP and Member of Technical Staff at Microsoft and GitHub, and has blogged for more than 20 years. Hosts the Hanselminutes podcast, has hosted Azure Friday and, with Mark Russinovich, Scott and Mark Learn To, and helped open-source MS-DOS 4. Writes about .NET, Windows tooling, home networking and whether AI is killing the craft.</small>
 

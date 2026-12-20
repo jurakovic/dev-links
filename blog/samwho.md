@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***samwho***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***samwho***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) [samwho](https://samwho.dev/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/samwho.png) [samwho](https://samwho.dev/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Sam Rose, a developer educator who has worked at ngrok. Known for interactive visual essays (load balancing, hashing, memory allocation, Bloom filters, Turing machines, Big O), each of which takes months; has also written for ngrok's blog (prompt caching, quantization).</small>
 

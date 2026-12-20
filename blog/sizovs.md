@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***sizovs***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***sizovs***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sizovs.png) [Eduards Sizovs](https://sizovs.net) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/sizovs.png) [Eduards Sizovs](https://sizovs.net) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Latvian founder of the DevTernity conference who has also trained tech leads (Team Lead Masterclass). DevTernity was cancelled in late 2023 after reports that it had listed fake speaker profiles. Short essays on engineering culture, simplicity and careers.</small>
 

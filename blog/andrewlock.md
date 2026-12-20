@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***andrewlock***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***andrewlock***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) [Andrew Lock \| .NET Escapades](https://andrewlock.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/andrewlock.png) [Andrew Lock \| .NET Escapades](https://andrewlock.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Microsoft MVP and author of ASP.NET Core in Action, who has worked on Datadog's .NET SDK. Maintains the NetEscapades libraries (EnumGenerators, SecurityHeaders). Writes detailed posts on ASP.NET Core and .NET, such as the "Exploring the .NET 11 preview" series, NativeAOT, web security, CBOR and thread-safe lazy initialization.</small>
 

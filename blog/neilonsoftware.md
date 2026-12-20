@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***neilonsoftware***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***neilonsoftware***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) [Neil Green \| Neil on Software (Podcast)](https://neilonsoftware.com/articles/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/neilonsoftware.png) [Neil Green \| Neil on Software (Podcast)](https://neilonsoftware.com/articles/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Articles and an uncensored podcast about the people side of software: dealing with difficult colleagues, the "Dev Types" profiles, hiring, management and crunch. The site has no bio.</small>
 

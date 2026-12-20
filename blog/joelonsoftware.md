@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***joelonsoftware***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***joelonsoftware***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/joelonsoftware.png) [Joel Spolsky \| Joel on Software](https://www.joelonsoftware.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/joelonsoftware.png) [Joel Spolsky \| Joel on Software](https://www.joelonsoftware.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Co-founder of Fog Creek (FogBugz, Trello, Glitch) and of Stack Overflow, and author of "The Joel Test" and many classic 2000s essays. Later chaired HASH (a platform for modelling the world) and the Block Protocol.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***use-the-index-luke***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***use-the-index-luke***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/use-the-index-luke.png) [Markus Winand \| SQL Indexing and Tuning](https://use-the-index-luke.com/blog) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/use-the-index-luke.png) [Markus Winand \| SQL Indexing and Tuning](https://use-the-index-luke.com/blog) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>Vienna-based SQL trainer and consultant, author of SQL Performance Explained. Also runs modern-sql.com, which tracks which databases support which SQL-standard features. Known for explaining indexing in a way that applies to any database.</small>
 

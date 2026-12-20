@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***chrismdp***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***chrismdp***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) [Chris Parsons](https://www.chrismdp.com/articles/) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/chrismdp.png) [Chris Parsons](https://www.chrismdp.com/articles/) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Former CTO who has founded several startups, has advised CEOs and executive teams on adopting AI, and has shipped AI systems to production (for example an LLM meal generator for Cherrypick). Writes practical advice on AI at work, also sent as a newsletter.</small>
 

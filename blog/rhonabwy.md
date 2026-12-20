@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***rhonabwy***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***rhonabwy***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) [Joe Heck \| Rhonabwy](https://rhonabwy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/wp.png) [Joe Heck \| Rhonabwy](https://rhonabwy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Seattle engineer and manager; formerly CTO at SunLink, a director at Dell EMC and VP of Engineering at Nebula. Wrote Kubernetes for Developers and Using Combine, and has taken part in Swift's documentation (DocC) working group. Writes about Swift, DocC and agentic coding.</small>
 
