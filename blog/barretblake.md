@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***barretblake***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***barretblake***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/barretblake.png) [Barret Blake \| Barret Codes](https://barretblake.dev/posts/development/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) [Barret Blake \| Barret Codes](https://barretblake.dev/posts/development/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>.NET and Azure developer whose site also has podcasts and a "Silly Little Apps" section. Posts include a Multi-Tenant .NET series, self-hosted GitHub Actions runners, FastEndpoints, and who owns the architecture when AI writes the code.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***erikej***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***erikej***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/blank.png) [Erik Ejlskov Jensen \| .NET Data Access and more](https://erikej.github.io) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Erik Ejlskov Jensen \| .NET Data Access and more](https://erikej.github.io) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>Microsoft MVP who has been Principal Specialist at the Danish consultancy delegate. Author of EF Core Power Tools and the SQLite/SQL Server Compact Toolbox. Writes about EF Core and SQL Database Projects: SQL Project Power Tools, the T-SQL Analyzer (in SSMS, Visual Studio and VS Code) and faster .dacpac deployments.</small>
 

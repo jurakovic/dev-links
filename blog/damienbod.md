@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***damienbod***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***damienbod***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/damienbod.png) [Damien Bowden \| Software Engineering](https://damienbod.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) [Damien Bowden \| Software Engineering](https://damienbod.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Switzerland-based Microsoft MVP specialising in application security and identity: OpenID Connect, OAuth, Entra ID, passkeys and the backend-for-frontend (BFF) pattern. Contributes to angular-auth-oidc-client and runs security workshops. Posts are detailed code walkthroughs, such as BFF with Aspire and SAML with Duende.</small>
 

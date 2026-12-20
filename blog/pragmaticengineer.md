@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***pragmaticengineer***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***pragmaticengineer***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/pragmaticengineer.png) [Gergely Orosz \| The Pragmatic Engineer](https://blog.pragmaticengineer.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) [Gergely Orosz \| The Pragmatic Engineer](https://blog.pragmaticengineer.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Writes The Pragmatic Engineer, which became the most popular tech newsletter on Substack. Previously an engineering manager at Uber and an engineer at Skyscanner and Skype/Microsoft. Author of The Software Engineer's Guidebook and host of The Pragmatic Engineer podcast. The feed carries the newsletter's posts, such as the "The Pulse" news roundups on AI at tech companies, layoffs and outages.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***stephencleary***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***stephencleary***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/stephencleary.png) [Stephen Cleary](https://blog.stephencleary.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stephencleary.png) [Stephen Cleary](https://blog.stephencleary.com) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Go-to authority on async/await in .NET. Author of Concurrency in C# Cookbook and the Nito.AsyncEx library, Microsoft MVP and a prolific Stack Overflow answerer. Known for long series, such as the one on cancellation.</small>
 

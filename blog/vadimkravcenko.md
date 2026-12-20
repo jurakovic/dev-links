@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***vadimkravcenko***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***vadimkravcenko***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/vadimkravcenko.png) [Vadim Kravcenko](https://vadimkravcenko.com/newsletter/#h-past-issues) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vadimkravcenko.png) [Vadim Kravcenko](https://vadimkravcenko.com/newsletter/#h-past-issues) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
 <small>Zurich-based engineer who has worked as a CTO, also part-time ("fractional"). Co-founded the agency mindnow, built the SEO tool SEOJuice, and wrote the Python tool pipreqs. Newsletter for developers moving into CTO and tech-lead roles (estimation, tech debt, careers).</small>
 

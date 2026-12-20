@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***effectiveengineer***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***effectiveengineer***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/effectiveengineer.png) [Edmond Lau \| The Effective Engineer](https://www.effectiveengineer.com/blog) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/effectiveengineer.png) [Edmond Lau \| The Effective Engineer](https://www.effectiveengineer.com/blog) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
 <small>Author of The Effective Engineer; was an early engineer at Quip after working at Google, Ooyala and Quora. Later turned to coaching leaders in tech and to building Co·Awaken, a school about relationships.</small>
 

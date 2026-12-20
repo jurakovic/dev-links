@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***jamesdrandall***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***jamesdrandall***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/blank.png) [James Randall](https://www.jamesdrandall.com/posts/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [James Randall](https://www.jamesdrandall.com/posts/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Veteran developer who started on a BBC Micro, later an architect and CTO, and known in the Azure/.NET world for Function Monkey. Writes about AI-assisted development (Onus) and retro projects such as a 4X game and a BBC Micro emulator.</small>
 

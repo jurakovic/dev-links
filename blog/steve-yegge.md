@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***steve-yegge***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***steve-yegge***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/steve-yegge.png) [Steve Yegge](https://steve-yegge.medium.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) [Steve Yegge](https://steve-yegge.medium.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Worked at Amazon and Google (author of the well-known "Platforms Rant"), then at Grab and Sourcegraph (Cody, Amp). Co-wrote Vibe Coding with Gene Kim. In 2026 released Beads (an issue tracker for AI agents), Gas Town, and Gas Town's rewrite Gas City (tools for running many agents at once). Writes long, opinionated essays about AI and the software industry.</small>
 

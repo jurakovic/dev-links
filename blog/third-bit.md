@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***third-bit***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***third-bit***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/third-bit.png) [Greg Wilson \| The Third Bit Blog](https://third-bit.com/blog/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) [Greg Wilson \| The Third Bit Blog](https://third-bit.com/blog/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Co-founder of Software Carpentry; editor of Beautiful Code, Making Software and The Architecture of Open Source Applications, and author of Teaching Tech Together and Software Design by Example. Has worked at the University of Toronto, RStudio and Plotly, and posted in September 2026 about looking for work. Writes about teaching programming and research software, about Frml, a small language written to learn how program verification works, and about using LLMs to generate and describe lessons.</small>
 

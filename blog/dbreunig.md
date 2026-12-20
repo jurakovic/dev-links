@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***dbreunig***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***dbreunig***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/dbreunig.png) [Drew Breunig](https://www.dbreunig.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) [Drew Breunig](https://www.dbreunig.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Co-founder of Cmpnd, which builds on DSPy, and editor of O'Reilly's The Context Engineering Handbook. Previously ran strategy and data science at PlaceIQ and then Precisely, and has advised the Overture Maps Foundation. Known for context-engineering posts such as "How Long Contexts Fail"; also writes about agent harnesses, system prompts and "prompt debt".</small>
 

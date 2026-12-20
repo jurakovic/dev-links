@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***anthropic***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***anthropic***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/anthropic.png) [Anthropic Engineering](https://www.anthropic.com/engineering) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) [Anthropic Engineering](https://www.anthropic.com/engineering) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>2026-11-25 [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>  
 <small>2026-11-13 [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)</small>  

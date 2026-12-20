@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***mattwarren***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***mattwarren***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/mattwarren.png) [Matt Warren \| Performance is a Feature!](https://mattwarren.org) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/mattwarren.png) [Matt Warren \| Performance is a Feature!](https://mattwarren.org) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>.NET performance specialist and Microsoft MVP who contributed to BenchmarkDotNet and RavenDB. Known for deep dives into the internals of the .NET runtime (CLR/CoreCLR).</small>
 

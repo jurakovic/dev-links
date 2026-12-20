@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***willemvandenende***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***willemvandenende***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/willemvandenende.png) [Willem van den Ende](https://willemvandenende.com/blog/engineering) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) [Willem van den Ende](https://willemvandenende.com/blog/engineering) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Partner at QWAN and an early Dutch Extreme Programming (XP) and test-driven development (TDD) coach. Writes about agentic engineering, small homemade evals and building with open-weights models. Also wrote "Firehose", the engine the blog runs on.</small>
 

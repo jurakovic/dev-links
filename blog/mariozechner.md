@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***mariozechner***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***mariozechner***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/blank.png) [Mario Zechner](https://mariozechner.at) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Mario Zechner](https://mariozechner.at) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Austrian developer, creator of libGDX, the cross-platform game framework, and long involved in the Spine animation tool. Built the minimal "pi" coding agent, and in April 2026 joined Earendil, Armin Ronacher's company, taking pi along. Writes about coding agents and MCP versus command-line tools, and earlier about a grocery-price tracker that Wired covered.</small>
 

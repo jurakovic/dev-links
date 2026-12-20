@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***enterprisecraftsmanship***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***enterprisecraftsmanship***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/enterprisecraftsmanship.png) [Vladimir Khorikov \| Enterprise Craftsmanship](https://enterprisecraftsmanship.com/archives) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/enterprisecraftsmanship.png) [Vladimir Khorikov \| Enterprise Craftsmanship](https://enterprisecraftsmanship.com/archives) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Author of Unit Testing Principles, Practices, and Patterns, Pluralsight author and creator of CSharpFunctionalExtensions. Writes about domain-driven design, always-valid domain models and testing.</small>
 

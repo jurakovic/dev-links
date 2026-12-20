@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***haacked***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***haacked***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/haacked.png) [Phil Haack \| You've Been Haacked](https://haacked.com/archives/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/haacked.png) [Phil Haack \| You've Been Haacked](https://haacked.com/archives/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Former Microsoft program manager for ASP.NET MVC and NuGet, then worked at GitHub (GitHub Desktop) and founded A Serious Business, maker of the Abbot Slack bot. Joined PostHog in January 2025. Writes about git tools (the author's own tree-me and Spelungit), using PostHog from .NET, and careers.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***db-berater***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***db-berater***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/db-berater.png) [Uwe Ricken \| SQL Server Blog](https://www.db-berater.de/sql-server-blog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/db-berater.png) [Uwe Ricken \| SQL Server Blog](https://www.db-berater.de/sql-server-blog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>Managing director of db Berater GmbH near Darmstadt, a company that works only on SQL Server. Microsoft Certified Master for SQL Server 2008 and Data Platform MVP. Writes in-depth posts on execution plans, statistics, locking, partitioning, and temp tables versus CTEs, and also runs workshops.</small>
 

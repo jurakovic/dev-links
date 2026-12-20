@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***sqlperformance***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***sqlperformance***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/sqlperformance.png) [SQLPerformance.com](https://sqlperformance.com) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlperformance.png) [SQLPerformance.com](https://sqlperformance.com) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>Group blog started by SQL Sentry (later SentryOne, then part of SolarWinds). Its authors have included Paul White, Aaron Bertrand, Erin Stellato, Itzik Ben-Gan, Paul Randal, Glenn Berry and Jonathan Kehayias. Posts cover SQL Server performance and DBA topics (SQL Agent job history, archive tables), plus SolarWinds product announcements.</small>
 

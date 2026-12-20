@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***guiferreira***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***guiferreira***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/guiferreira.png) [Gui Ferreira](https://guiferreira.me/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/guiferreira.png) [Gui Ferreira](https://guiferreira.me/blog/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Porto-based Microsoft MVP and educator (Black Lab Studios), with courses on Dometrain about xUnit, TDD, clean code and Claude Code, plus a YouTube channel. Writes about testing (xUnit v3), architecture and rules files for AI tools.</small>
 

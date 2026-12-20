@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***minidump***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***minidump***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/minidump.png) [Kevin Gosse \| minidump.net](https://minidump.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) [Kevin Gosse \| minidump.net](https://minidump.net) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Microsoft MVP and co-author of Pro .NET Memory Management (2nd edition), who has worked on Datadog's .NET profiler and on ReSharper performance at JetBrains. Writes deep posts on .NET internals and debugging, such as the series "Writing a .NET Garbage Collector in C#".</small>
 

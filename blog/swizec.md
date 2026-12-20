@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***swizec***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***swizec***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/swizec.png) [Swizec Teller](https://swizec.com/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) [Swizec Teller](https://swizec.com/blog) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Slovenian-born engineer based in San Francisco, formerly a tech lead at the health startup Tia. Author of Serverless Handbook, Senior Mindset and Scaling Fast, with a long-running newsletter. Writes about engineering in fast-growing startups, and about AI in teams: auto-merging PRs, code review load, and code becoming cheap.</small>
 

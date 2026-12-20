@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***brendangregg***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***brendangregg***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/brendangregg.png) [Brendan Gregg \| Systems Performance](https://www.brendangregg.com/blog/) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brendangregg.png) [Brendan Gregg \| Systems Performance](https://www.brendangregg.com/blog/) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
 
 <small>Leading figure in systems performance: invented flame graphs, created many eBPF and DTrace tools, and wrote Systems Performance and BPF Performance Tools. Worked at Sun, Joyent, Netflix and Intel (as an Intel Fellow), left Intel in December 2025 and joined OpenAI in February 2026. Writes about performance engineering, AI flame graphs and career moves.</small>
 

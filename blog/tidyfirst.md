@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***tidyfirst***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***tidyfirst***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/tidyfirst.png) [Kent Beck \| Software Design: Tidy First?](https://newsletter.kentbeck.com/archive) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) [Kent Beck \| Software Design: Tidy First?](https://newsletter.kentbeck.com/archive) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Created Extreme Programming (XP) and test-driven development, co-created JUnit, and signed the Agile Manifesto; has worked at Facebook, Gusto and Mechanical Orchard. Wrote Tidy First?, among other books. The newsletter covers "augmented coding" with AI "genies", XP as a "long volatility" strategy, and short thinking tools called "Thinkies".</small>
 

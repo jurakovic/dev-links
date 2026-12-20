@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***seldo***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***seldo***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/seldo.png) [Laurie Voss \| Seldo.com](https://seldo.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) [Laurie Voss \| Seldo.com](https://seldo.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Co-founder of npm Inc (2014) and earlier of awe.sm, and a web developer from 1996. Has worked in developer relations at LlamaIndex and Arize AI. Writes essays, mostly on what AI does to software work (junior jobs, smaller teams, everyone becoming a product engineer), plus open source funding and how to run and measure DevRel. Also built side projects such as alpaca.blue, a combined Bluesky and Mastodon client.</small>
 

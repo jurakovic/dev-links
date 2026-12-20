@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***techtrenches***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***techtrenches***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/techtrenches.png) [Denis Stetskov \| From the Trenches](https://techtrenches.dev/archive) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) [Denis Stetskov \| From the Trenches](https://techtrenches.dev/archive) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Kyiv-based tech lead who has run engineering teams for more than ten years, including at NineTwoThree. Analysis of AI companies, security incidents, policy and geopolitics, focused on the gap between what AI companies claim and what happens in production.</small>
 

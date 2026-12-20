@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***lethain***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***lethain***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/lethain.png) [Will Larson \| Irrational Exuberance](https://lethain.com) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) [Will Larson \| Irrational Exuberance](https://lethain.com) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
 <small>Worked at Uber, Stripe, Calm and Carta, then became CTO at Imprint. Author of An Elegant Puzzle, Staff Engineer, The Engineering Executive's Primer and Crafting Engineering Strategy, and runs staffeng.com. Writes about engineering leadership and strategy, and about using agents in daily work (the "software factory" pattern, code review tooling).</small>
 
