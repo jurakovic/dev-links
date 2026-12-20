@@ -144,7 +144,7 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `url`         | update_readme.js, gen_opml.js, gen_news.js | Main link. |
 | `feed`        | update_posts.sh, update_readme.js, render_posts.js, gen_opml.js | RSS or Atom URL. Empty: no posts are fetched and the blog gets no Latest Posts list. |
 | `feed_top`    | update_posts.sh                            | Optional, only on a ranked feed: only the feed's first N items are read, and the blog's posts are just those, replaced on every run, so they are its current top N (see [fix_post_times.js](#fix_post_timesjs)). Hacker News sets 5. |
-| `feed_link`   | update_posts.sh                            | Optional: the feed item element each post's `link` is read from, ahead of the usual ones (see [update_posts.sh](#update_postssh)); an item without it, or with it empty, keeps its usual link. Hacker News sets `comments`, so each story links to its discussion rather than to its article. |
+| `feed_link`   | update_posts.sh                            | Optional: the feed item element each post's `link` is read from, ahead of the usual ones (see [update_posts.sh](#update_postssh)); an item that doesn't have it as plain text (missing, empty, with attributes or repeated) keeps its usual link. Hacker News sets `comments`, so each story links to its discussion rather than to its article. |
 | `extras`      | update_readme.js                           | More URLs, one line each. |
 | `github`      | update_readme.js                           | A repository URL (`owner/repo`) is shown inline after `url` as `([GitHub](...))`; a profile URL gets its own line. |
 | `category`    | update_readme.js, gen_news.js              | Section, dev-news tag and category page, see [Categories](#categories). |
@@ -363,7 +363,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
    1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item (for a blog that sets `feed_top`, jq then keeps only the first `feed_top`), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML.
-      - `link`: the element the blog's `feed_link` names, if it sets one and the item has it with text, then Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
+      - `link`: the element the blog's `feed_link` names, if it sets one and the item has it as plain text, then Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
       - `pubDate`: RSS `pubDate`, then Atom `published`, then `updated`.
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date, and `--only-fetched` for a blog with `feed_top`.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.

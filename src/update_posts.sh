@@ -10,7 +10,8 @@ function update() {
   # Fetch and parse feed into a variable: every item (a ranked feed's first feed_top, cut below),
   # fix_post_times.js keeps the newest MAX_POSTS.
   # FEED_LINK (feed_link in blogs.json) names the item element to take each link from, before the
-  # usual ones; an item without it, or with it empty, falls back to them.
+  # usual ones; an item that doesn't have it as plain text (missing, empty, with attributes or
+  # repeated) falls back to them.
   new_json=$(curl -Ss -k -L "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0' | \
   FEED_LINK="$link" yq -p=xml -o=json '
     (
@@ -26,7 +27,7 @@ function update() {
             // .title
         ),
         "link": (
-              (select(strenv(FEED_LINK) != "") | .[strenv(FEED_LINK)])
+              (select(strenv(FEED_LINK) != "") | .[strenv(FEED_LINK)] | select(tag == "!!str"))
             // (.link[] | select(.["+@rel"] == "alternate")["+@href"])
             // .link["+@href"]
             // .link.href
