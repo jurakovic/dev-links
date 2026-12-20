@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-12-20 [lethain](../../blog/lethain.md)</small>  
+<small>[2026 in review.](https://lethain.com/2026-in-review/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-12-20 [lethain](../../blog/lethain.md)</small>  
+<small>[Has evaluating engineering performance changed in 2026?](https://lethain.com/eval-eng-perf-2026/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-12-12 [lethain](../../blog/lethain.md)</small>  
 <small>[Everything that hasn't changed](https://lethain.com/everything-that-hasnt-changed/)</small>
 
@@ -12,12 +18,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-11-27 [lethain](../../blog/lethain.md)</small>  
 <small>[Shaping the industry through independent reproduction of results within our companies](https://lethain.com/independent-reproduction-of-results/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-11-22 [lethain](../../blog/lethain.md)</small>  
-<small>[Shipping 100+ PRs to production in a week](https://lethain.com/passing-100-prs-in-a-week/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lethain.png) <small>2026-11-21 [lethain](../../blog/lethain.md)</small>  
-<small>[The Explorer Pattern for product invention and development.](https://lethain.com/explorer-pattern/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/terriblesoftware.png) <small>2026-11-11 [terriblesoftware](../../blog/terriblesoftware.md)</small>  
 <small>[Why Am I So Tired If AI Is Doing All the Work?](https://terriblesoftware.org/2026/11/11/why-am-i-so-tired-if-ai-is-doing-all-the-work/)</small>

@@ -8,6 +8,8 @@
 
 <small>Worked at Uber, Stripe, Calm and Carta, then became CTO at Imprint. Author of An Elegant Puzzle, Staff Engineer, The Engineering Executive's Primer and Crafting Engineering Strategy, and runs staffeng.com. Writes about engineering leadership and strategy, and about using agents in daily work (the "software factory" pattern, code review tooling).</small>
 
+<small>2026-12-20 [2026 in review.](https://lethain.com/2026-in-review/)</small>  
+<small>2026-12-20 [Has evaluating engineering performance changed in 2026?](https://lethain.com/eval-eng-perf-2026/)</small>  
 <small>2026-12-12 [Everything that hasn't changed](https://lethain.com/everything-that-hasnt-changed/)</small>  
 <small>2026-12-06 [Approaching security as risks accelerate.](https://lethain.com/security-strategy/)</small>  
 <small>2026-11-27 [Shaping the industry through independent reproduction of results within our companies](https://lethain.com/independent-reproduction-of-results/)</small>  
