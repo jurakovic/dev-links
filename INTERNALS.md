@@ -143,7 +143,7 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `description` | gen_news.js                                | A short bio of the author, or a note on the blog, written to stay true over time (see [Add a blog](#add-a-blog)). Shown on its blog page, below the header, in small print. Can be empty. |
 | `url`         | update_readme.js, gen_opml.js, gen_news.js | Main link. |
 | `feed`        | update_posts.sh, update_readme.js, render_posts.js, gen_opml.js | RSS or Atom URL. Empty: no posts are fetched and the blog gets no Latest Posts list. |
-| `feed_top`    | update_posts.sh                            | Optional, only on a ranked feed: only the feed's first N items are read, and the blog's posts are just those, replaced on every run, so they are its current top N (see [fix_post_times.js](#fix_post_timesjs)). |
+| `feed_top`    | update_posts.sh                            | Optional, only on a ranked feed: only the feed's first N items are read, and the blog's posts are just those, replaced on every run, so they are its current top N (see [fix_post_times.js](#fix_post_timesjs)). Hacker News sets 5. |
 | `extras`      | update_readme.js                           | More URLs, one line each. |
 | `github`      | update_readme.js                           | A repository URL (`owner/repo`) is shown inline after `url` as `([GitHub](...))`; a profile URL gets its own line. |
 | `category`    | update_readme.js, gen_news.js              | Section, dev-news tag and category page, see [Categories](#categories). |
@@ -177,6 +177,7 @@ update_readme.js replaces everything between the markers. Everything outside the
 | `systems-data`   | `SYSTEMS-DATA`                      | `SYSTEMS-DATA`                      | Systems & Data, `systems-data` |
 | `management`     | `MANAGEMENT`                        | `MANAGEMENT`                        | Management, `management` |
 | `tech-companies` | none                                | `TECH-COMPANIES`                    | Tech Companies, `tech-companies` |
+| `news`           | `NEWS`                              | `NEWS`                              | News, `news` |
 
 The last column is the tag's label and the slug of the category page, `category/<slug>/README.md` on dev-news and `/news/category/<slug>/` on the site. A `*-main` category shares its tag and page with its counterpart: the .NET page lists the posts of both `dotnet-main` and `dotnet` blogs.
 
@@ -623,4 +624,4 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 | May 2026 | dev-tools added to the Pages deploy (#34, #35); update schedule moved to cron-job.org. |
 | Oct 2026 | Category tags on dev-news (#37); Latest Posts lists rendered at build time instead of fetched in the browser; fix for midnight dates with a non-UTC offset. |
 | Nov 2026 | Lagged posts moved to the top with their own `date`; `pubDate` stored normalized; scripts moved to `src/` (#39); the Pages build generates the news page itself, and both workflows pick the pipeline, content and data branches separately; dev-news category pages, linked from the tags; up to 50 posts stored per blog, with a blog page listing them, linked from dev-news and the Latest Posts lists. |
-| Dec 2026 | Author bios on the blog pages. |
+| Dec 2026 | Author bios on the blog pages; Hacker News's top 5 stories on dev-news, with `feed_top` for ranked feeds. |

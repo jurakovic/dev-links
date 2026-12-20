@@ -397,9 +397,14 @@ CodeProject | The Insiders
 <https://www.codeproject.com/script/Mailouts/Archive.aspx?mtpid=4&pgnum=1>  
 -->
 
+<!-- BEGIN NEWS -->
+
 ![icon](favicons/hackernews.png)
 Hacker News  
 <https://news.ycombinator.com/news>  
+<div id="hackernews" class="blog-posts"></div>
+
+<!-- END NEWS -->
 
 <!--
 ![icon](favicons/lobsters.png)

@@ -28,9 +28,14 @@
 
 #### <a name="blogs-news"></a>News <sup><sub>&nbsp;&nbsp;<a href="#top">­­­­­­↑ Top</a></sub></sup>
 
+<!-- BEGIN NEWS -->
+
 ![icon](../favicons/hackernews.png)
 Hacker News  
 <https://news.ycombinator.com/news>  
+<div id="hackernews" class="blog-posts"></div>
+
+<!-- END NEWS -->
 
 #### <a name="blogs-ai"></a>AI <sup><sub>&nbsp;&nbsp;<a href="#top">­­­­­­↑ Top</a></sub></sup>
 
