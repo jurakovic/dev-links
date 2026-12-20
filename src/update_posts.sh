@@ -4,12 +4,15 @@ function update() {
   id=$1
   feed=$2
   top=$3
+  link=$4
   echo "Processing feed: $id"
 
   # Fetch and parse feed into a variable: every item (a ranked feed's first feed_top, cut below),
-  # fix_post_times.js keeps the newest MAX_POSTS
+  # fix_post_times.js keeps the newest MAX_POSTS.
+  # FEED_LINK (feed_link in blogs.json) names the item element to take each link from, before the
+  # usual ones; an item without it, or with it empty, falls back to them.
   new_json=$(curl -Ss -k -L "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0' | \
-  yq -p=xml -o=json '
+  FEED_LINK="$link" yq -p=xml -o=json '
     (
       .rss.channel.item // .feed.entry
     )
@@ -23,7 +26,8 @@ function update() {
             // .title
         ),
         "link": (
-              (.link[] | select(.["+@rel"] == "alternate")["+@href"])
+              (select(strenv(FEED_LINK) != "") | .[strenv(FEED_LINK)])
+            // (.link[] | select(.["+@rel"] == "alternate")["+@href"])
             // .link["+@href"]
             // .link.href
             // .link._href
@@ -93,18 +97,18 @@ target_blogs=("$@")
 # Read blogs from blogs.json and process each one
 # --binary / -b:
 # Windows users using WSL, MSYS2, or Cygwin, should use this option when using a native jq.exe, otherwise jq will turn newlines (LFs) into carriage-return-then-newline (CRLF).
-# feed_top is optional: empty for a blog that doesn't set it
-jq -b -r '.[] | "\(.id)|\(.feed)|\(.feed_top // "")"' ../blogs.json | while IFS='|' read -r id feed top; do
+# feed_top and feed_link are optional: empty for a blog that doesn't set them
+jq -b -r '.[] | "\(.id)|\(.feed)|\(.feed_top // "")|\(.feed_link // "")"' ../blogs.json | while IFS='|' read -r id feed top link; do
   if [ -n "$feed" ]; then
     # If target_blogs is specified, only process those IDs
     if [ ${#target_blogs[@]} -gt 0 ]; then
       # Check if current id is in target_blogs array
       if [[ " ${target_blogs[@]} " =~ " ${id} " ]]; then
-        update "$id" "$feed" "$top"
+        update "$id" "$feed" "$top" "$link"
       fi
     else
       # No filter, update all
-      update "$id" "$feed" "$top"
+      update "$id" "$feed" "$top" "$link"
     fi
   fi
 done

@@ -144,13 +144,14 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `url`         | update_readme.js, gen_opml.js, gen_news.js | Main link. |
 | `feed`        | update_posts.sh, update_readme.js, render_posts.js, gen_opml.js | RSS or Atom URL. Empty: no posts are fetched and the blog gets no Latest Posts list. |
 | `feed_top`    | update_posts.sh                            | Optional, only on a ranked feed: only the feed's first N items are read, and the blog's posts are just those, replaced on every run, so they are its current top N (see [fix_post_times.js](#fix_post_timesjs)). Hacker News sets 5. |
+| `feed_link`   | update_posts.sh                            | Optional: the feed item element each post's `link` is read from, ahead of the usual ones (see [update_posts.sh](#update_postssh)); an item without it, or with it empty, keeps its usual link. Hacker News sets `comments`, so each story links to its discussion rather than to its article. |
 | `extras`      | update_readme.js                           | More URLs, one line each. |
 | `github`      | update_readme.js                           | A repository URL (`owner/repo`) is shown inline after `url` as `([GitHub](...))`; a profile URL gets its own line. |
 | `category`    | update_readme.js, gen_news.js              | Section, dev-news tag and category page, see [Categories](#categories). |
 | `icon`        | update_readme.js, gen_news.js              | `favicons/<icon>.png`. `blank` for none. |
 | `selected`    | update_readme.js                           | `true`: also listed on `README.md`. Every blog is listed on `blogs/README.md`. |
 
-`feed_top` is the one optional field, left out of the entries that don't use it.
+`feed_top` and `feed_link` are the optional fields, left out of the entries that don't use them.
 
 ### Categories
 
@@ -207,7 +208,7 @@ One file per blog with a feed, created on the first successful fetch. An array o
 | Field     | Meaning |
 |-----------|---------|
 | `title`   | From the feed, refreshed on every run. |
-| `link`    | From the feed. Identifies the post: a stored link keeps its stored dates. |
+| `link`    | From the feed: the item's link, or the element `feed_link` names for a blog that sets it. Identifies the post: a stored link keeps its stored dates. |
 | `pubDate` | The feed's date, normalized to ISO 8601 UTC: the same instant, in one format. Kept as the raw feed value only if it can't be parsed. Never changed after the post is first stored. Nothing displays it. |
 | `date`    | What dev-news sorts and displays by, in ISO 8601 UTC. Every post has one. Usually the same as `pubDate`; the time the post was first seen when the feed's date can't be used as is (see [fix_post_times.js](#fix_post_timesjs)). |
 
@@ -362,7 +363,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
    1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item (for a blog that sets `feed_top`, jq then keeps only the first `feed_top`), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML.
-      - `link`: Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
+      - `link`: the element the blog's `feed_link` names, if it sets one and the item has it with text, then Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
       - `pubDate`: RSS `pubDate`, then Atom `published`, then `updated`.
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date, and `--only-fetched` for a blog with `feed_top`.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.
@@ -510,7 +511,7 @@ Runs `git blame` on every `posts/*.json` at `ref` and reports each `"date"` late
 node src/transform_blogs.js
 ```
 
-Rewrites `blogs.json` with every entry's fields in the standard order and `selected: true` on every blog. It keeps `feed_top` where it's set and leaves it out elsewhere. It was written to add the `selected` field (#28). Run as it is, it overwrites every `selected` flag; for another one-off change to every entry, edit the mapping first.
+Rewrites `blogs.json` with every entry's fields in the standard order and `selected: true` on every blog. It keeps `feed_top` and `feed_link` where they're set and leaves them out elsewhere. It was written to add the `selected` field (#28). Run as it is, it overwrites every `selected` flag; for another one-off change to every entry, edit the mapping first.
 
 * * *
 
@@ -529,7 +530,7 @@ The first fetch of a new feed keeps the feed's own dates, so its posts sort by t
 
 ### Change or remove a blog
 
-- **New feed URL.** If the new feed's post links differ from the stored ones, the feed is not tracked for that run and its posts keep their feed dates. Stored posts the new feed doesn't list again (by title) are kept, except for a blog with `feed_top`, whose posts are only those fetched.
+- **New feed URL or `feed_link`.** If the new feed's post links differ from the stored ones, the feed is not tracked for that run and its posts keep their feed dates. Stored posts the new feed doesn't list again (by title) are kept, except for a blog with `feed_top`, whose posts are only those fetched.
 - **Removed blog, changed ID, or removed feed.** `posts/<old-id>.json` stays on dev-news, and gen_news.js still lists its posts until newer posts push them out of the newest 100. If the ID is still in `blogs.json`, they also stay on its category page. Its blog page `blog/<old-id>.md` stays as long as the posts file does, and goes with it on the next run. If the ID is gone from `blogs.json`, they show with the blank icon and no tag. Delete the file on dev-news to remove them right away.
 
 ### Add a category
@@ -624,4 +625,4 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 | May 2026 | dev-tools added to the Pages deploy (#34, #35); update schedule moved to cron-job.org. |
 | Oct 2026 | Category tags on dev-news (#37); Latest Posts lists rendered at build time instead of fetched in the browser; fix for midnight dates with a non-UTC offset. |
 | Nov 2026 | Lagged posts moved to the top with their own `date`; `pubDate` stored normalized; scripts moved to `src/` (#39); the Pages build generates the news page itself, and both workflows pick the pipeline, content and data branches separately; dev-news category pages, linked from the tags; up to 50 posts stored per blog, with a blog page listing them, linked from dev-news and the Latest Posts lists. |
-| Dec 2026 | Author bios on the blog pages; Hacker News's top 5 stories on dev-news, with `feed_top` for ranked feeds. |
+| Dec 2026 | Author bios on the blog pages; Hacker News's top 5 stories on dev-news, each linked to its discussion, with `feed_top` for ranked feeds and `feed_link`. |

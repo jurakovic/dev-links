@@ -12,7 +12,9 @@ const transformed = blogs.map(blog => ({
     description: blog.description,
     url: blog.url,
     feed: blog.feed,
-    feed_top: blog.feed_top, // optional: JSON.stringify leaves it out where it's undefined
+    // Optional: JSON.stringify leaves these out where they're undefined
+    feed_top: blog.feed_top,
+    feed_link: blog.feed_link,
     extras: blog.extras,
     github: blog.github,
     category: blog.category,
