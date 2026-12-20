@@ -89,6 +89,8 @@
 //    could place it. Genuinely new posts appear above the stored ones, so they still get
 //    the lag check. This covers every post below the stored ones when a feed's deeper part
 //    is first read, and the posts of a feed longer than MAX_POSTS that are cut on every run.
+//    A ranked feed (feed_top in blogs.json) lists by rank, not by date, so its new items
+//    listed below every stored one are backfill too and keep their own date.
 //    Example: position 6+ of a feed that had 5 stored, dated 2 days before newest listed
 //             → keeps its own date instead of now, so it doesn't top dev-news
 //    Example: paulgraham's feed has no dates: its older essays are dropped instead of all
@@ -117,6 +119,11 @@
 // archive isn't lost, except those it lists again under a new link: a stored post whose
 // title an incoming post has is dropped, so the post isn't kept twice.
 //
+// With --only-fetched (argv4), stored posts the feed no longer returns are dropped instead,
+// tracked feed or not, so the result holds only the posts just fetched. update_posts.sh
+// passes it for a ranked feed (feed_top in blogs.json), whose posts are only its current
+// top items.
+//
 // FILE READ SAFETY
 // ----------------
 // The existing posts file is read synchronously at process startup, before stdin
@@ -129,12 +136,15 @@
 //   Unsafe: echo "$new" | node fix_post_times.js "$id.json" > "$id.json"
 //
 // USAGE
-//   echo "$new_json" | node src/fix_post_times.js posts/<id>.json [newest-listed]
+//   echo "$new_json" | node src/fix_post_times.js posts/<id>.json [newest-listed [--only-fetched]]
 //
 //   stdin:  JSON array of posts freshly parsed from the feed by yq
 //   argv2:  path to the existing posts/<id>.json file for this feed
 //   argv3:  newest date listed on dev-news before this run (any parseable date);
-//           if left out, lagged posts are not detected
+//           if left out or empty, lagged posts are not detected; must be given, empty if
+//           unknown, when argv4 is
+//   argv4:  --only-fetched to drop the stored posts the feed no longer returns
+//           (see MISSING POSTS AND THE CAP)
 //   stdout: JSON array of posts with pubDate normalized and date set, newest first, at most MAX_POSTS
 //   stderr: error messages if stdin is not valid JSON or not an array
 //
@@ -143,6 +153,7 @@ const fs = require('fs');
 
 const existingFile = process.argv[2];
 const newestListed = new Date(process.argv[3] || NaN);
+const onlyFetched = process.argv[4] === '--only-fetched';
 
 // A post first seen more than this long after its date keeps its own date
 // (e.g. an old post coming back into the feed), so it is not shown as new.
@@ -264,9 +275,10 @@ process.stdin.on('end', () => {
 
     // Keep stored posts the feed no longer returns, then keep the newest MAX_POSTS (see MISSING POSTS AND THE CAP).
     // In an untracked feed, not those it lists again under a new link (same title), so none is kept twice.
+    // With --only-fetched, none: the result is just the posts fetched.
     const fetched = new Set(posts.map(post => post.link));
     const fetchedTitles = new Set(posts.map(post => JSON.stringify(post.title))); // titles can be objects
-    const missing = existing
+    const missing = onlyFetched ? [] : existing
         .filter(post => stored[post.link] && !fetched.has(post.link) &&
                         (tracked || !fetchedTitles.has(JSON.stringify(post.title))))
         .map(post => ({ ...post, pubDate: normalizePubDate(post.pubDate) }));

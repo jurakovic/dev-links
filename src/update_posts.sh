@@ -3,9 +3,11 @@
 function update() {
   id=$1
   feed=$2
+  top=$3
   echo "Processing feed: $id"
 
-  # Fetch and parse feed into a variable: every item, fix_post_times.js keeps the newest MAX_POSTS
+  # Fetch and parse feed into a variable: every item (a ranked feed's first feed_top, cut below),
+  # fix_post_times.js keeps the newest MAX_POSTS
   new_json=$(curl -Ss -k -L "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0' | \
   yq -p=xml -o=json '
     (
@@ -40,10 +42,17 @@ function update() {
     return
   fi
 
+  # A ranked feed (feed_top in blogs.json) lists its items by rank: keep only its first feed_top.
+  # If jq fails, new_json is empty and the fix_post_times.js check below reports it.
+  if [ -n "$top" ]; then
+    new_json=$(echo "$new_json" | jq --argjson n "$top" '.[:$n]')
+  fi
+
   # Set post dates (fix midnight, future and lagged dates) via node script.
   # Capture into variable first — redirecting stdout directly to "$id.json" would truncate
   # the file before node's synchronous read of the existing content could run.
-  fixed_json=$(echo "$new_json" | node ../src/fix_post_times.js "$id.json" "$newest_listed")
+  # For a ranked feed, --only-fetched drops the stored posts the feed no longer lists.
+  fixed_json=$(echo "$new_json" | node ../src/fix_post_times.js "$id.json" "$newest_listed" ${top:+--only-fetched})
 
   if [ $? -ne 0 ] || [ -z "$fixed_json" ]; then
     echo "  [ERROR] Failed to process $id ($feed)"
@@ -84,17 +93,18 @@ target_blogs=("$@")
 # Read blogs from blogs.json and process each one
 # --binary / -b:
 # Windows users using WSL, MSYS2, or Cygwin, should use this option when using a native jq.exe, otherwise jq will turn newlines (LFs) into carriage-return-then-newline (CRLF).
-jq -b -r '.[] | "\(.id)|\(.feed)"' ../blogs.json | while IFS='|' read -r id feed; do
+# feed_top is optional: empty for a blog that doesn't set it
+jq -b -r '.[] | "\(.id)|\(.feed)|\(.feed_top // "")"' ../blogs.json | while IFS='|' read -r id feed top; do
   if [ -n "$feed" ]; then
     # If target_blogs is specified, only process those IDs
     if [ ${#target_blogs[@]} -gt 0 ]; then
       # Check if current id is in target_blogs array
       if [[ " ${target_blogs[@]} " =~ " ${id} " ]]; then
-        update "$id" "$feed"
+        update "$id" "$feed" "$top"
       fi
     else
       # No filter, update all
-      update "$id" "$feed"
+      update "$id" "$feed" "$top"
     fi
   fi
 done
