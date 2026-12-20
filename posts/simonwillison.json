@@ -1,5 +1,11 @@
 [
   {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "pubDate": "2026-12-19T23:56:01+00:00",
+    "date": "2026-12-19T23:56:01+00:00"
+  },
+  {
     "title": "Quoting Maciej Cegłowski",
     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
     "pubDate": "2026-12-19T21:53:24+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
     "pubDate": "2026-12-07T07:03:41+00:00",
     "date": "2026-12-08T05:01:18+00:00"
-  },
-  {
-    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "link": "https://simonwillison.net/2026/Dec/7/llm/",
-    "pubDate": "2026-12-07T23:57:32+00:00",
-    "date": "2026-12-07T23:57:32+00:00"
   }
 ]
