@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-21 [third-bit](../../blog/third-bit.md)</small>  
+<small>[What Would You Like to See?](https://third-bit.com/2026/12/21/what-would-you-like-to-see/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2026-12-19 [samwho](../../blog/samwho.md)</small>  
 <small>[1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/)</small>
 
@@ -36,9 +39,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-16 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Tired: Build/Buy, Wired: Own/Rent](https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-15 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Abstinence Solutions](https://third-bit.com/2026/12/15/abstinence-solutions/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-15 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)</small>
