@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-21 [martinfowler](../../blog/martinfowler.md)</small>  
+<small>[Fragments: December 21](https://martinfowler.com/fragments/2026-12-21.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-21 [third-bit](../../blog/third-bit.md)</small>  
 <small>[What Would You Like to See?](https://third-bit.com/2026/12/21/what-would-you-like-to-see/)</small>
 
@@ -90,9 +93,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-11-19 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: What can we learn from the Railway hack?](https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-11-18 [martinfowler](../../blog/martinfowler.md)</small>  
-<small>[Data Contracts](https://martinfowler.com/articles/data-contracts.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-11-14 [swizec](../../blog/swizec.md)</small>  
 <small>[Software has no value](https://swizec.com/blog/software-has-no-value)</small>

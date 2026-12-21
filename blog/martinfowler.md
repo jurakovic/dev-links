@@ -8,6 +8,7 @@
 
 <small>Author of Refactoring, Patterns of Enterprise Application Architecture and UML Distilled, a signatory of the Agile Manifesto and, for many years, Chief Scientist at Thoughtworks. The site also publishes long articles by Thoughtworks colleagues. Writes about software design, AI in software development (including write-ups of the 2026 Future of Software Development retreats Thoughtworks held) and giving talks, plus short "Fragments" link posts.</small>
 
+<small>2026-12-21 [Fragments: December 21](https://martinfowler.com/fragments/2026-12-21.html)</small>  
 <small>2026-12-17 [Owning the story and outsourcing visuals to AI](https://martinfowler.com/articles/never-send-slides/owning-the-story.html)</small>  
 <small>2026-12-15 [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)</small>  
 <small>2026-12-05 [Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>  

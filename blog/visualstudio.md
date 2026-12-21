@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Visual Studio Blog](https://devblogs.microsoft.com/visualstudio/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-17 [When your next development project can’t wait](https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/)</small>  
 <small>2026-12-11 [Anticipating complexity without overengineering your .NET applications](https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/)</small>  
 <small>2026-12-03 [Make your next learning decision count with Pluralsight](https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/)</small>  
 <small>2026-12-02 [Customize Visual Studio with our latest settings updates!](https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/)</small>  

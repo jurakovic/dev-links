@@ -1,5 +1,17 @@
 [
   {
+    "title": "Making Plural Words Singular in T-SQL",
+    "link": "https://devblogs.microsoft.com/azure-sql/tsql-singularize/",
+    "pubDate": "2026-12-18T21:28:36+00:00",
+    "date": "2026-12-18T21:28:36+00:00"
+  },
+  {
+    "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+    "link": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+    "pubDate": "2026-12-17T18:53:03+00:00",
+    "date": "2026-12-17T18:53:03+00:00"
+  },
+  {
     "title": "Year in Review: Microsoft SQL updates in 2026",
     "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
     "pubDate": "2026-12-10T17:37:42+00:00",

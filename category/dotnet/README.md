@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-21 [dotnet](../../blog/dotnet.md)</small>  
+<small>[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) <small>2026-12-21 [damienbod](../../blog/damienbod.md)</small>  
 <small>[Connect Azure DevOps to GitHub Enterprise (Data residency)](https://damienbod.com/2026/12/21/connect-azure-devops-to-github-enterprise-data-residency/)</small>
 
@@ -21,6 +24,12 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-18 [barretblake](../../blog/barretblake.md)</small>  
 <small>[The Boring Stack Is Winning](https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-17 [visualstudio](../../blog/visualstudio.md)</small>  
+<small>[When your next development project can’t wait](https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-17 [dotnet](../../blog/dotnet.md)</small>  
+<small>[What’s new for AI in .NET 11](https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-17 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[GitHub Copilot, Codex and Others Get Portable AI Agent Hooks](https://visualstudiomagazine.com/articles/2026/12/17/github-copilot-codex-and-others-get-portable-ai-agent-hooks.aspx)</small>
@@ -61,9 +70,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-08 [dotnet](../../blog/dotnet.md)</small>  
 <small>[.NET and .NET Framework December 2026 servicing updates](https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-07 [dotnet](../../blog/dotnet.md)</small>  
-<small>[Add semantic search to Jellyfin with the .NET AI stack](https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-04 [barretblake](../../blog/barretblake.md)</small>  
 <small>[What I Learned Letting AI Agents Run My Side Project for a Month](https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/)</small>
 
@@ -75,9 +81,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-02 [visualstudio](../../blog/visualstudio.md)</small>  
 <small>[Customize Visual Studio with our latest settings updates!](https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-01 [dotnet](../../blog/dotnet.md)</small>  
-<small>[Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/damienbod.png) <small>2026-12-01 [damienbod](../../blog/damienbod.md)</small>  
 <small>[Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups](https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups/)</small>
@@ -99,9 +102,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-11-24 [ardalis](../../blog/ardalis.md)</small>  
 <small>[Developer Docs Deserve Their Own Folder](https://ardalis.com/keep-developer-docs-separate-in-devdocs/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-24 [visualstudio](../../blog/visualstudio.md)</small>  
-<small>[Visual Studio November Update – Faster Workflows, Better Reviews](https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/andrewlock.png) <small>2026-11-24 [andrewlock](../../blog/andrewlock.md)</small>  
 <small>[Invariant culture string interpolation with \[InterpolatedStringHandler\]](https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/)</small>

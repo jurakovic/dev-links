@@ -1,5 +1,11 @@
 [
   {
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "pubDate": "2026-12-21T20:27:51+00:00",
+    "date": "2026-12-21T20:27:51+00:00"
+  },
+  {
     "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
     "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
     "pubDate": "2026-12-20T22:50:17+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/8/earshot/",
     "pubDate": "2026-12-08T22:38:00+00:00",
     "date": "2026-12-08T22:38:00+00:00"
-  },
-  {
-    "title": "Quoting Anthropic",
-    "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-    "pubDate": "2026-12-08T19:17:25+00:00",
-    "date": "2026-12-08T19:17:25+00:00"
   }
 ]

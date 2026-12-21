@@ -4,11 +4,17 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-18 [azure-sql](../../blog/azure-sql.md)</small>  
+<small>[Making Plural Words Singular in T-SQL](https://devblogs.microsoft.com/azure-sql/tsql-singularize/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-18 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
 <small>[Azure SQL Data Sync Alternatives and How to Choose](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-data-sync-alternatives-and-how-to-choose/ba-p/4583708)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-18 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
 <small>[Action required: Prepare Database Mail for upcoming Exchange Online authentication changes](https://techcommunity.microsoft.com/t5/azure-sql-blog/action-required-prepare-database-mail-for-upcoming-exchange/ba-p/4583670)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-17 [azure-sql](../../blog/azure-sql.md)</small>  
+<small>[Hyperscale legacy pricing has ended: all provisioned databases now use current pricing](https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-17 [brentozar](../../blog/brentozar.md)</small>  
 <small>[The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage](https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/)</small>
@@ -51,12 +57,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-19 [microsoft-sql-server](../../blog/microsoft-sql-server.md)</small>  
 <small>[Modernize your apps with Azure SQL Database Hyperscale](https://www.microsoft.com/en-us/sql-server/blog/2026/11/18/modernize-your-apps-with-azure-sql-database-hyperscale/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-18 [azure-sql](../../blog/azure-sql.md)</small>  
-<small>[New Create and Apply wizards in SSMS (Preview)](https://devblogs.microsoft.com/azure-sql/new-create-and-apply-wizards-in-ssms-preview/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-17 [azure-sql](../../blog/azure-sql.md)</small>  
-<small>[Build locally with Azure SQL Database container, now in public preview](https://devblogs.microsoft.com/azure-sql/build-locally-with-azure-sql-database-container-now-in-public-preview/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlperformance.png) <small>2026-11-16 [sqlperformance](../../blog/sqlperformance.md)</small>  
 <small>[Killing a tempdb killer – Part 1](https://sqlperformance.com/2026/11/tempdb/killing-a-tempdb-killer-part-1)</small>

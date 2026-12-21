@@ -1,5 +1,17 @@
 [
   {
+    "title": "QR scanning, photo effects, and live filters in CameraView v9",
+    "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+    "pubDate": "2026-12-21T18:05:00+00:00",
+    "date": "2026-12-21T18:05:00+00:00"
+  },
+  {
+    "title": "What’s new for AI in .NET 11",
+    "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+    "pubDate": "2026-12-17T18:05:00+00:00",
+    "date": "2026-12-17T18:05:00+00:00"
+  },
+  {
     "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
     "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
     "pubDate": "2026-12-15T18:05:00+00:00",

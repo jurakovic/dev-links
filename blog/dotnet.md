@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [.NET Blog](https://devblogs.microsoft.com/dotnet/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
+<small>2026-12-21 [QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)</small>  
+<small>2026-12-17 [What’s new for AI in .NET 11](https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/)</small>  
 <small>2026-12-15 [Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/)</small>  
 <small>2026-12-09 [Serve open models with vLLM, .NET, and Aspire](https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/)</small>  
 <small>2026-12-08 [.NET and .NET Framework December 2026 servicing updates](https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/)</small>  

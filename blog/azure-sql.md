@@ -6,6 +6,8 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Azure SQL Devs' Corner Blog](https://devblogs.microsoft.com/azure-sql/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
+<small>2026-12-18 [Making Plural Words Singular in T-SQL](https://devblogs.microsoft.com/azure-sql/tsql-singularize/)</small>  
+<small>2026-12-17 [Hyperscale legacy pricing has ended: all provisioned databases now use current pricing](https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/)</small>  
 <small>2026-12-11 [Year in Review: Microsoft SQL updates in 2026](https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/)</small>  
 <small>2026-11-30 [Your server wasn’t slow, it was waiting. We fixed it with this paper](https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/)</small>  
 <small>2026-11-20 [How to Chunk Documents in Azure SQL Database for RAG](https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/)</small>  

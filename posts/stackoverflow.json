@@ -1,5 +1,11 @@
 [
   {
+    "title": "So Your Agent Is Testing Its Own Assumptions",
+    "link": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+    "pubDate": "2026-12-21T17:17:53+00:00",
+    "date": "2026-12-21T17:17:53+00:00"
+  },
+  {
     "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
     "link": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
     "pubDate": "2026-12-21T16:07:31+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/20/don-t-forget-about-the-ui-for-ai/",
     "pubDate": "2026-10-20T07:40:00+00:00",
     "date": "2026-10-20T07:40:00+00:00"
-  },
-  {
-    "title": "Production-grade LLMs and agents: a field guide",
-    "link": "https://stackoverflow.blog/2026/10/19/production-grade-llms-and-agents-a-field-guide/",
-    "pubDate": "2026-10-19T15:32:01+00:00",
-    "date": "2026-10-19T15:32:01+00:00"
   }
 ]

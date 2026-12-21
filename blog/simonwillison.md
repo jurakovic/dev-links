@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-21 [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)</small>  
 <small>2026-12-20 [The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)</small>  
 <small>2026-12-19 [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)</small>  
 <small>2026-12-19 [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-12-09 [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>  
 <small>2026-12-08 [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)</small>  
 <small>2026-12-08 [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)</small>  
-<small>2026-12-08 [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
