@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-22 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Content exclusions didn't keep my secrets away from Copilot. SOPS did.](https://bartwullems.blogspot.com/2026/12/content-exclusions-didnt-keep-my.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-21 [dotnet](../../blog/dotnet.md)</small>  
 <small>[QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-15 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-15 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[Tracking AI adoption in your teams with AI Engineering Fluency](https://bartwullems.blogspot.com/2026/12/tracking-ai-adoption-in-your-teams-with.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-15 [dotnet](../../blog/dotnet.md)</small>  
 <small>[Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/)</small>
