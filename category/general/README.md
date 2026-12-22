@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-22 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-22 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Genie Session Recap: Using Google’s Antigravity to Search for Beauty](https://newsletter.kentbeck.com/p/genie-session-recap-using-googles)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-21 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December 21](https://martinfowler.com/fragments/2026-12-21.html)</small>
 
@@ -72,12 +78,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-08 [swizec](../../blog/swizec.md)</small>  
 <small>[If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-08 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Human Need: Flow](https://newsletter.kentbeck.com/p/human-need-flow)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-07 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/martinfowler.png) <small>2026-12-05 [martinfowler](../../blog/martinfowler.md)</small>  
 <small>[Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)</small>

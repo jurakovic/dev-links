@@ -1,5 +1,17 @@
 [
   {
+    "title": "Quoting Artificial Analysis",
+    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "pubDate": "2026-12-21T23:59:32+00:00",
+    "date": "2026-12-21T23:59:32+00:00"
+  },
+  {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "pubDate": "2026-12-21T23:47:39+00:00",
+    "date": "2026-12-21T23:47:39+00:00"
+  },
+  {
     "title": "Datasette Files (Datasette Advent Day 21)",
     "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
     "pubDate": "2026-12-21T20:27:51+00:00",
@@ -286,17 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
     "pubDate": "2026-12-09T04:01:29+00:00",
     "date": "2026-12-09T04:01:29+00:00"
-  },
-  {
-    "title": "The Datasette JSON API (Datasette Advent Day 8)",
-    "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-    "pubDate": "2026-12-08T23:58:28+00:00",
-    "date": "2026-12-08T23:58:28+00:00"
-  },
-  {
-    "title": "Earshot: speech to text that stays on your device",
-    "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-    "pubDate": "2026-12-08T22:38:00+00:00",
-    "date": "2026-12-08T22:38:00+00:00"
   }
 ]

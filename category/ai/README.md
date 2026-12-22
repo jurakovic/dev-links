@@ -5,6 +5,12 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-21 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-21 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-21 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-20 [simonwillison](../../blog/simonwillison.md)</small>  
@@ -13,14 +19,8 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-12-19 [vtrivedy](../../blog/vtrivedy.md)</small>  
 <small>[Responsible Holiday Tokenmaxxing on the Eve of ASI](https://vtrivedy.com/posts/holiday-tokenmaxxing-on-eve-of-asi/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-19 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-18 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[You're Not Behind on AI](https://www.chrismdp.com/youre-not-behind-on-ai/)</small>
