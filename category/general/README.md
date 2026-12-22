@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-22 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Human Need: Significance](https://newsletter.kentbeck.com/p/human-need-significance)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-22 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/)</small>
 
@@ -72,9 +75,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-10 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: new gig offers devs $150-$250/hour to train AI models](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-09 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Separate Idea Generation from Evaluation](https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-08 [swizec](../../blog/swizec.md)</small>  
 <small>[If you liked it you shoulda put a linter on it](https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it)</small>

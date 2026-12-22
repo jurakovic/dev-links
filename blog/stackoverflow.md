@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-22 [Coding agents are giving everyone decision fatigue](https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/)</small>  
 <small>2026-12-22 [Can physics fix your LLM's hallucinations?](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/)</small>  
 <small>2026-12-21 [So Your Agent Is Testing Its Own Assumptions](https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/)</small>  
 <small>2026-12-21 [Getting ready for 2026 results: A look back on Developer Survey findings](https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-10-22 [The Regression Tests Nobody Writes: Capturing How Software Actually Behaves](https://stackoverflow.blog/2026/10/22/the-regression-tests-nobody-writes-capturing-how-software-actually-behaves/)</small>  
 <small>2026-10-22 [Is AI really reshaping the developer market?](https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/)</small>  
 <small>2026-10-21 [Building Immersive Virtual Economies: An Introduction to KursarScript (KSPL)](https://stackoverflow.blog/2026/10/21/building-immersive-virtual-economies-an-introduction-to-kursarscript-kspl/)</small>  
-<small>2026-10-21 [Survey Says: You'll swap the model, but everything you build around it is staying put](https://stackoverflow.blog/2026/10/21/survey-says-you-ll-swap-the-model-but-everything-you-build-around-it-is-staying-put/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

@@ -8,6 +8,7 @@
 
 <small>Created Extreme Programming (XP) and test-driven development, co-created JUnit, and signed the Agile Manifesto; has worked at Facebook, Gusto and Mechanical Orchard. Wrote Tidy First?, among other books. The newsletter covers "augmented coding" with AI "genies", XP as a "long volatility" strategy, and short thinking tools called "Thinkies".</small>
 
+<small>2026-12-22 [Human Need: Significance](https://newsletter.kentbeck.com/p/human-need-significance)</small>  
 <small>2026-12-22 [Genie Session Recap: Using Google’s Antigravity to Search for Beauty](https://newsletter.kentbeck.com/p/genie-session-recap-using-googles)</small>  
 <small>2026-12-17 [Human Need: Mastery](https://newsletter.kentbeck.com/p/human-need-mastery)</small>  
 <small>2026-12-16 [Tired: Build/Buy, Wired: Own/Rent](https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent)</small>  

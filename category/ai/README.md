@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-22 [chrismdp](../../blog/chrismdp.md)</small>  
+<small>[The Bitter Lesson Is Poisoning Us](https://www.chrismdp.com/the-bitter-lesson-is-poisoning-us/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-21 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)</small>
 
@@ -78,9 +81,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-01 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-11-30 [chrismdp](../../blog/chrismdp.md)</small>  
-<small>[Webinar: Upgrade Yourself, Not Your AI](https://www.chrismdp.com/webinar-upgrade-yourself-not-your-ai/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-29 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>

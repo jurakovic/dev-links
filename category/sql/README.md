@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-22 [brentozar](../../blog/brentozar.md)</small>  
+<small>[Your Favorite Blog Posts of 2026](https://www.brentozar.com/archive/2026/12/your-favorite-blog-posts-of-2026/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-18 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Making Plural Words Singular in T-SQL](https://devblogs.microsoft.com/azure-sql/tsql-singularize/)</small>
 
@@ -27,9 +30,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-15 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Query Exercise Answer: Tuning a Slow Query with a Weird Plan](https://www.brentozar.com/archive/2026/12/query-exercise-answer-tuning-a-slow-query-with-a-weird-plan/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-14 [brentozar](../../blog/brentozar.md)</small>  
-<small>[Thoughts From the 2027 Data Professional Salary Survey So Far](https://www.brentozar.com/archive/2026/12/thoughts-from-the-2027-data-professional-salary-survey-so-far/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Year in Review: Microsoft SQL updates in 2026](https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/)</small>

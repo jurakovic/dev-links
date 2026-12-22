@@ -1,5 +1,11 @@
 [
   {
+    "title": "Coding agents are giving everyone decision fatigue",
+    "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+    "pubDate": "2026-12-22T15:14:37+00:00",
+    "date": "2026-12-22T15:14:37+00:00"
+  },
+  {
     "title": "Can physics fix your LLM's hallucinations?",
     "link": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
     "pubDate": "2026-12-22T05:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/21/building-immersive-virtual-economies-an-introduction-to-kursarscript-kspl/",
     "pubDate": "2026-10-21T16:26:42+00:00",
     "date": "2026-10-21T16:26:42+00:00"
-  },
-  {
-    "title": "Survey Says: You'll swap the model, but everything you build around it is staying put",
-    "link": "https://stackoverflow.blog/2026/10/21/survey-says-you-ll-swap-the-model-but-everything-you-build-around-it-is-staying-put/",
-    "pubDate": "2026-10-21T14:00:00+00:00",
-    "date": "2026-10-21T14:00:00+00:00"
   }
 ]

@@ -8,6 +8,7 @@
 
 <small>Former CTO who has founded several startups, has advised CEOs and executive teams on adopting AI, and has shipped AI systems to production (for example an LLM meal generator for Cherrypick). Writes practical advice on AI at work, also sent as a newsletter.</small>
 
+<small>2026-12-22 [The Bitter Lesson Is Poisoning Us](https://www.chrismdp.com/the-bitter-lesson-is-poisoning-us/)</small>  
 <small>2026-12-18 [You're Not Behind on AI](https://www.chrismdp.com/youre-not-behind-on-ai/)</small>  
 <small>2026-12-11 [Your Engineers Should Report To Product](https://www.chrismdp.com/your-engineers-should-report-to-product/)</small>  
 <small>2026-12-04 [Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>  
