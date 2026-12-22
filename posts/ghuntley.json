@@ -1,0 +1,92 @@
+[
+  {
+    "title": "automatically verifying software via loops of agony",
+    "link": "https://ghuntley.com/agony/",
+    "pubDate": "2026-12-14T00:35:37+00:00",
+    "date": "2026-12-14T00:35:37+00:00"
+  },
+  {
+    "title": "the answer to ai is engineering",
+    "link": "https://ghuntley.com/answer/",
+    "pubDate": "2026-11-11T19:38:58+00:00",
+    "date": "2026-11-11T19:38:58+00:00"
+  },
+  {
+    "title": "patch the planet",
+    "link": "https://ghuntley.com/patch/",
+    "pubDate": "2026-10-20T16:41:12+00:00",
+    "date": "2026-10-20T16:41:12+00:00"
+  },
+  {
+    "title": "pooling OpenAI subscriptions and bypassing regional inference capacity limits",
+    "link": "https://ghuntley.com/underclass/",
+    "pubDate": "2026-10-17T08:01:21+00:00",
+    "date": "2026-10-17T08:01:21+00:00"
+  },
+  {
+    "title": "state of agentic coding #11: the curiosity test, lisp, and labs that can't fail",
+    "link": "https://ghuntley.com/toronto/",
+    "pubDate": "2026-10-16T11:41:01+00:00",
+    "date": "2026-10-16T11:41:01+00:00"
+  },
+  {
+    "title": "revisiting some of my priors about openclaw",
+    "link": "https://ghuntley.com/bot/",
+    "pubDate": "2026-10-16T09:26:33+00:00",
+    "date": "2026-10-16T09:26:33+00:00"
+  },
+  {
+    "title": "a new model for open source: closed to pull requests, open to remix.",
+    "link": "https://ghuntley.com/remix/",
+    "pubDate": "2026-10-14T23:30:12+00:00",
+    "date": "2026-10-14T23:30:12+00:00"
+  },
+  {
+    "title": "nobody should type code by hand anymore. here's what's left.",
+    "link": "https://ghuntley.com/agency/",
+    "pubDate": "2026-10-13T06:32:04+00:00",
+    "date": "2026-10-13T06:32:04+00:00"
+  },
+  {
+    "title": "unikernels were hard. key word: were.",
+    "link": "https://ghuntley.com/unikernels/",
+    "pubDate": "2026-10-10T14:23:33+00:00",
+    "date": "2026-10-10T14:23:33+00:00"
+  },
+  {
+    "title": "if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced",
+    "link": "https://ghuntley.com/replaced/",
+    "pubDate": "2026-10-09T09:07:26+00:00",
+    "date": "2026-10-09T09:07:26+00:00"
+  },
+  {
+    "title": "--help on your CLI is all you need for LLM context until you don't.",
+    "link": "https://ghuntley.com/tier/",
+    "pubDate": "2026-10-09T07:07:33+00:00",
+    "date": "2026-10-09T07:07:33+00:00"
+  },
+  {
+    "title": "to Kodak yourself out of business",
+    "link": "https://ghuntley.com/kodak/",
+    "pubDate": "2026-10-07T19:52:24+00:00",
+    "date": "2026-10-07T19:52:24+00:00"
+  },
+  {
+    "title": "the world hasn’t figured out yet that you can literally just fix everything with a Nix overlay",
+    "link": "https://ghuntley.com/nix/",
+    "pubDate": "2026-10-07T10:06:32+00:00",
+    "date": "2026-10-07T10:06:32+00:00"
+  },
+  {
+    "title": "an application in lisp you grow by talking to it",
+    "link": "https://ghuntley.com/lisp/",
+    "pubDate": "2026-10-05T12:07:33+00:00",
+    "date": "2026-10-05T12:07:33+00:00"
+  },
+  {
+    "title": "software doesn't need to be readable anymore. it needs to be explainable.",
+    "link": "https://ghuntley.com/readable/",
+    "pubDate": "2026-10-02T06:06:40+00:00",
+    "date": "2026-10-02T06:06:40+00:00"
+  }
+]

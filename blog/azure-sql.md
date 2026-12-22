@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***azure-sql***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***azure-sql***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Azure SQL Devs' Corner Blog](https://devblogs.microsoft.com/azure-sql/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/microsoft.png) [Azure SQL Devs' Corner Blog](https://devblogs.microsoft.com/azure-sql/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>2026-12-18 [Making Plural Words Singular in T-SQL](https://devblogs.microsoft.com/azure-sql/tsql-singularize/)</small>  
 <small>2026-12-17 [Hyperscale legacy pricing has ended: all provisioned databases now use current pricing](https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/)</small>  

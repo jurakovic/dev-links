@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***steven-giesel***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***steven-giesel***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) [Steven Giesel](https://steven-giesel.com/archive) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/steven-giesel.png) [Steven Giesel](https://steven-giesel.com/archive) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Switzerland-based .NET developer and Microsoft MVP. Maintains bUnit and wrote IfItQuacks, a duck-typing library for C#. Short posts on new C# and .NET features, Blazor, and the occasional rant.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***vtrivedy***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***vtrivedy***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) [Vivek Trivedy](https://www.vtrivedy.com/posts) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/vtrivedy.png) [Vivek Trivedy](https://www.vtrivedy.com/posts) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Has led Applied Research at LangChain Labs (continual learning, "harness engineering", curating data to improve agents). Previously worked at an agent startup and on health AI at AWS, and did a PhD at Temple. Writes about agent harnesses and LangChain's Deep Agents.</small>
 

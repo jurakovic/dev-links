@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***nooneshappy***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***nooneshappy***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nooneshappy.png) [No One's Happy](https://nooneshappy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/nooneshappy.png) [No One's Happy](https://nooneshappy.com) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Anonymous writer covering what technology, media and capitalism do to everyday life, explaining how the systems work. Has articles (one, for example, on Claude Max plan limits) and a short-form "log" with its own feed, /log.xml.</small>
 

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***nikiforovall***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***nikiforovall***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) [Oleksii Nikiforov \| N+1 Blog](https://nikiforovall.blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/nikiforovall.png) [Oleksii Nikiforov \| N+1 Blog](https://nikiforovall.blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Software engineer and AI coach who has been a Lead Software Engineer at EPAM. Maintains Keycloak.AuthServices, a popular .NET auth library. Writes about .NET, Aspire and Claude Code (plugins, Claude Code Hub, "Redline" code review).</small>
 

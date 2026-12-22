@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***overwatering***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***overwatering***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Giles Edwards-Alexander \| overwatering.org](https://overwatering.org/blog/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/blank.png) [Giles Edwards-Alexander \| overwatering.org](https://overwatering.org/blog/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Became CTO for Europe, the Middle East and India at Thoughtworks in 2025. Previously Chief Technology and Product Officer at Kooth, which listed on the stock market in 2020, and founder of Pandita. Writes about engineering, refactoring and conference notes, plus books and restoring land in North Wales.</small>
 

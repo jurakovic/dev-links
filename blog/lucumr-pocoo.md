@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***lucumr-pocoo***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***lucumr-pocoo***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) [Armin Ronacher \| Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/lucumr-pocoo.png) [Armin Ronacher \| Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Creator of Flask, Jinja, Click and Werkzeug, and of the Rust libraries insta and MiniJinja. Spent about ten years at Sentry, then co-founded Earendil in 2025 (the company Mario Zechner joined). Writes about agentic coding, what AI does to programmers, Rust and open source.</small>
 

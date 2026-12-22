@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***hillelwayne***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***hillelwayne***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hillelwayne.png) [Hillel Wayne](https://www.hillelwayne.com/post/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/hillelwayne.png) [Hillel Wayne](https://www.hillelwayne.com/post/) [<kbd class="tag tag-general">General</kbd>](../category/general/README.md)
 
 <small>Consultant and teacher of formal methods (TLA+, Alloy), author of Practical TLA+ and Logic for Programmers (in print from mid-2026), and writer of the Computer Things newsletter. Known for "The Crossover Project", interviews with people who worked in both traditional engineering and software. Writes about logic, specifications and programming history.</small>
 

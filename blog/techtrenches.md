@@ -1,13 +1,14 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***techtrenches***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***techtrenches***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) [Denis Stetskov \| From the Trenches](https://techtrenches.dev/archive) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/techtrenches.png) [Denis Stetskov \| From the Trenches](https://techtrenches.dev/archive) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Kyiv-based tech lead who has run engineering teams for more than ten years, including at NineTwoThree. Analysis of AI companies, security incidents, policy and geopolitics, focused on the gap between what AI companies claim and what happens in production.</small>
 
+<small>2026-12-22 [No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>  
 <small>2026-12-15 [Everyone Has a Model. The Data Has a Doorman.](https://techtrenches.dev/p/everyone-has-a-model-the-data-has)</small>  
 <small>2026-12-09 [Ownership Is What They Call It When Nobody Else Is Left](https://techtrenches.dev/p/ownership-is-what-they-call-it-when)</small>  
 <small>2026-12-01 [Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>  

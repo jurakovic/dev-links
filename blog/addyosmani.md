@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***addyosmani***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***addyosmani***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/addyosmani.png) [Addy Osmani](https://addyosmani.com/blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/addyosmani.png) [Addy Osmani](https://addyosmani.com/blog) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Spent 14 years at Google, first leading developer experience for Chrome (DevTools, Lighthouse, Core Web Vitals), then as a Director in Google Cloud AI, before joining Anthropic to work on Claude Code. Created Yeoman and TodoMVC and wrote Learning JavaScript Design Patterns, Leading Effective Engineering Teams and Beyond Vibe Coding. Writes about agentic engineering: "software factories", code quality and agent files.</small>
 

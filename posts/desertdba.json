@@ -1,0 +1,62 @@
+[
+  {
+    "title": "T-SQL Tuesday #204 – Are blogs still relevant? (Roundup)",
+    "link": "https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant-roundup/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-204-are-blogs-still-relevant-roundup",
+    "pubDate": "2026-11-17T15:24:52+00:00",
+    "date": "2026-11-17T15:24:52+00:00"
+  },
+  {
+    "title": "T-SQL Tuesday #204 – Are blogs still relevant?",
+    "link": "https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-204-are-blogs-still-relevant",
+    "pubDate": "2026-11-03T07:01:00+00:00",
+    "date": "2026-11-03T07:01:00+00:00"
+  },
+  {
+    "title": "T-SQL Tuesday #193 – A Note to Your Past, and a Warning from Your Future",
+    "link": "https://desertdba.com/t-sql-tuesday-193-a-note-to-your-past-and-a-warning-from-your-future/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-193-a-note-to-your-past-and-a-warning-from-your-future",
+    "pubDate": "2025-12-10T15:41:26+00:00",
+    "date": "2025-12-10T15:41:26+00:00"
+  },
+  {
+    "title": "What I’ve learned in my first 100 days with a consulting group",
+    "link": "https://desertdba.com/what-ive-learned-in-my-first-100-days-with-a-consulting-group/?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-learned-in-my-first-100-days-with-a-consulting-group",
+    "pubDate": "2022-06-30T22:23:13+00:00",
+    "date": "2022-06-30T22:23:13+00:00"
+  },
+  {
+    "title": "How to find tables with 0 records using space",
+    "link": "https://desertdba.com/how-to-find-tables-with-0-records-using-space/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-find-tables-with-0-records-using-space",
+    "pubDate": "2022-03-11T17:29:09+00:00",
+    "date": "2022-03-11T17:29:09+00:00"
+  },
+  {
+    "title": "How can a table with 0 records use so much space?",
+    "link": "https://desertdba.com/how-can-a-table-with-0-records-use-so-much-space/?utm_source=rss&utm_medium=rss&utm_campaign=how-can-a-table-with-0-records-use-so-much-space",
+    "pubDate": "2022-02-28T15:59:39+00:00",
+    "date": "2022-02-28T15:59:39+00:00"
+  },
+  {
+    "title": "How to get Change Data Capture to work in an Availability Group",
+    "link": "https://desertdba.com/how-to-get-change-data-capture-to-work-in-an-availability-group/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-get-change-data-capture-to-work-in-an-availability-group",
+    "pubDate": "2022-02-03T17:19:37+00:00",
+    "date": "2022-02-03T17:19:37+00:00"
+  },
+  {
+    "title": "sp_GetRowcount: How to count the number of rows in any SQL Server table fast",
+    "link": "https://desertdba.com/sp_getrowcount-how-to-count-the-number-of-rows-in-any-sql-server-table-fast/?utm_source=rss&utm_medium=rss&utm_campaign=sp_getrowcount-how-to-count-the-number-of-rows-in-any-sql-server-table-fast",
+    "pubDate": "2022-01-28T23:38:38+00:00",
+    "date": "2022-01-28T23:38:38+00:00"
+  },
+  {
+    "title": "How to tell if Change Data Capture (CDC) is working as expected",
+    "link": "https://desertdba.com/how-to-tell-if-change-data-capture-cdc-is-working-as-expected/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-tell-if-change-data-capture-cdc-is-working-as-expected",
+    "pubDate": "2022-01-20T23:33:57+00:00",
+    "date": "2022-01-20T23:33:57+00:00"
+  },
+  {
+    "title": "#TSQL2sday – Preconceived Notions About Who Is Smart",
+    "link": "https://desertdba.com/tsql2sday-preconceived-notions-about-who-is-smart/?utm_source=rss&utm_medium=rss&utm_campaign=tsql2sday-preconceived-notions-about-who-is-smart",
+    "pubDate": "2022-01-11T16:27:08+00:00",
+    "date": "2022-01-11T16:27:08+00:00"
+  }
+]

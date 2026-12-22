@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***developertoarchitect***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***developertoarchitect***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/developertoarchitect.png) [Mark Richards \| Software Developer To Software Architect](https://developertoarchitect.com/lessons/) [<kbd class="tag tag-architecture">Architecture</kbd>](../category/architecture/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/developertoarchitect.png) [Mark Richards \| Software Developer To Software Architect](https://developertoarchitect.com/lessons/) [<kbd class="tag tag-architecture">Architecture</kbd>](../category/architecture/README.md)
 
 <small>Independent, hands-on software architect with more than 30 years' experience. Co-wrote Fundamentals of Software Architecture (2nd edition 2025) and Software Architecture: The Hard Parts with Neal Ford, and also Head First Software Architecture. The site is a series of short video lessons on software architecture, on topics such as transactional sagas, legacy migration and "architecture narratives".</small>
 

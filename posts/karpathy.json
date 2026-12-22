@@ -1,0 +1,62 @@
+[
+  {
+    "title": "HackerTube",
+    "link": "https://karpathy.bearblog.dev/hacker-tube/",
+    "pubDate": "2026-10-31T17:00:00+00:00",
+    "date": "2026-10-31T17:00:00+00:00"
+  },
+  {
+    "title": "Sequoia Ascent 2026 summary",
+    "link": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+    "pubDate": "2026-04-30T16:00:00+00:00",
+    "date": "2026-04-30T16:00:00+00:00"
+  },
+  {
+    "title": "2025 LLM Year in Review",
+    "link": "https://karpathy.bearblog.dev/year-in-review-2025/",
+    "pubDate": "2025-12-19T18:00:00+00:00",
+    "date": "2025-12-19T18:00:00+00:00"
+  },
+  {
+    "title": "Chemical hygiene",
+    "link": "https://karpathy.bearblog.dev/chemical-hygiene/",
+    "pubDate": "2025-12-18T18:00:00+00:00",
+    "date": "2025-12-18T18:00:00+00:00"
+  },
+  {
+    "title": "Auto-grading decade-old Hacker News discussions with hindsight",
+    "link": "https://karpathy.bearblog.dev/auto-grade-hn/",
+    "pubDate": "2025-12-10T15:00:00+00:00",
+    "date": "2025-12-10T15:00:00+00:00"
+  },
+  {
+    "title": "The space of minds",
+    "link": "https://karpathy.bearblog.dev/the-space-of-minds/",
+    "pubDate": "2025-11-29T18:00:00+00:00",
+    "date": "2025-11-29T18:00:00+00:00"
+  },
+  {
+    "title": "Verifiability",
+    "link": "https://karpathy.bearblog.dev/verifiability/",
+    "pubDate": "2025-11-17T17:00:00+00:00",
+    "date": "2025-11-17T17:00:00+00:00"
+  },
+  {
+    "title": "Animals vs Ghosts",
+    "link": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
+    "pubDate": "2025-10-01T17:00:00+00:00",
+    "date": "2025-10-01T17:00:00+00:00"
+  },
+  {
+    "title": "Vibe coding MenuGen",
+    "link": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
+    "pubDate": "2025-04-27T12:00:00+00:00",
+    "date": "2025-04-27T12:00:00+00:00"
+  },
+  {
+    "title": "Power to the people: How LLMs flip the script on technology diffusion",
+    "link": "https://karpathy.bearblog.dev/power-to-the-people/",
+    "pubDate": "2025-04-07T18:00:00+00:00",
+    "date": "2025-04-07T18:00:00+00:00"
+  }
+]

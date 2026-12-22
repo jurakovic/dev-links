@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***steipete***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***steipete***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steipete.png) [Peter Steinberger](https://steipete.me) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/steipete.png) [Peter Steinberger](https://steipete.me) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Austrian founder of PSPDFKit (later Nutrient), the PDF SDK company. Came back in 2025 to build with AI agents (VibeTunnel, Poltergeist), then created OpenClaw (originally Clawdbot), the open-source personal agent that went viral in early 2026. Joined OpenAI in February 2026, and OpenClaw moved into an independent foundation.</small>
 

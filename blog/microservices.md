@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***microservices***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/chore/prune-overlapping-blogs/blogs/README.md) / [*dev-news*](../README.md) / ***microservices***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) [Chris Richardson \| Microservices.io](https://microservices.io) [<kbd class="tag tag-architecture">Architecture</kbd>](../category/architecture/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/chore/prune-overlapping-blogs/favicons/blank.png) [Chris Richardson \| Microservices.io](https://microservices.io) [<kbd class="tag tag-architecture">Architecture</kbd>](../category/architecture/README.md)
 
 <small>Java Champion and author of Microservices Patterns and POJOs in Action. Founded the original CloudFoundry.com, a Java platform that SpringSource bought in 2008, and later Eventuate, a framework for event-driven microservices. Consults and teaches on microservice architecture, and writes about it, fast flow and Team Topologies, and how GenAI coding agents fit in (the "Architecting for uncertainty" series).</small>
 
