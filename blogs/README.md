@@ -134,6 +134,23 @@ Laurie Voss | Seldo.com
 <https://github.com/seldo>  
 <div id="seldo" class="blog-posts"></div>
 
+![icon](../favicons/karpathy.png)
+Andrej Karpathy  
+<https://karpathy.bearblog.dev/blog/>  
+<https://github.com/karpathy>  
+<div id="karpathy" class="blog-posts"></div>
+
+![icon](../favicons/brand.png)
+Brandon Thomas  
+<https://brand.io/articles>  
+<https://github.com/echelon>  
+
+![icon](../favicons/ghuntley.png)
+Geoffrey Huntley  
+<https://ghuntley.com>  
+<https://github.com/ghuntley>  
+<div id="ghuntley" class="blog-posts"></div>
+
 <!-- END AI -->
 
 #### <a name="blogs-net"></a>.NET <sup><sub>&nbsp;&nbsp;<a href="#top">­­­­­­↑ Top</a></sub></sup> <sup><sub>&nbsp;&nbsp;<a href="#net">­­­­­­↑ Official</a></sub></sup>
@@ -322,6 +339,12 @@ Brent Ozar
 Hugo Kornelis | SQLServerFast.com  
 <https://sqlserverfast.com/blog/>  
 <div id="sqlserverfast" class="blog-posts"></div>
+
+![icon](../favicons/desertdba.png)
+Jeff Iannucci | The Desert DBA  
+<https://desertdba.com>  
+<https://github.com/desertdba>  
+<div id="desertdba" class="blog-posts"></div>
 
 <!-- END SQL -->
 
