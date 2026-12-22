@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-22 [visualstudio](../../blog/visualstudio.md)</small>  
+<small>[The Workaround That Outlived the Problem](https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-22 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Content exclusions didn't keep my secrets away from Copilot. SOPS did.](https://bartwullems.blogspot.com/2026/12/content-exclusions-didnt-keep-my.html)</small>
 
@@ -90,9 +93,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) <small>2026-12-01 [ardalis](../../blog/ardalis.md)</small>  
 <small>[10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-30 [visualstudio](../../blog/visualstudio.md)</small>  
-<small>[Build for What’s Next: A New Compatibility Model for Visual Studio Extensions](https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-27 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Goodbye Mono](https://steven-giesel.com/blogPost/cd3bea5c-899a-49b0-83cb-48b626d043bd)</small>

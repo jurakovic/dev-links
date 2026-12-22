@@ -58,6 +58,9 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-19 [microsoft-sql-server](../../blog/microsoft-sql-server.md)</small>  
 <small>[Modernize your apps with Azure SQL Database Hyperscale](https://www.microsoft.com/en-us/sql-server/blog/2026/11/18/modernize-your-apps-with-azure-sql-database-hyperscale/)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) <small>2026-11-17 [desertdba](../../blog/desertdba.md)</small>  
+<small>[T-SQL Tuesday #204 – Are blogs still relevant? (Roundup)](https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant-roundup/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-204-are-blogs-still-relevant-roundup)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/sqlperformance.png) <small>2026-11-16 [sqlperformance](../../blog/sqlperformance.md)</small>  
 <small>[Killing a tempdb killer – Part 1](https://sqlperformance.com/2026/11/tempdb/killing-a-tempdb-killer-part-1)</small>
 
@@ -75,6 +78,9 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/db-berater.png) <small>2026-11-03 [db-berater](../../blog/db-berater.md)</small>  
 <small>[Interleaved Execution: The Cure for MSTVFs That Never Cured Parameter Sniffing](https://www.db-berater.de/2026/11/why-interleaved-execution-doesnt-fix-parameter-sniffing/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) <small>2026-11-03 [desertdba](../../blog/desertdba.md)</small>  
+<small>[T-SQL Tuesday #204 – Are blogs still relevant?](https://desertdba.com/t-sql-tuesday-204-are-blogs-still-relevant/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-204-are-blogs-still-relevant)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/db-berater.png) <small>2026-10-30 [db-berater](../../blog/db-berater.md)</small>  
 <small>[MSTVFs: Better Estimates, Same Fundamental Problem](https://www.db-berater.de/2026/10/mstvfs-better-estimates-same-fundamental-problem/)</small>
@@ -124,8 +130,17 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-07-14 [microsoft-sql-server](../../blog/microsoft-sql-server.md)</small>  
 <small>[SQL Server 2016 end of support is here: Plan your next steps](https://www.microsoft.com/en-us/sql-server/blog/2026/07/14/sql-server-2016-end-of-support-is-here-plan-your-next-steps/)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) <small>2025-12-10 [desertdba](../../blog/desertdba.md)</small>  
+<small>[T-SQL Tuesday #193 – A Note to Your Past, and a Warning from Your Future](https://desertdba.com/t-sql-tuesday-193-a-note-to-your-past-and-a-warning-from-your-future/?utm_source=rss&utm_medium=rss&utm_campaign=t-sql-tuesday-193-a-note-to-your-past-and-a-warning-from-your-future)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/use-the-index-luke.png) <small>2024-12-10 [use-the-index-luke](../../blog/use-the-index-luke.md)</small>  
 <small>[Index Usage For EXTRACT(YEAR FROM …), YEAR(…) etc.](https://use-the-index-luke.com/blog/2024-12/date-time-prefix-rewrite)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) <small>2022-06-30 [desertdba](../../blog/desertdba.md)</small>  
+<small>[What I’ve learned in my first 100 days with a consulting group](https://desertdba.com/what-ive-learned-in-my-first-100-days-with-a-consulting-group/?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-learned-in-my-first-100-days-with-a-consulting-group)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) <small>2022-03-11 [desertdba](../../blog/desertdba.md)</small>  
+<small>[How to find tables with 0 records using space](https://desertdba.com/how-to-find-tables-with-0-records-using-space/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-find-tables-with-0-records-using-space)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/use-the-index-luke.png) <small>2019-04-30 [use-the-index-luke](../../blog/use-the-index-luke.md)</small>  
 <small>[Index INCLUDE Clause: How it works and when to use it](https://use-the-index-luke.com/blog/2019-04/include-columns-in-btree-indexes)</small>

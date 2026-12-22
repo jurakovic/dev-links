@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-22 [techtrenches](../../blog/techtrenches.md)</small>  
+<small>[No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-22 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[The Bitter Lesson Is Poisoning Us](https://www.chrismdp.com/the-bitter-lesson-is-poisoning-us/)</small>
 
@@ -28,26 +31,14 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-18 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[You're Not Behind on AI](https://www.chrismdp.com/youre-not-behind-on-ai/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Agent-Assisted Scaffolding](https://agentic-patterns.com/patterns/agent-assisted-scaffolding)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Asynchronous Coding Agent Pipeline](https://agentic-patterns.com/patterns/asynchronous-coding-agent-pipeline)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-16 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Background Agent with CI Feedback](https://agentic-patterns.com/patterns/background-agent-ci)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-12-16 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[Persona prompting for coding agents is no longer effective](http://willemvandenende.com/blog/engineering/persona-prompting-for-coding-agents-does-not-work)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-15 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Everyone Has a Model. The Data Has a Doorman.](https://techtrenches.dev/p/everyone-has-a-model-the-data-has)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[402-First Machine Payments (Price-Before-Work Tool Purchases)](https://agentic-patterns.com/patterns/402-first-machine-payments)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/agentic-patterns.png) <small>2026-12-15 [agentic-patterns](../../blog/agentic-patterns.md)</small>  
-<small>[Action Caching & Replay Pattern](https://agentic-patterns.com/patterns/action-caching-replay)</small>
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-12-14 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[automatically verifying software via loops of agony](https://ghuntley.com/agony/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-13 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)</small>
@@ -103,14 +94,14 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-11-24 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Using AI Without Losing Your Humanity](https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-11-19 [techtrenches](../../blog/techtrenches.md)</small>  
-<small>[22 Cents on the Dollar](https://techtrenches.dev/p/22-cents-on-the-dollar)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-11-19 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[I just made a habit of talking to my notes](http://willemvandenende.com/blog/engineering/i-just-made-a-habit-of-talking-to-my-notes)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-13 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-11-11 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[the answer to ai is engineering](https://ghuntley.com/answer/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-09 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[AI and Irontown](https://lucumr.pocoo.org/2026/11/9/irontown/)</small>
@@ -127,6 +118,9 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) <small>2026-11-02 [seldo](../../blog/seldo.md)</small>  
 <small>[A proposal: how to hire junior engineers in the age of AI](https://seldo.com/posts/a-proposal-how-to-hire-junior-engineers-in-the-age-of-ai)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2026-10-31 [karpathy](../../blog/karpathy.md)</small>  
+<small>[HackerTube](https://karpathy.bearblog.dev/hacker-tube/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2026-10-27 [steve-yegge](../../blog/steve-yegge.md)</small>  
 <small>[The Counting House — Steve Yegge](https://steve-yegge.medium.com/the-counting-house-steve-yegge-83f5145cc35b?source=rss-c1ec701babb7------2)</small>
 
@@ -136,8 +130,17 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-10-24 [brethorsting](../../blog/brethorsting.md)</small>  
 <small>[We Are All in the C-Suite Now](https://www.brethorsting.com/blog/2026/10/we-are-all-in-the-c-suite-now/)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-10-20 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[patch the planet](https://ghuntley.com/patch/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-10-17 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[pooling OpenAI subscriptions and bypassing regional inference capacity limits](https://ghuntley.com/underclass/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-10-17 [nikiforovall](../../blog/nikiforovall.md)</small>  
 <small>[Noisy Neighbors and Adaptive Rate Limiting in .NET](https://nikiforovall.blog/dotnet/2026/10/17/noisy-neighbor-adaptive-rate-limiting.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-10-16 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[state of agentic coding #11: the curiosity test, lisp, and labs that can't fail](https://ghuntley.com/toronto/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-10-13 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)</small>
@@ -214,6 +217,9 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-05-07 [crawshaw](../../blog/crawshaw.md)</small>  
 <small>[The agent principal-agent problem](https://crawshaw.io/blog/agent-principal-agent)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2026-04-30 [karpathy](../../blog/karpathy.md)</small>  
+<small>[Sequoia Ascent 2026 summary](https://karpathy.bearblog.dev/sequoia-ascent-2026/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2026-04-24 [steve-yegge](../../blog/steve-yegge.md)</small>  
 <small>[Welcome to Gas City](https://steve-yegge.medium.com/welcome-to-gas-city-57f564bb3607?source=rss-c1ec701babb7------2)</small>
 
@@ -256,8 +262,17 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2025-12-22 [mariozechner](../../blog/mariozechner.md)</small>  
 <small>[Year in Review 2025](https://mariozechner.at/posts/2025-12-22-year-in-review-2025)</small>
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2025-12-19 [karpathy](../../blog/karpathy.md)</small>  
+<small>[2025 LLM Year in Review](https://karpathy.bearblog.dev/year-in-review-2025/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2025-12-18 [karpathy](../../blog/karpathy.md)</small>  
+<small>[Chemical hygiene](https://karpathy.bearblog.dev/chemical-hygiene/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steipete.png) <small>2025-12-18 [steipete](../../blog/steipete.md)</small>  
 <small>[The Signature Flicker](https://steipete.me/posts/2025/signature-flicker/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2025-12-10 [karpathy](../../blog/karpathy.md)</small>  
+<small>[Auto-grading decade-old Hacker News discussions with hindsight](https://karpathy.bearblog.dev/auto-grade-hn/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2025-11-30 [mariozechner](../../blog/mariozechner.md)</small>  
 <small>[What I learned building an opinionated and minimal coding agent](https://mariozechner.at/posts/2025-11-30-pi-coding-agent)</small>
