@@ -1257,20 +1257,5 @@
         "category": "ai",
         "icon": "seldo",
         "selected": false
-    },
-    {
-        "id": "hackernews",
-        "author": "",
-        "title": "Hacker News",
-        "description": "Y Combinator's link aggregator, started by Paul Graham in 2007: readers submit links, mostly on technology, programming and startups, vote them up the front page and discuss them. dev-news shows the top five stories of its front page as of the last update, each linked to its discussion.",
-        "url": "https://news.ycombinator.com/news",
-        "feed": "https://news.ycombinator.com/rss",
-        "feed_top": 5,
-        "feed_link": "comments",
-        "extras": [],
-        "github": "",
-        "category": "news",
-        "icon": "hackernews",
-        "selected": true
     }
 ]

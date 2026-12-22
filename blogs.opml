@@ -99,7 +99,6 @@
 <outline type="rss" text="Hugo Kornelis" title="SQLServerFast.com" htmlUrl="https://sqlserverfast.com/blog/" xmlUrl="https://sqlserverfast.com/feed/" />
 <outline type="rss" text="Paul Graham" title="Essays" htmlUrl="https://paulgraham.com/articles.html" xmlUrl="https://raw.githubusercontent.com/Olshansk/pgessays-rss/main/feed.xml" />
 <outline type="rss" text="Laurie Voss" title="Seldo.com" htmlUrl="https://seldo.com" xmlUrl="https://seldo.com/rss.xml" />
-<outline type="rss" text="Hacker News" title="Hacker News" htmlUrl="https://news.ycombinator.com/news" xmlUrl="https://news.ycombinator.com/rss" />
 </outline>
 </body>
 </opml>

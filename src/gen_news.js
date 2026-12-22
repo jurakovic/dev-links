@@ -58,7 +58,6 @@ const CATEGORY_TAGS = {
     'systems-data':   { label: 'Systems &amp; Data', cls: 'systems',        slug: 'systems-data' },
     'management':     { label: 'Management',         cls: 'management',     slug: 'management' },
     'tech-companies': { label: 'Tech Companies',     cls: 'tech-companies', slug: 'tech-companies' },
-    'news':           { label: 'News',               cls: 'news',           slug: 'news' },
 };
 
 // --- Load blogs config ---
