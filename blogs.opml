@@ -51,8 +51,7 @@
 <outline type="rss" text="Will Larson" title="Irrational Exuberance" htmlUrl="https://lethain.com" xmlUrl="https://lethain.com/feeds/" />
 <outline type="rss" text="Edmond Lau" title="The Effective Engineer" htmlUrl="https://www.effectiveengineer.com/blog" xmlUrl="https://www.effectiveengineer.com/atom.xml" />
 <outline type="rss" text="The Stack Overflow Blog" title="The Stack Overflow Blog" htmlUrl="https://stackoverflow.blog" xmlUrl="https://stackoverflow.blog/feed" />
-<outline type="rss" text="The GitHub Blog: AI &amp; ML" title="The GitHub Blog: AI &amp; ML" htmlUrl="https://github.blog/ai-and-ml/" xmlUrl="https://github.blog/ai-and-ml/feed/" />
-<outline type="rss" text="The GitHub Blog: Engineering" title="The GitHub Blog: Engineering" htmlUrl="https://github.blog/category/engineering/" xmlUrl="https://github.blog/engineering/feed/" />
+<outline type="rss" text="The GitHub Blog" title="The GitHub Blog" htmlUrl="https://blog.github.com/" xmlUrl="https://blog.github.com/feed/" />
 <outline type="rss" text="Netflix TechBlog" title="Netflix TechBlog" htmlUrl="https://netflixtechblog.com" xmlUrl="https://netflixtechblog.com/feed" />
 <outline type="rss" text="Engineering at Slack" title="Engineering at Slack" htmlUrl="https://slack.engineering" xmlUrl="https://slack.engineering/feed/" />
 <outline type="rss" text="Greg Wilson" title="The Third Bit Blog" htmlUrl="https://third-bit.com/blog/" xmlUrl="https://third-bit.com/atom.xml" />
@@ -96,10 +95,14 @@
 <outline type="rss" text="James Randall" title="James Randall" htmlUrl="https://www.jamesdrandall.com/posts/" xmlUrl="https://www.jamesdrandall.com/posts/index.xml" />
 <outline type="rss" text="No One's Happy" title="No One's Happy" htmlUrl="https://nooneshappy.com" xmlUrl="https://nooneshappy.com/rss.xml" />
 <outline type="rss" text="Anthropic Engineering" title="Anthropic Engineering" htmlUrl="https://www.anthropic.com/engineering" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml" />
-<outline type="rss" text="Agentic Patterns" title="Agentic Patterns" htmlUrl="https://www.agentic-patterns.com" xmlUrl="https://www.agentic-patterns.com/rss.xml" />
+<outline type="rss" text="Agentic Patterns" title="Agentic Patterns" htmlUrl="https://www.agentic-patterns.com" xmlUrl="" />
 <outline type="rss" text="Hugo Kornelis" title="SQLServerFast.com" htmlUrl="https://sqlserverfast.com/blog/" xmlUrl="https://sqlserverfast.com/feed/" />
 <outline type="rss" text="Paul Graham" title="Essays" htmlUrl="https://paulgraham.com/articles.html" xmlUrl="https://raw.githubusercontent.com/Olshansk/pgessays-rss/main/feed.xml" />
 <outline type="rss" text="Laurie Voss" title="Seldo.com" htmlUrl="https://seldo.com" xmlUrl="https://seldo.com/rss.xml" />
+<outline type="rss" text="Andrej Karpathy" title="Andrej Karpathy" htmlUrl="https://karpathy.bearblog.dev/blog/" xmlUrl="https://karpathy.bearblog.dev/feed/" />
+<outline type="rss" text="Brandon Thomas" title="Brandon Thomas" htmlUrl="https://brand.io/articles" xmlUrl="" />
+<outline type="rss" text="Jeff Iannucci" title="The Desert DBA" htmlUrl="https://desertdba.com" xmlUrl="https://desertdba.com/feed/" />
+<outline type="rss" text="Geoffrey Huntley" title="Geoffrey Huntley" htmlUrl="https://ghuntley.com" xmlUrl="https://ghuntley.com/rss/" />
 </outline>
 </body>
 </opml>
