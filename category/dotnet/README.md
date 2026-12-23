@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-23 [bartwullems](../../blog/bartwullems.md)</small>  
+<small>[Visual Studio 2026 builds on Azure DevOps Server](https://bartwullems.blogspot.com/2026/12/visual-studio-2026-builds-on-azure.html)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-23 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[VS Code Gets New Claude Models with Major Gains in Computer Use](https://visualstudiomagazine.com/articles/2026/12/22/vs-code-gets-new-claude-models-with-major-gains-in-computer-use.aspx)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-16 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
 <small>[OpenSilver 3.4 Brings 104 New WPF APIs to the Browser](https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-16 [bartwullems](../../blog/bartwullems.md)</small>  
-<small>[To decide or not to decide. That is the question](https://bartwullems.blogspot.com/2026/12/to-decide-or-not-to-decide-that-is.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-15 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>
