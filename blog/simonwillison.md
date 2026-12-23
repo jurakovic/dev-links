@@ -8,6 +8,11 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-23 [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)</small>  
+<small>2026-12-22 [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)</small>  
+<small>2026-12-22 [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)</small>  
+<small>2026-12-22 [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)</small>  
+<small>2026-12-22 [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)</small>  
 <small>2026-12-21 [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)</small>  
 <small>2026-12-21 [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)</small>  
 <small>2026-12-21 [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)</small>  
@@ -53,10 +58,5 @@
 <small>2026-12-10 [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)</small>  
 <small>2026-12-09 [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)</small>  
 <small>2026-12-09 [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)</small>  
-<small>2026-12-09 [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)</small>  
-<small>2026-12-09 [Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)</small>  
-<small>2026-12-09 [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)</small>  
-<small>2026-12-09 [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)</small>  
-<small>2026-12-09 [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

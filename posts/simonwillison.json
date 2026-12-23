@@ -1,5 +1,35 @@
 [
   {
+    "title": "Fetching and streaming user-provided URLs with safehttpx",
+    "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+    "pubDate": "2026-12-21T04:55:00+00:00",
+    "date": "2026-12-23T05:01:33+00:00"
+  },
+  {
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "pubDate": "2026-12-22T23:58:27+00:00",
+    "date": "2026-12-22T23:58:27+00:00"
+  },
+  {
+    "title": "datasette-export-database 0.3a3",
+    "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "pubDate": "2026-12-22T23:57:20+00:00",
+    "date": "2026-12-22T23:57:20+00:00"
+  },
+  {
+    "title": "llm-anthropic 0.32",
+    "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "pubDate": "2026-12-22T23:53:09+00:00",
+    "date": "2026-12-22T23:53:09+00:00"
+  },
+  {
+    "title": "asgi-gzip 0.4",
+    "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "pubDate": "2026-12-22T23:49:26+00:00",
+    "date": "2026-12-22T23:49:26+00:00"
+  },
+  {
     "title": "Quoting Artificial Analysis",
     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
     "pubDate": "2026-12-21T23:59:32+00:00",
@@ -268,35 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
     "pubDate": "2026-12-09T22:58:54+00:00",
     "date": "2026-12-09T22:58:54+00:00"
-  },
-  {
-    "title": "datasette-llama-server 0.1a0",
-    "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-    "pubDate": "2026-12-09T22:49:53+00:00",
-    "date": "2026-12-09T22:49:53+00:00"
-  },
-  {
-    "title": "Datasette release notes to Markdown",
-    "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-    "pubDate": "2026-12-07T02:22:36+00:00",
-    "date": "2026-12-09T17:01:28+00:00"
-  },
-  {
-    "title": "datasette 0.65.7",
-    "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-    "pubDate": "2026-12-08T03:34:43+00:00",
-    "date": "2026-12-09T11:01:18+00:00"
-  },
-  {
-    "title": "datasette 1.0a48",
-    "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-    "pubDate": "2026-12-09T05:52:48+00:00",
-    "date": "2026-12-09T05:52:48+00:00"
-  },
-  {
-    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-    "pubDate": "2026-12-09T04:01:29+00:00",
-    "date": "2026-12-09T04:01:29+00:00"
   }
 ]
