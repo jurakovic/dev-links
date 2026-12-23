@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-23 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
+<small>[TypeScript 7.1 Ships With the API That 7.0 Left Out](https://visualstudiomagazine.com/articles/2026/12/23/typescript-7-1-ships-with-the-api-that-7-0-left-out.aspx)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-23 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[Visual Studio 2026 builds on Azure DevOps Server](https://bartwullems.blogspot.com/2026/12/visual-studio-2026-builds-on-azure.html)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blogspot.png) <small>2026-12-17 [bartwullems](../../blog/bartwullems.md)</small>  
 <small>[What did my agent just do?](https://bartwullems.blogspot.com/2026/12/what-did-my-agent-just-do.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/visualstudiomagazine.png) <small>2026-12-16 [visualstudiomagazine](../../blog/visualstudiomagazine.md)</small>  
-<small>[OpenSilver 3.4 Brings 104 New WPF APIs to the Browser](https://visualstudiomagazine.com/articles/2026/12/16/opensilver-3-4-brings-104-new-wpf-apis-to-the-browser.aspx)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-15 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>

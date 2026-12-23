@@ -1,5 +1,11 @@
 [
   {
+    "title": "TypeScript 7.1 Ships With the API That 7.0 Left Out",
+    "link": "https://visualstudiomagazine.com/articles/2026/12/23/typescript-7-1-ships-with-the-api-that-7-0-left-out.aspx",
+    "pubDate": "2026-12-23T21:46:00+00:00",
+    "date": "2026-12-23T21:46:00+00:00"
+  },
+  {
     "title": "VS Code Gets New Claude Models with Major Gains in Computer Use",
     "link": "https://visualstudiomagazine.com/articles/2026/12/22/vs-code-gets-new-claude-models-with-major-gains-in-computer-use.aspx",
     "pubDate": "2026-12-23T01:03:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://visualstudiomagazine.com/articles/2026/10/28/directx-raytracing-preview-targets-large-dynamic-game-worlds.aspx",
     "pubDate": "2026-10-28T22:12:00+00:00",
     "date": "2026-10-28T22:12:00+00:00"
-  },
-  {
-    "title": "DirectX Agility SDK Adds Retail GPU Diagnostics, Previews New Raytracing",
-    "link": "https://visualstudiomagazine.com/articles/2026/10/28/directx-agility-sdk-adds-retail-gpu-diagnostics-previews-new-raytracing.aspx",
-    "pubDate": "2026-10-28T22:09:00+00:00",
-    "date": "2026-10-28T22:09:00+00:00"
   }
 ]
