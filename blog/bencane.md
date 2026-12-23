@@ -8,6 +8,7 @@
 
 <small>Has been a Distinguished Engineer at American Express, working on the architecture of its payments platform. Short posts on distributed systems, reliability and architecture: timeouts, retries, queues, latency and gRPC.</small>
 
+<small>2026-12-23 [A Cell Is an Isolation Boundary](https://bencane.com/posts/2026-12-23-a-cell-is-an-isolation-boundary/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-12-16 [Autoscaling Down Needs Graceful Shutdown](https://bencane.com/posts/2026-12-16-autoscaling-down-needs-graceful-shutdown/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-12-09 [Influence is an engineering skill](https://bencane.com/posts/2026-12-09-influence-is-an-engineering-skill/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  
 <small>2026-12-02 [Designing for Migration](https://bencane.com/posts/2026-12-02-designing-for-migration/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>  

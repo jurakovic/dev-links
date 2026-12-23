@@ -1,5 +1,11 @@
 [
   {
+    "title": "A Cell Is an Isolation Boundary",
+    "link": "https://bencane.com/posts/2026-12-23-a-cell-is-an-isolation-boundary/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link",
+    "pubDate": "2026-12-23T13:00:00+00:00",
+    "date": "2026-12-23T13:00:00+00:00"
+  },
+  {
     "title": "Autoscaling Down Needs Graceful Shutdown",
     "link": "https://bencane.com/posts/2026-12-16-autoscaling-down-needs-graceful-shutdown/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link",
     "pubDate": "2026-12-16T13:00:00+00:00",

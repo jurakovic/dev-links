@@ -1,5 +1,11 @@
 [
   {
+    "title": "Mind the gap: Closing the AI trust gap for developers",
+    "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+    "pubDate": "2026-12-23T16:59:22+00:00",
+    "date": "2026-12-23T16:59:22+00:00"
+  },
+  {
     "title": "Coding agents are giving everyone decision fatigue",
     "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
     "pubDate": "2026-12-22T15:14:37+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/",
     "pubDate": "2026-10-22T16:37:39+00:00",
     "date": "2026-10-22T16:37:39+00:00"
-  },
-  {
-    "title": "Building Immersive Virtual Economies: An Introduction to KursarScript (KSPL)",
-    "link": "https://stackoverflow.blog/2026/10/21/building-immersive-virtual-economies-an-introduction-to-kursarscript-kspl/",
-    "pubDate": "2026-10-21T16:26:42+00:00",
-    "date": "2026-10-21T16:26:42+00:00"
   }
 ]
