@@ -8,9 +8,12 @@ function update() {
   # Fetch and parse feed into a variable: every item, fix_post_times.js keeps the newest MAX_POSTS
   new_json=$(curl -Ss -k -L "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0' | \
   yq -p=xml -o=json '
-    (
+    # An array even if the feed has a single item, which yq reads as a map
+    [
       .rss.channel.item // .feed.entry
-    )
+    ]
+    | flatten(1)
+    | map(select(. != null))
     | select(length > 0)
     | map({
         "title": (
@@ -35,7 +38,7 @@ function update() {
       })
   ')
 
-  if [ $? -ne 0 ] || [ -z "$new_json" ] || [ "$new_json" = "null" ]; then
+  if [ $? -ne 0 ] || [ -z "$new_json" ] || [ "$new_json" = "null" ] || [ "$new_json" = "[]" ]; then
     echo "  [ERROR] Failed to process $id ($feed)"
     return
   fi

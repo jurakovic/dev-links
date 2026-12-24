@@ -241,7 +241,7 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
    3. The restored files are deleted.
    4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
 
-A feed that fails to download or parse is logged as `[ERROR] Failed to process <id> (<feed>)` and keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download or parse, or has no items, is logged as `[ERROR] Failed to process <id> (<feed>)` and keeps its old file. The run still succeeds, so check the logs for these.
 
 ### Deploy GitHub Pages
 
@@ -356,13 +356,13 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
 2. Reads the newest `date` across all `posts/*.json`, once, before any feed is updated. This "newest listed" date goes to fix_post_times.js to detect lagged posts.
 3. For each feed:
    1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors.
-   2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
+   2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, as a list even if there is only one (yq reads a single element as a map, not an array), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML.
       - `link`: Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
       - `pubDate`: RSS `pubDate`, then Atom `published`, then `updated`.
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.
-   5. On any failure, prints `[ERROR]` and leaves the file as it was.
+   5. On any failure, or if the feed has no items, prints `[ERROR]` and leaves the file as it was.
 
 ### fix_post_times.js
 
