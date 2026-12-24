@@ -202,7 +202,7 @@ One file per blog with a feed, created on the first successful fetch. An array o
 
 | Field     | Meaning |
 |-----------|---------|
-| `title`   | From the feed, refreshed on every run. |
+| `title`   | From the feed, refreshed on every run. `""` if the feed item has no title. |
 | `link`    | From the feed. Identifies the post: a stored link keeps its stored dates. |
 | `pubDate` | The feed's date, normalized to ISO 8601 UTC: the same instant, in one format. Kept as the raw feed value only if it can't be parsed. Never changed after the post is first stored. Nothing displays it. |
 | `date`    | What dev-news sorts and displays by, in ISO 8601 UTC. Every post has one. Usually the same as `pubDate`; the time the post was first seen when the feed's date can't be used as is (see [fix_post_times.js](#fix_post_timesjs)). |
@@ -357,7 +357,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
 3. For each feed:
    1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, as a list even if there is only one (yq reads a single element as a map, not an array), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
-      - `title`: plain text, text next to attributes (`+content`), or XHTML.
+      - `title`: plain text, text next to attributes (`+content`), or XHTML. An empty or missing title comes out as an object, which fix_post_times.js replaces with `""`.
       - `link`: Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
       - `pubDate`: RSS `pubDate`, then Atom `published`, then `updated`.
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date.
@@ -370,7 +370,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
 echo "$posts_json" | node src/fix_post_times.js posts/<id>.json [newest-listed]
 ```
 
-Takes freshly fetched posts on stdin, compares them with the stored file, and prints the posts with `pubDate` normalized and `date` set.
+Takes freshly fetched posts on stdin, compares them with the stored file, and prints the posts with `pubDate` normalized and `date` set. A title that isn't a string, incoming or stored, becomes `""`.
 
 **The problem.** Feed dates can't be trusted as they are:
 
@@ -394,7 +394,7 @@ Takes freshly fetched posts on stdin, compares them with the stored file, and pr
 - **Lagged** means older than the newest listed date, at most `MAX_LAG_DAYS` (3) days old, the feed is tracked, and the post isn't backfill.
 - **Tracked** means at least one incoming post is already stored. A feed that is new, whose links all changed, or that rolled over completely since its last successful fetch (a short feed after a few failed runs) is not tracked: its posts are treated as historical and keep their own dates, so adding a blog doesn't fill the top of dev-news with old posts.
 - **Backfill** means a new post that a tracked feed lists after the last stored post it lists: an older post, read because more of the feed is read than was stored, not one the feed showed late. It skips the lag check and keeps its feed date, or is dropped if it has none (paulgraham's feed has no dates at all). Genuinely new posts appear above the stored ones. This covers the deeper part of every feed when it is first read, and the posts of a feed longer than 50 that the cap drops on every run.
-- **Missing posts and the cap.** In a tracked feed, stored posts the feed no longer returns are kept, so a post that drops out and comes back keeps its dates instead of being seen as new. Everything is then sorted by `date` and cut to the newest `MAX_POSTS` (50). A blog's stored list grows run by run until it reaches 50, even if its feed returns only a few items. An untracked feed with a stored file keeps its stored posts too, so the stored list isn't lost, except those it lists again under a new link: a stored post whose title an incoming post has is dropped, so it isn't kept twice.
+- **Missing posts and the cap.** In a tracked feed, stored posts the feed no longer returns are kept, so a post that drops out and comes back keeps its dates instead of being seen as new. Everything is then sorted by `date` and cut to the newest `MAX_POSTS` (50). A blog's stored list grows run by run until it reaches 50, even if its feed returns only a few items. An untracked feed with a stored file keeps its stored posts too, so the stored list isn't lost, except those it lists again under a new link: a stored post whose title an incoming post has is dropped, so it isn't kept twice. An untitled post matches no stored one by title, so stored untitled posts are kept, even those the feed lists again under a new link.
 
 The header comment in `src/fix_post_times.js` has the full rules with an example for each case.
 
@@ -411,10 +411,10 @@ Generates the news page, the category pages and the blog pages into its output f
 2. Takes the 5 newest posts of each (`NEWS_POSTS_PER_BLOG`) for the news and category pages, and sorts them by `date`, newest first.
 3. Writes the news page, `README.md`, with the 100 newest of them:
    1. A breadcrumb back to dev-links and dev-blogs, with the `top` anchor.
-   2. Each post as two lines: favicon, date (`YYYY-MM-DD`), blog ID and category tag, then the title linked to the post. The blog ID links to its blog page, `blog/<id>.md`, and the tag to its category page, `category/<slug>/README.md`. In titles, the Markdown characters `*`, `_`, `` ` ``, `[`, `]` and `|` are escaped (`|` for the blog page header, step 5, which kramdown would otherwise read as a table row on the site), `<` and `>` become entities, and `{` and `}` become `&#123;` and `&#125;`, so Liquid doesn't read template tags in titles on the site.
+   2. Each post as two lines: favicon, date (`YYYY-MM-DD`), blog ID and category tag, then the title linked to the post, `(untitled)` if it is empty. The blog ID links to its blog page, `blog/<id>.md`, and the tag to its category page, `category/<slug>/README.md`. In titles, the Markdown characters `*`, `_`, `` ` ``, `[`, `]` and `|` are escaped (`|` for the blog page header, step 5, which kramdown would otherwise read as a table row on the site), `<` and `>` become entities, and `{` and `}` become `&#123;` and `&#125;`, so Liquid doesn't read template tags in titles on the site.
    3. An "↑ Top" link.
 4. Deletes `category/` and writes `category/<slug>/README.md` for every category with posts: the 100 newest posts of its blogs, in the same form but without the tag, under a breadcrumb that also links back to the news page (`../../README.md`). Deleting first means a renamed or emptied category leaves no stale page. Posts whose blog has no known category are on no category page.
-5. Deletes `blog/` and writes `blog/<id>.md` for every posts file with posts: a breadcrumb that also links back to the news page (`../README.md`), a header with the blog's icon, `author | title` (either one alone if the other is empty), escaped like the titles and linked to its `url`, and its category tag, then the blog's `description`, if it has one, as a paragraph in `<small>` (the size of the post lines), escaped like the titles, then every stored post as one line, newest first: date and title linked to the post. A blog no longer in `blogs.json` gets the blank icon and its ID, unlinked, and no description. Deleting first means a removed posts file leaves no stale page.
+5. Deletes `blog/` and writes `blog/<id>.md` for every posts file with posts: a breadcrumb that also links back to the news page (`../README.md`), a header with the blog's icon, `author | title` (either one alone if the other is empty), escaped like the titles and linked to its `url`, and its category tag, then the blog's `description`, if it has one, as a paragraph in `<small>` (the size of the post lines), escaped like the titles, then every stored post as one line, newest first: date and title linked to the post, `(untitled)` if it is empty. A blog no longer in `blogs.json` gets the blank icon and its ID, unlinked, and no description. Deleting first means a removed posts file leaves no stale page.
 
 Links to master content (the breadcrumbs' dev-links and dev-blogs, and favicons) go through `bases(depth)`, where `depth` is the page's folder depth below the output folder: 0 for the news page, 1 for a blog page, 2 for a category page. It returns a page base and a favicon base:
 
@@ -439,6 +439,7 @@ Runs in the Pages build, after the dev-news files are copied in and gen_news.js 
 
 - The "All Posts" link is relative to the page: `news/blog/<id>.html` in `README.md`, `../news/blog/<id>.html` in `blogs/README.md`. It is added only if `news/blog/<id>.md` exists, so a run without `gen_news.js --site` first leaves it out.
 - It all stays on one line so kramdown treats it as a single raw HTML block.
+- An empty title shows as `(untitled)`.
 - Titles and links are HTML-escaped, curly braces included, so Liquid doesn't read template tags in titles.
 - Dates are in UTC.
 - A div with no posts file or no posts is left empty. On master, where there is no `posts/`, the script changes nothing.
@@ -524,7 +525,7 @@ The first fetch of a new feed keeps the feed's own dates, so its posts sort by t
 
 ### Change or remove a blog
 
-- **New feed URL.** If the new feed's post links differ from the stored ones, the feed is not tracked for that run and its posts keep their feed dates. Stored posts the new feed doesn't list again (by title) are kept.
+- **New feed URL.** If the new feed's post links differ from the stored ones, the feed is not tracked for that run and its posts keep their feed dates. Stored posts the new feed doesn't list again (by title) are kept, untitled ones always.
 - **Removed blog, changed ID, or removed feed.** `posts/<old-id>.json` stays on dev-news, and gen_news.js still lists its posts until newer posts push them out of the newest 100. If the ID is still in `blogs.json`, they also stay on its category page. Its blog page `blog/<old-id>.md` stays as long as the posts file does, and goes with it on the next run. If the ID is gone from `blogs.json`, they show with the blank icon and no tag. Delete the file on dev-news to remove them right away.
 
 ### Add a category

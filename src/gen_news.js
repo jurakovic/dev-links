@@ -105,6 +105,9 @@ const escTitle = s => s
     .replace(/\{/g, '&#123;')
     .replace(/\}/g, '&#125;');
 
+// A post's title, escaped, or (untitled) if it has none, so there is still a link to click
+const postTitle = post => escTitle(typeof post.title === 'string' && post.title.trim() ? post.title : '(untitled)');
+
 // Breadcrumb back to dev-links and dev-blogs, with the `top` anchor; `current` ends it
 function breadcrumb(base, current) {
     return `<a name="top"></a>[dev-links](${base.page}/README.md#content)  \n` +
@@ -121,7 +124,7 @@ function renderPost(post, base, tagHref, blogHref) {
     const tag = CATEGORY_TAGS[categoryMap[post.feed]];
     const tagStr = tag && tagHref ? ` ${tagLink(tag, tagHref(tag))}` : '';
     return `![icon](${base.favicon}${icon}.png) <small>${formatDate(post.date)} [${post.feed}](${blogHref(post.feed)})${tagStr}</small>  \n` +
-           `<small>[${escTitle(post.title)}](${post.link})</small>\n\n`;
+           `<small>[${postTitle(post)}](${post.link})</small>\n\n`;
 }
 
 function writePage(file, md) {
@@ -181,7 +184,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     let page = `\n${breadcrumb(base, `[*dev-news*](../README.md) / ***${id}***`)}\n* * *\n\n${header}\n\n`;
     if (blog && blog.description) page += `<small>${escTitle(blog.description)}</small>\n\n`;
     for (const post of posts) {
-        page += `<small>${formatDate(post.date)} [${escTitle(post.title)}](${post.link})</small>  \n`;
+        page += `<small>${formatDate(post.date)} [${postTitle(post)}](${post.link})</small>  \n`;
     }
     page += `\n<sub><a href="#top">↑ Top</a></sub>\n`;
     writePage(path.join(BLOG_DIR, `${id}.md`), page);

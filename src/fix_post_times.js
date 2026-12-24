@@ -115,7 +115,13 @@
 // An untracked feed with a stored file (its links changed, or a short feed rolled over
 // completely since the last successful fetch) keeps its stored posts too, so the stored
 // archive isn't lost, except those it lists again under a new link: a stored post whose
-// title an incoming post has is dropped, so the post isn't kept twice.
+// title an incoming post has is dropped, so the post isn't kept twice. An untitled post
+// (below) is matched by no title, as two of them needn't be the same post, so it is kept.
+//
+// UNTITLED POSTS
+// --------------
+// A feed item with an empty or missing <title> is valid. yq gives an object as its title.
+// A title that isn't a string, incoming or stored, is written as "", so title is always a string.
 //
 // FILE READ SAFETY
 // ----------------
@@ -135,7 +141,8 @@
 //   argv2:  path to the existing posts/<id>.json file for this feed
 //   argv3:  newest date listed on dev-news before this run (any parseable date);
 //           if left out, lagged posts are not detected
-//   stdout: JSON array of posts with pubDate normalized and date set, newest first, at most MAX_POSTS
+//   stdout: JSON array of posts with pubDate normalized, date set and title a string, newest first,
+//           at most MAX_POSTS
 //   stderr: error messages if stdin is not valid JSON or not an array
 //
 
@@ -164,6 +171,11 @@ for (const post of existing) {
     if (post.link) {
         stored[post.link] = post;
     }
+}
+
+// The title if it is a string, else '' (yq gives an object for an empty or missing <title>)
+function cleanTitle(title) {
+    return typeof title === 'string' ? title : '';
 }
 
 const now = new Date();
@@ -240,6 +252,8 @@ process.stdin.on('end', () => {
         process.exit(1);
     }
 
+    posts = posts.map(post => ({ ...post, title: cleanTitle(post.title) }));
+
     // Tracked feed: at least one incoming post is already stored. Otherwise all posts are new
     // (feed just added, or its links changed) and are treated as historical.
     const tracked = posts.some(post => stored[post.link]);
@@ -265,11 +279,11 @@ process.stdin.on('end', () => {
     // Keep stored posts the feed no longer returns, then keep the newest MAX_POSTS (see MISSING POSTS AND THE CAP).
     // In an untracked feed, not those it lists again under a new link (same title), so none is kept twice.
     const fetched = new Set(posts.map(post => post.link));
-    const fetchedTitles = new Set(posts.map(post => JSON.stringify(post.title))); // titles can be objects
+    const fetchedTitles = new Set(posts.map(post => post.title).filter(Boolean)); // untitled posts match none
     const missing = existing
         .filter(post => stored[post.link] && !fetched.has(post.link) &&
-                        (tracked || !fetchedTitles.has(JSON.stringify(post.title))))
-        .map(post => ({ ...post, pubDate: normalizePubDate(post.pubDate) }));
+                        (tracked || !fetchedTitles.has(cleanTitle(post.title))))
+        .map(post => ({ ...post, title: cleanTitle(post.title), pubDate: normalizePubDate(post.pubDate) }));
     const kept = [...result, ...missing]
         .sort((a, b) => sortTime(b) - sortTime(a))
         .slice(0, MAX_POSTS);

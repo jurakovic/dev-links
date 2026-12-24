@@ -39,7 +39,8 @@ function formatDate(date) {
 function renderPosts(items, allPostsHref) {
     let lis = items.map(item => {
         const dateStr = formatDate(item.date); // set by fix_post_times.js
-        const text = dateStr ? `${dateStr} ${item.title}` : item.title;
+        const title = typeof item.title === 'string' && item.title.trim() ? item.title : '(untitled)';
+        const text = dateStr ? `${dateStr} ${title}` : title;
         return `<li><span>›</span><a href="${escHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escHtml(text)}</a></li>`;
     }).join('');
     if (allPostsHref) lis += `<li><span>›</span><a href="${escHtml(allPostsHref)}">All Posts</a></li>`;
