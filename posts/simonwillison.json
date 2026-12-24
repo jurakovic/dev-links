@@ -1,5 +1,11 @@
 [
   {
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "pubDate": "2026-12-23T23:55:15+00:00",
+    "date": "2026-12-23T23:55:15+00:00"
+  },
+  {
     "title": "Quoting Boris Cherny",
     "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
     "pubDate": "2026-12-23T10:29:47+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/10/donate/",
     "pubDate": "2026-12-10T01:39:20+00:00",
     "date": "2026-12-10T01:39:20+00:00"
-  },
-  {
-    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-    "pubDate": "2026-12-09T23:56:27+00:00",
-    "date": "2026-12-09T23:56:27+00:00"
   }
 ]

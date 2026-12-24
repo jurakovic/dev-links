@@ -5,6 +5,9 @@
 * * *
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-23 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-23 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-23 [simonwillison](../../blog/simonwillison.md)</small>  
@@ -15,9 +18,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-22 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-22 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-22 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>
