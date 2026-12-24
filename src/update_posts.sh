@@ -5,9 +5,17 @@ function update() {
   feed=$2
   echo "Processing feed: $id"
 
-  # Fetch and parse feed into a variable: every item, fix_post_times.js keeps the newest MAX_POSTS
-  new_json=$(curl -Ss -k -L "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0' | \
-  yq -p=xml -o=json '
+  # Download the feed into a variable, giving up on one that stalls. Piped straight into yq, curl's exit
+  # status would be lost, and it would be left to yq to reject a feed cut off halfway.
+  xml=$(curl -Ss -k -L --connect-timeout 15 --max-time 60 "$feed" -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0')
+
+  if [ $? -ne 0 ] || [ -z "$xml" ]; then
+    echo "  [ERROR] Failed to download $id ($feed)"
+    return
+  fi
+
+  # Parse it into a variable: every item, fix_post_times.js keeps the newest MAX_POSTS
+  new_json=$(printf '%s' "$xml" | yq -p=xml -o=json '
     # An array even if the feed has a single item, which yq reads as a map
     [
       .rss.channel.item // .feed.entry

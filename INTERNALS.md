@@ -241,7 +241,7 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
    3. The restored files are deleted.
    4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
 
-A feed that fails to download or parse, or has no items, is logged as `[ERROR] Failed to process <id> (<feed>)` and keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download, one that times out included, is logged as `[ERROR] Failed to download <id> (<feed>)`. One that fails to parse, such as an HTTP error page, or has no items, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
 
 ### Deploy GitHub Pages
 
@@ -355,7 +355,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
 1. Changes to `posts/`.
 2. Reads the newest `date` across all `posts/*.json`, once, before any feed is updated. This "newest listed" date goes to fix_post_times.js to detect lagged posts.
 3. For each feed:
-   1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors.
+   1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors. Feeds are fetched one after another, so a stalled one would block the rest: curl gives up if connecting takes longer than 15 seconds (`--connect-timeout`) or the whole download longer than 60 (`--max-time`). If curl fails, for this or any other reason, or the response is empty, prints `[ERROR] Failed to download` and goes on to the next feed.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, as a list even if there is only one (yq reads a single element as a map, not an array), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML. An empty or missing title comes out as an object, which fix_post_times.js replaces with `""`.
       - `link`: Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.

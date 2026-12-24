@@ -37,7 +37,7 @@
 // This script sits in the pipeline between yq (XML extraction) and the file write
 // in update_posts.sh:
 //
-//   curl | yq | [this script] | write to file
+//   curl → yq → [this script] → write to file
 //
 // It receives a JSON array of freshly fetched posts on stdin, reads the currently
 // stored posts file for that feed, and for each incoming post applies one of three
