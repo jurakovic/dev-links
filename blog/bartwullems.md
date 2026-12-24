@@ -8,6 +8,7 @@
 
 <small>Belgian application architect and Microsoft MVP. Short, practical notes on ASP.NET Core, Azure DevOps, authentication (ADFS, Entra ID), logging, and AI coding tools and MCP.</small>
 
+<small>2026-12-24 [Building a ‘live’ configuration resource with Aspire](https://bartwullems.blogspot.com/2026/12/building-live-configuration-resource.html)</small>  
 <small>2026-12-23 [Visual Studio 2026 builds on Azure DevOps Server](https://bartwullems.blogspot.com/2026/12/visual-studio-2026-builds-on-azure.html)</small>  
 <small>2026-12-22 [Content exclusions didn't keep my secrets away from Copilot. SOPS did.](https://bartwullems.blogspot.com/2026/12/content-exclusions-didnt-keep-my.html)</small>  
 <small>2026-12-21 [Revenge of the Monolith](https://bartwullems.blogspot.com/2026/12/revenge-of-monolith.html)</small>  
