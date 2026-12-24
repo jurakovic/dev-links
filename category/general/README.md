@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-24 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Solstice](https://third-bit.com/2026/12/24/solstice/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-22 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Significance](https://newsletter.kentbeck.com/p/human-need-significance)</small>
 
@@ -45,9 +48,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-16 [swizec](../../blog/swizec.md)</small>  
 <small>[Interview about AI agents, code review, and Owning What You Ship](https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-16 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Four Tables on the Danforth](https://third-bit.com/2026/12/16/four-tables-on-the-danforth/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-16 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Tired: Build/Buy, Wired: Own/Rent](https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent)</small>

@@ -1,5 +1,17 @@
 [
   {
+    "title": "“It builds” is not “it's trustworthy”",
+    "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+    "pubDate": "2026-12-23T21:59:06+00:00",
+    "date": "2026-12-24T17:01:39+00:00"
+  },
+  {
+    "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+    "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+    "pubDate": "2026-12-24T16:20:18+00:00",
+    "date": "2026-12-24T16:20:18+00:00"
+  },
+  {
     "title": "Mind the gap: Closing the AI trust gap for developers",
     "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
     "pubDate": "2026-12-23T16:59:22+00:00",
@@ -286,17 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/23/rumors-of-the-saas-demise-are-greatly-exaggerated/",
     "pubDate": "2026-10-23T07:40:00+00:00",
     "date": "2026-10-23T07:40:00+00:00"
-  },
-  {
-    "title": "The Regression Tests Nobody Writes: Capturing How Software Actually Behaves",
-    "link": "https://stackoverflow.blog/2026/10/22/the-regression-tests-nobody-writes-capturing-how-software-actually-behaves/",
-    "pubDate": "2026-10-22T19:37:29+00:00",
-    "date": "2026-10-22T19:37:29+00:00"
-  },
-  {
-    "title": "Is AI really reshaping the developer market?",
-    "link": "https://stackoverflow.blog/2026/10/22/is-ai-really-reshaping-the-developer-market/",
-    "pubDate": "2026-10-22T16:37:39+00:00",
-    "date": "2026-10-22T16:37:39+00:00"
   }
 ]
