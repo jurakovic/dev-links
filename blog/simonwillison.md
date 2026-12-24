@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-24 [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)</small>  
 <small>2026-12-23 [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)</small>  
 <small>2026-12-23 [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)</small>  
 <small>2026-12-23 [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-12-10 [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)</small>  
 <small>2026-12-10 [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)</small>  
 <small>2026-12-10 [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)</small>  
-<small>2026-12-10 [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

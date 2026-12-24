@@ -1,5 +1,11 @@
 [
   {
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "pubDate": "2026-12-24T22:58:15+00:00",
+    "date": "2026-12-24T22:58:15+00:00"
+  },
+  {
     "title": "Datasette Edit (Datasette Advent Day 23)",
     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
     "pubDate": "2026-12-23T23:55:15+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
     "pubDate": "2026-12-10T07:35:15+00:00",
     "date": "2026-12-10T07:35:15+00:00"
-  },
-  {
-    "title": "PSF Fundraiser campaign for 2026",
-    "link": "https://simonwillison.net/2026/Dec/10/donate/",
-    "pubDate": "2026-12-10T01:39:20+00:00",
-    "date": "2026-12-10T01:39:20+00:00"
   }
 ]
