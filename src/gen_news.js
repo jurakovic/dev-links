@@ -108,6 +108,12 @@ const escTitle = s => s
 // A post's title, escaped, or (untitled) if it has none, so there is still a link to click
 const postTitle = post => escTitle(typeof post.title === 'string' && post.title.trim() ? post.title : '(untitled)');
 
+// A link to a post or blog with its curly braces percent-encoded, so Liquid doesn't interpret {{ }} / {% %} in it on
+// the site. A valid URL has them encoded anyway, so it opens the same page.
+const escLink = s => String(s)
+    .replace(/\{/g, '%7B')
+    .replace(/\}/g, '%7D');
+
 // Breadcrumb back to dev-links and dev-blogs, with the `top` anchor; `current` ends it
 function breadcrumb(base, current) {
     return `<a name="top"></a>[dev-links](${base.page}/README.md#content)  \n` +
@@ -124,7 +130,7 @@ function renderPost(post, base, tagHref, blogHref) {
     const tag = CATEGORY_TAGS[categoryMap[post.feed]];
     const tagStr = tag && tagHref ? ` ${tagLink(tag, tagHref(tag))}` : '';
     return `![icon](${base.favicon}${icon}.png) <small>${formatDate(post.date)} [${post.feed}](${blogHref(post.feed)})${tagStr}</small>  \n` +
-           `<small>[${postTitle(post)}](${post.link})</small>\n\n`;
+           `<small>[${postTitle(post)}](${escLink(post.link)})</small>\n\n`;
 }
 
 function writePage(file, md) {
@@ -175,7 +181,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     let header = `![icon](${base.favicon}${iconMap[id] || 'blank'}.png) `;
     if (blog) {
         const name = escTitle([blog.author, blog.title].filter(Boolean).join(' | ') || id);
-        header += blog.url ? `[${name}](${blog.url})` : name;
+        header += blog.url ? `[${name}](${escLink(blog.url)})` : name;
         const tag = CATEGORY_TAGS[blog.category];
         if (tag) header += ` ${tagLink(tag, `../category/${tag.slug}/README.md`)}`;
     } else {
@@ -184,7 +190,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     let page = `\n${breadcrumb(base, `[*dev-news*](../README.md) / ***${id}***`)}\n* * *\n\n${header}\n\n`;
     if (blog && blog.description) page += `<small>${escTitle(blog.description)}</small>\n\n`;
     for (const post of posts) {
-        page += `<small>${formatDate(post.date)} [${postTitle(post)}](${post.link})</small>  \n`;
+        page += `<small>${formatDate(post.date)} [${postTitle(post)}](${escLink(post.link)})</small>  \n`;
     }
     page += `\n<sub><a href="#top">↑ Top</a></sub>\n`;
     writePage(path.join(BLOG_DIR, `${id}.md`), page);
