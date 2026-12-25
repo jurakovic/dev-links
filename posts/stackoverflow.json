@@ -1,5 +1,11 @@
 [
   {
+    "title": "A Markdown file isn’t a guardrail",
+    "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+    "pubDate": "2026-12-25T05:40:00+00:00",
+    "date": "2026-12-25T05:40:00+00:00"
+  },
+  {
     "title": "“It builds” is not “it's trustworthy”",
     "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
     "pubDate": "2026-12-23T21:59:06+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/",
     "pubDate": "2026-10-27T07:40:00+00:00",
     "date": "2026-10-27T07:40:00+00:00"
-  },
-  {
-    "title": "Rumors of the SaaS demise are greatly exaggerated",
-    "link": "https://stackoverflow.blog/2026/10/23/rumors-of-the-saas-demise-are-greatly-exaggerated/",
-    "pubDate": "2026-10-23T07:40:00+00:00",
-    "date": "2026-10-23T07:40:00+00:00"
   }
 ]
