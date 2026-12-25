@@ -1,5 +1,11 @@
 [
   {
+    "title": "Reading Other People's Code Is a Skill",
+    "link": "https://barretblake.dev/posts/development/2026/12/reading-other-peoples-code/",
+    "pubDate": "2026-12-25T14:00:00+00:00",
+    "date": "2026-12-25T14:00:00+00:00"
+  },
+  {
     "title": "The Boring Stack Is Winning",
     "link": "https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/",
     "pubDate": "2026-12-18T13:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/06/power-automate-connector-azure-ai-document-intelligence/",
     "pubDate": "2025-06-06T14:36:25+00:00",
     "date": "2025-06-06T14:36:25+00:00"
-  },
-  {
-    "title": "Technical Debt - The Project Killer",
-    "link": "https://barretblake.dev/posts/development/2025/06/technical-debt-the-project-killer/",
-    "pubDate": "2025-06-02T13:55:39+00:00",
-    "date": "2025-06-02T13:55:39+00:00"
   }
 ]

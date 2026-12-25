@@ -8,6 +8,7 @@
 
 <small>.NET and Azure developer whose site also has podcasts and a "Silly Little Apps" section. Posts include a Multi-Tenant .NET series, self-hosted GitHub Actions runners, FastEndpoints, and who owns the architecture when AI writes the code.</small>
 
+<small>2026-12-25 [Reading Other People's Code Is a Skill](https://barretblake.dev/posts/development/2026/12/reading-other-peoples-code/)</small>  
 <small>2026-12-18 [The Boring Stack Is Winning](https://barretblake.dev/posts/development/2026/12/boring-stack-is-winning/)</small>  
 <small>2026-12-12 [C# Advent 2026 - The Train Under the Tree](https://barretblake.dev/posts/development/2026/12/csadvent2026-train-under-the-tree/)</small>  
 <small>2026-12-11 [Your Year in Code: A 2026 Retro](https://barretblake.dev/posts/development/2026/12/year-in-code-2026-retro/)</small>  
@@ -57,6 +58,5 @@
 <small>2025-06-20 [Power Automate Connectors = Azure Cognitive Service for Language](https://barretblake.dev/posts/development/2025/06/power-automate-connectors-azure-cognitive-service-for-language/)</small>  
 <small>2025-06-16 [Hugo, Github, and Azure Static Web Apps - Perfect For Blogs](https://barretblake.dev/posts/development/2025/06/hugo-github-azure-for-blogs/)</small>  
 <small>2025-06-06 [Power Automate Connector - Azure AI Document Intelligence](https://barretblake.dev/posts/development/2025/06/power-automate-connector-azure-ai-document-intelligence/)</small>  
-<small>2025-06-02 [Technical Debt - The Project Killer](https://barretblake.dev/posts/development/2025/06/technical-debt-the-project-killer/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
