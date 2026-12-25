@@ -1,5 +1,11 @@
 [
   {
+    "title": "AI is becoming a second brain at the expense of your first one",
+    "link": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+    "pubDate": "2026-12-25T15:00:00+00:00",
+    "date": "2026-12-25T23:01:45+00:00"
+  },
+  {
     "title": "A Markdown file isn’t a guardrail",
     "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
     "pubDate": "2026-12-25T05:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/28/delivering-controlled-and-concentrated-context/",
     "pubDate": "2026-10-28T14:55:00+00:00",
     "date": "2026-10-28T14:55:00+00:00"
-  },
-  {
-    "title": "Elevators, toasters, and the birth of Java",
-    "link": "https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/",
-    "pubDate": "2026-10-27T07:40:00+00:00",
-    "date": "2026-10-27T07:40:00+00:00"
   }
 ]
