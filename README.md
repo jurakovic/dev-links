@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-26 [swizec](blog/swizec.md) [<kbd class="tag tag-general">General</kbd>](category/general/README.md)</small>  
+<small>["impress me"](https://swizec.com/blog/impress-me)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-26 [third-bit](blog/third-bit.md) [<kbd class="tag tag-general">General</kbd>](category/general/README.md)</small>  
+<small>[Looking Ahead to 2027](https://third-bit.com/2026/12/26/looking-ahead-to-2027/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-26 [simonwillison](blog/simonwillison.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
 <small>[datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)</small>
 
@@ -196,9 +202,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-17 [brentozar](blog/brentozar.md) [<kbd class="tag tag-sql">SQL Server</kbd>](category/sql/README.md)</small>  
 <small>[The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage](https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-17 [third-bit](blog/third-bit.md) [<kbd class="tag tag-general">General</kbd>](category/general/README.md)</small>  
-<small>[Student Projects Winter 2017](https://third-bit.com/2026/12/16/student-projects-winter-2017/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-12-16 [willemvandenende](blog/willemvandenende.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
 <small>[Persona prompting for coding agents is no longer effective](http://willemvandenende.com/blog/engineering/persona-prompting-for-coding-agents-does-not-work)</small>
 
@@ -300,8 +303,5 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-09 [bencane](blog/bencane.md) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](category/systems-data/README.md)</small>  
 <small>[Influence is an engineering skill](https://bencane.com/posts/2026-12-09-influence-is-an-engineering-skill/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-09 [azuresqlblog](blog/azuresqlblog.md) [<kbd class="tag tag-sql">SQL Server</kbd>](category/sql/README.md)</small>  
-<small>[Azure SQL Managed Instance: Prepare for SQL Server 2022 update policy retirement](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-prepare-for-sql-server-2022-update/ba-p/4580379)</small>
 
 <sub><a href="#top">↑ Top</a></sub>

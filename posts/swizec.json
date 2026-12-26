@@ -1,5 +1,11 @@
 [
   {
+    "title": "\"impress me\"",
+    "link": "https://swizec.com/blog/impress-me",
+    "pubDate": "2026-12-26T00:00:00+00:00",
+    "date": "2026-12-26T23:01:38+00:00"
+  },
+  {
     "title": "Interview about AI agents, code review, and Owning What You Ship",
     "link": "https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship",
     "pubDate": "2026-12-16T00:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://swizec.com/blog/the-future-of-software-engineering-is-sre",
     "pubDate": "2026-01-24T00:00:00+00:00",
     "date": "2026-01-24T00:00:00+00:00"
-  },
-  {
-    "title": "A tough job market is the best time to start something",
-    "link": "https://swizec.com/blog/a-tough-job-market-is-the-best-time-to-start-something",
-    "pubDate": "2026-01-17T00:00:00+00:00",
-    "date": "2026-01-17T00:00:00+00:00"
   }
 ]
