@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-26 [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)</small>  
 <small>2026-12-26 [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)</small>  
 <small>2026-12-25 [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)</small>  
 <small>2026-12-25 [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-12-12 [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)</small>  
 <small>2026-12-11 [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)</small>  
 <small>2026-12-11 [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)</small>  
-<small>2026-12-10 [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

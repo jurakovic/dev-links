@@ -1,5 +1,11 @@
 [
   {
+    "title": "datasette-sparklines 0.1",
+    "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "pubDate": "2026-12-25T08:57:27+00:00",
+    "date": "2026-12-26T17:01:25+00:00"
+  },
+  {
     "title": "Quoting Sholto Douglas, Anthropic",
     "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
     "pubDate": "2026-12-26T05:10:47+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
     "pubDate": "2026-12-11T08:30:19+00:00",
     "date": "2026-12-11T08:30:19+00:00"
-  },
-  {
-    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-    "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-    "pubDate": "2026-12-10T23:29:13+00:00",
-    "date": "2026-12-10T23:29:13+00:00"
   }
 ]
