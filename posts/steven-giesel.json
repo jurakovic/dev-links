@@ -1,5 +1,11 @@
 [
   {
+    "title": "HttpClient gets QueryAsync in .NET 12",
+    "link": "https://steven-giesel.com/blogPost/7bb2bec5-16b3-4cda-a507-292fd108631f",
+    "pubDate": "2026-12-26T09:40:52+00:00",
+    "date": "2026-12-26T09:40:52+00:00"
+  },
+  {
     "title": "Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour",
     "link": "https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1",
     "pubDate": "2026-12-15T20:03:15+00:00",
@@ -292,11 +298,5 @@
     "link": "https://steven-giesel.com/blogPost/fea0b033-ccf5-4197-b62c-ffd8ca6d79c7",
     "pubDate": "2025-08-25T06:01:00+00:00",
     "date": "2025-08-25T06:01:00+00:00"
-  },
-  {
-    "title": "Two more LINQ extensions in dotnet 10",
-    "link": "https://steven-giesel.com/blogPost/5d88d808-03ac-431a-82fa-756b59b38a7d",
-    "pubDate": "2025-08-18T06:10:00+00:00",
-    "date": "2025-08-18T06:10:00+00:00"
   }
 ]

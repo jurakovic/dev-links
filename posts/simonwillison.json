@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "pubDate": "2026-12-26T05:10:47+00:00",
+    "date": "2026-12-26T05:10:47+00:00"
+  },
+  {
     "title": "Pelican brass band Christmas carols",
     "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
     "pubDate": "2026-12-25T15:45:33+00:00",
@@ -181,12 +187,6 @@
   },
   {
     "title": "Datasette Enrichments (Datasette Advent Day 16)",
-    "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-    "pubDate": "2026-12-16T23:54:15+00:00",
-    "date": "2026-12-16T23:54:15+00:00"
-  },
-  {
-    "title": "datasette-enrichments 0.7a0",
     "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
     "pubDate": "2026-12-16T23:54:15+00:00",
     "date": "2026-12-16T23:54:15+00:00"

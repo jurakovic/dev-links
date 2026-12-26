@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-26 [steven-giesel](../../blog/steven-giesel.md)</small>  
+<small>[HttpClient gets QueryAsync in .NET 12](https://steven-giesel.com/blogPost/7bb2bec5-16b3-4cda-a507-292fd108631f)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2026-12-25 [barretblake](../../blog/barretblake.md)</small>  
 <small>[Reading Other People's Code Is a Skill](https://barretblake.dev/posts/development/2026/12/reading-other-peoples-code/)</small>
 
@@ -126,9 +129,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-10 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[NCronJob - It got a dashboard and v5](https://steven-giesel.com/blogPost/ce7d36fb-3174-4d33-95e0-4a36cd2e6daf)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-11-08 [steven-giesel](../../blog/steven-giesel.md)</small>  
-<small>[What happens to a method that awaits forever?](https://steven-giesel.com/blogPost/bb0a8fdf-5cf6-481a-9d0d-7dc7578357a4)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/jimmybogard.png) <small>2026-11-05 [jimmybogard](../../blog/jimmybogard.md)</small>  
 <small>[AutoMapper 16.3.0 and 15.1.4 Released with Security Fixes](https://www.jimmybogard.com/automapper-16-3-0-and-15-1-4-released-with-security-fixes/)</small>
