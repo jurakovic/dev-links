@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-12-27 [daverupert](../../blog/daverupert.md)</small>  
+<small>[Vibe Check №44](https://daverupert.com/2026/12/vibe-check-44/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-27 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Email as Junk DNA](https://third-bit.com/2026/12/27/email-as-junk-dna/)</small>
 
@@ -120,9 +123,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-10-26 [daverupert](../../blog/daverupert.md)</small>  
 <small>[Arc-like automatic picture-in-picture in Chromium](https://daverupert.com/2026/10/arc-like-automatic-picture-in-picture-in-chromium/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-10-23 [daverupert](../../blog/daverupert.md)</small>  
-<small>[Bad at email](https://daverupert.com/2026/10/bad-at-email/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-10-20 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Coding Agents Guess Which Tests to Run. They Should Look It Up.](https://paulhammant.com/2026/10/20/agents-guess-which-tests-to-run/)</small>
