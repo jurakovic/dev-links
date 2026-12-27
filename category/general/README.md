@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-27 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Can I Fix Your Stairs?](https://third-bit.com/2026/12/26/can-i-fix-your-stairs/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-26 [swizec](../../blog/swizec.md)</small>  
 <small>["impress me"](https://swizec.com/blog/impress-me)</small>
 
@@ -36,9 +39,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-17 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-17 [third-bit](../../blog/third-bit.md)</small>  
-<small>[The Year That Was](https://third-bit.com/2026/12/17/the-year-that-was/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-17 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/)</small>
