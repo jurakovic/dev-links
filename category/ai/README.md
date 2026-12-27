@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-27 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)</small>
 
@@ -12,15 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-26 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-25 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-25 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-24 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-22 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>

@@ -8,6 +8,9 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2026-12-27 [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)</small>  
+<small>2026-12-27 [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)</small>  
+<small>2026-12-27 [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)</small>  
 <small>2026-12-26 [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)</small>  
 <small>2026-12-26 [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)</small>  
 <small>2026-12-25 [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-12-12 [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)</small>  
 <small>2026-12-12 [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)</small>  
 <small>2026-12-12 [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)</small>  
-<small>2026-12-12 [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)</small>  
-<small>2026-12-11 [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)</small>  
-<small>2026-12-11 [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

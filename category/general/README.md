@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-27 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Email as Junk DNA](https://third-bit.com/2026/12/27/email-as-junk-dna/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-27 [paulhammant](../../blog/paulhammant.md)</small>  
+<small>[Selling to Buying Styles Other Than Your Own](https://paulhammant.com/2026/12/27/selling-to-buying-styles-other-than-your-own/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-27 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)</small>
 
@@ -36,9 +42,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2026-12-19 [samwho](../../blog/samwho.md)</small>  
 <small>[1 year as an engineer in marketing](https://samwho.dev/1-year-in-marketing/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-19 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Bootstrapping](https://third-bit.com/2026/12/19/bootstrapping/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-17 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)</small>
@@ -129,9 +132,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nooneshappy.png) <small>2026-09-28 [nooneshappy](../../blog/nooneshappy.md)</small>  
 <small>[Anthropic’s Claude Max Plans Are Misleading at Best](https://nooneshappy.com/article/anthropics-claude-max-plans-are-misleading-at-best/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-09-27 [paulhammant](../../blog/paulhammant.md)</small>  
-<small>[BTRON, OLE, OpenDoc and the Web: Why Dumb Won](https://paulhammant.com/2026/09/27/btron-ole-opendoc-and-why-the-dumb-web-won/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/codinghorror.png) <small>2026-09-25 [codinghorror](../../blog/codinghorror.md)</small>  
 <small>[If we do not stop to help each other, what do we become?](https://blog.codinghorror.com/if-we-do-not-stop-to-help-each-other-what-do-we-become/)</small>
