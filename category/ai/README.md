@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-27 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
+<small>[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-26 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)</small>
 
@@ -102,9 +105,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-11-11 [ghuntley](../../blog/ghuntley.md)</small>  
 <small>[the answer to ai is engineering](https://ghuntley.com/answer/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-09 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
-<small>[AI and Irontown](https://lucumr.pocoo.org/2026/11/9/irontown/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-06 [anthropic](../../blog/anthropic.md)</small>  
 <small>[The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)</small>
