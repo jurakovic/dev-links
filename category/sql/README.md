@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-28 [brentozar](../../blog/brentozar.md)</small>  
+<small>[\[Video\] How to Think Like the SQL Server & PostgreSQL Engines](https://www.brentozar.com/archive/2026/12/video-how-to-think-like-the-sql-server-postgresql-engines/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-24 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Stack-ish: Fake Stack Overflow to Help You Play with Migrations](https://www.brentozar.com/archive/2026/12/stack-ish-fake-stack-overflow-to-help-you-play-with-migrations/)</small>
 
@@ -27,9 +30,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-17 [brentozar](../../blog/brentozar.md)</small>  
 <small>[The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage](https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-16 [brentozar](../../blog/brentozar.md)</small>  
-<small>[Microsoft’s Pricing Changes Just Line Up With Inflation, That’s All.](https://www.brentozar.com/archive/2026/12/microsofts-pricing-changes-just-line-up-with-inflation-thats-all/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-11 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Year in Review: Microsoft SQL updates in 2026](https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/)</small>

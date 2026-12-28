@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-28 [tidyfirst](../../blog/tidyfirst.md)</small>  
+<small>[Human Need: Economics OrXX Through Humanity](https://newsletter.kentbeck.com/p/human-need-economics-orxx-through)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-12-27 [daverupert](../../blog/daverupert.md)</small>  
 <small>[Vibe Check №44](https://daverupert.com/2026/12/vibe-check-44/)</small>
 
@@ -69,9 +72,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-15 [paulhammant](../../blog/paulhammant.md)</small>  
 <small>[Agilists and Waterfallers Both Direct Agents Now](https://paulhammant.com/2026/12/14/agilists-and-waterfallers-both-direct-agents-now/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-14 [tidyfirst](../../blog/tidyfirst.md)</small>  
-<small>[Human Need: Beauty](https://newsletter.kentbeck.com/p/human-need-beauty)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-13 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[AI cyberattacks will be good for software engineers](https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/)</small>

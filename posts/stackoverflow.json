@@ -1,5 +1,11 @@
 [
   {
+    "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+    "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+    "pubDate": "2026-12-28T15:00:00+00:00",
+    "date": "2026-12-28T15:00:00+00:00"
+  },
+  {
     "title": "AI is becoming a second brain at the expense of your first one",
     "link": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
     "pubDate": "2026-12-25T15:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/",
     "pubDate": "2026-10-28T19:27:07+00:00",
     "date": "2026-10-28T19:27:07+00:00"
-  },
-  {
-    "title": "Delivering controlled and concentrated context",
-    "link": "https://stackoverflow.blog/2026/10/28/delivering-controlled-and-concentrated-context/",
-    "pubDate": "2026-10-28T14:55:00+00:00",
-    "date": "2026-10-28T14:55:00+00:00"
   }
 ]
