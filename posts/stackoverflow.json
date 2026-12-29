@@ -1,5 +1,11 @@
 [
   {
+    "title": "The results of the 2026 Developer Survey are here!",
+    "link": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+    "pubDate": "2026-12-29T15:00:00+00:00",
+    "date": "2026-12-29T15:00:00+00:00"
+  },
+  {
     "title": "What about Bob? The coding agent with governance baked in",
     "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
     "pubDate": "2026-12-29T05:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/30/it-s-ok-that-computers-are-sometimes-better-than-us/",
     "pubDate": "2026-10-30T07:40:00+00:00",
     "date": "2026-10-30T07:40:00+00:00"
-  },
-  {
-    "title": "The reports of Stack Overflow's death are greatly exaggerated",
-    "link": "https://stackoverflow.blog/2026/10/29/reports-greatly-exaggerated/",
-    "pubDate": "2026-10-29T22:30:00+00:00",
-    "date": "2026-10-29T22:30:00+00:00"
   }
 ]

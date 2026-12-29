@@ -1,5 +1,11 @@
 [
   {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "pubDate": "2026-12-29T16:00:00+00:00",
+    "date": "2026-12-29T16:00:00+00:00"
+  },
+  {
     "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
     "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
     "pubDate": "2026-12-28T16:00:00+00:00",

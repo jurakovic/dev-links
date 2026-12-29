@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) <small>2026-12-29 [seldo](../../blog/seldo.md)</small>  
+<small>[Seven predictions for 2027](https://seldo.com/posts/seven-predictions-for-2027)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)</small>
 
@@ -195,9 +198,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/vtrivedy.png) <small>2026-07-07 [vtrivedy](../../blog/vtrivedy.md)</small>  
 <small>[Improving Agents is a Data Mining Problem](https://vtrivedy.com/posts/improving-agents-is-a-data-mining-problem/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) <small>2026-07-04 [seldo](../../blog/seldo.md)</small>  
-<small>[AI has torched the market for junior programmers](https://seldo.com/posts/ai-has-torched-the-market-for-junior-programmers)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2026-06-19 [steve-yegge](../../blog/steve-yegge.md)</small>  
 <small>[The Flat Curve Society](https://steve-yegge.medium.com/the-flat-curve-society-36c8b01eb33b?source=rss-c1ec701babb7------2)</small>

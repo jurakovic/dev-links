@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) <small>2026-12-29 [minidump](../../blog/minidump.md)</small>  
+<small>[Client-side load spreading in Claude Code: doing the right thing the wrong way](https://minidump.net/client-side-load-spreading-claude-code/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-26 [steven-giesel](../../blog/steven-giesel.md)</small>  
 <small>[HttpClient gets QueryAsync in .NET 12](https://steven-giesel.com/blogPost/7bb2bec5-16b3-4cda-a507-292fd108631f)</small>
 
@@ -237,9 +240,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/devlead.png) <small>2026-02-26 [devlead](../../blog/devlead.md)</small>  
 <small>[Mend Renovate Now Supports C# File-Based Apps and Cake.Sdk](https://www.devlead.se/posts/2026/2026-02-26-renovate-csharp-file-based-apps)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) <small>2026-02-20 [minidump](../../blog/minidump.md)</small>  
-<small>[Too good to be true: an unexpected profiler trap](https://minidump.net/an-unexpected-profiler-trap/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/hanselman.png) <small>2026-02-09 [hanselman](../../blog/hanselman.md)</small>  
 <small>[Is the craft dead?](https://www.hanselman.com/blog/is-the-craft-dead)</small>

@@ -8,6 +8,7 @@
 
 <small>Microsoft MVP and co-author of Pro .NET Memory Management (2nd edition), who has worked on Datadog's .NET profiler and on ReSharper performance at JetBrains. Writes deep posts on .NET internals and debugging, such as the series "Writing a .NET Garbage Collector in C#".</small>
 
+<small>2026-12-29 [Client-side load spreading in Claude Code: doing the right thing the wrong way](https://minidump.net/client-side-load-spreading-claude-code/)</small>  
 <small>2026-09-29 [The hidden trap of fixed buffers in C#](https://minidump.net/the-hidden-trap-of-fixed-buffers-in-csharp/)</small>  
 <small>2026-06-30 [Writing a .NET Garbage Collector in C#  -  Part 10: Finalizers](https://minidump.net/writing-a-net-gc-in-c-part-10/)</small>  
 <small>2026-03-17 [Writing a .NET Garbage Collector in C#  -  Part 9: Frozen segments and new allocation strategy](https://minidump.net/writing-a-net-gc-in-c-part-9/)</small>  
@@ -57,6 +58,5 @@
 <small>2020-05-18 [Check what .net core GC keywords are enabled without a debugger](https://minidump.net/check-what-net-core-gc-keywords-are-enabled-without-a-debugger-d616745c0d0e/)</small>  
 <small>2020-05-12 [Performance best practices in C#](https://minidump.net/performance-best-practices-in-c-b85a47bdd93a/)</small>  
 <small>2020-04-27 [.NET ThreadPool starvation, and how queuing makes it worse](https://minidump.net/net-threadpool-starvation-and-how-queuing-makes-it-worse-512c8d570527/)</small>  
-<small>2020-04-14 [Turning your training bike into a Speed remake](https://minidump.net/turning-your-training-bike-into-a-speed-remake-bceb4ea3d114/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

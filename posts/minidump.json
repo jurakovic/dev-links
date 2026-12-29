@@ -1,5 +1,11 @@
 [
   {
+    "title": "Client-side load spreading in Claude Code: doing the right thing the wrong way",
+    "link": "https://minidump.net/client-side-load-spreading-claude-code/",
+    "pubDate": "2026-12-29T00:00:00+00:00",
+    "date": "2026-12-29T17:01:32+00:00"
+  },
+  {
     "title": "The hidden trap of fixed buffers in C#",
     "link": "https://minidump.net/the-hidden-trap-of-fixed-buffers-in-csharp/",
     "pubDate": "2026-09-29T16:01:33+00:00",
@@ -292,11 +298,5 @@
     "link": "https://minidump.net/net-threadpool-starvation-and-how-queuing-makes-it-worse-512c8d570527/",
     "pubDate": "2020-04-27T00:00:00+00:00",
     "date": "2020-04-27T00:00:00+00:00"
-  },
-  {
-    "title": "Turning your training bike into a Speed remake",
-    "link": "https://minidump.net/turning-your-training-bike-into-a-speed-remake-bceb4ea3d114/",
-    "pubDate": "2020-04-14T00:00:00+00:00",
-    "date": "2020-04-14T00:00:00+00:00"
   }
 ]
