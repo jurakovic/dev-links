@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-29 [stackoverflow](../../blog/stackoverflow.md)</small>  
+<small>[What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/netflix.png) <small>2026-12-28 [netflix](../../blog/netflix.md)</small>  
 <small>[From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4)</small>
 
@@ -21,9 +24,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-24 [stackoverflow](../../blog/stackoverflow.md)</small>  
 <small>[“It builds” is not “it's trustworthy”](https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-24 [stackoverflow](../../blog/stackoverflow.md)</small>  
-<small>[Agents on a leash: Agentic AI remains mostly single-agent and monitored at work](https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) <small>2026-12-22 [github-eng](../../blog/github-eng.md)</small>  
 <small>[What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)</small>

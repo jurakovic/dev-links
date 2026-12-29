@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-29 [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/)</small>  
 <small>2026-12-28 [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/)</small>  
 <small>2026-12-25 [AI is becoming a second brain at the expense of your first one](https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/)</small>  
 <small>2026-12-25 [A Markdown file isn’t a guardrail](https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-03 [Oh, your agents need OAuth2, too](https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/)</small>  
 <small>2026-10-30 [It’s ok that computers are (sometimes) better than us](https://stackoverflow.blog/2026/10/30/it-s-ok-that-computers-are-sometimes-better-than-us/)</small>  
 <small>2026-10-29 [The reports of Stack Overflow's death are greatly exaggerated](https://stackoverflow.blog/2026/10/29/reports-greatly-exaggerated/)</small>  
-<small>2026-10-28 [A JSON schema Is not an AI governance layer](https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

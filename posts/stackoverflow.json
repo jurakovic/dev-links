@@ -1,5 +1,11 @@
 [
   {
+    "title": "What about Bob? The coding agent with governance baked in",
+    "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+    "pubDate": "2026-12-29T05:40:00+00:00",
+    "date": "2026-12-29T05:40:00+00:00"
+  },
+  {
     "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
     "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
     "pubDate": "2026-12-28T15:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/10/29/reports-greatly-exaggerated/",
     "pubDate": "2026-10-29T22:30:00+00:00",
     "date": "2026-10-29T22:30:00+00:00"
-  },
-  {
-    "title": "A JSON schema Is not an AI governance layer",
-    "link": "https://stackoverflow.blog/2026/10/28/a-json-schema-is-not-an-ai-governance-layer/",
-    "pubDate": "2026-10-28T19:27:07+00:00",
-    "date": "2026-10-28T19:27:07+00:00"
   }
 ]
