@@ -1,5 +1,11 @@
 [
   {
+    "title": "Datasette video advent calendar retrospective",
+    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "pubDate": "2026-12-29T20:24:35+00:00",
+    "date": "2026-12-29T20:24:35+00:00"
+  },
+  {
     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
     "pubDate": "2026-12-27T10:05:56+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
     "pubDate": "2026-12-12T23:35:39+00:00",
     "date": "2026-12-12T23:35:39+00:00"
-  },
-  {
-    "title": "GPT-6.3 Astra",
-    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "pubDate": "2026-12-11T22:30:41+00:00",
-    "date": "2026-12-12T05:01:20+00:00"
   }
 ]
