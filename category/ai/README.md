@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-29 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)</small>
 
@@ -19,14 +25,8 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-27 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-26 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-22 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>

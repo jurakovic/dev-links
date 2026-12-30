@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-29 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
+<small>[Azure SQL Managed Instance: What to expect as General Purpose moves to Next-gen](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-what-to-expect-as-general-purpose/ba-p/4586378)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-29 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Consulting Lines: “Would you like help reducing your licensing exposure?”](https://www.brentozar.com/archive/2026/12/consulting-lines-would-you-like-help-reducing-your-licensing-exposure/)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-11-27 [erikej](../../blog/erikej.md)</small>  
 <small>[T-SQL Analyzer: From getting started to deep dives - 2 new rules and a try-out web site](https://erikej.github.io/sqlserver/dacfx/codeanalysis/2026/11/27/tsql-analyzer-rules-demo.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-26 [azuresqlblog](../../blog/azuresqlblog.md)</small>  
-<small>[AI-assisted Query Performance Tuning comes to SSMS GitHub Copilot Agent mode (in Preview)](https://techcommunity.microsoft.com/t5/azure-sql-blog/ai-assisted-query-performance-tuning-comes-to-ssms-github/ba-p/4575811)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-11-20 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[How to Chunk Documents in Azure SQL Database for RAG](https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/)</small>
