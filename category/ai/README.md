@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-30 [techtrenches](../../blog/techtrenches.md)</small>  
+<small>[Watch Me All You Want. Just Do the Work.](https://techtrenches.dev/p/watch-me-do-the-work)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)</small>
 
@@ -90,9 +93,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-11-27 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[Sanitising an existing git repository before publishing](http://willemvandenende.com/blog/engineering/sanitising-an-existing-git-repository-before-publishing)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-11-26 [techtrenches](../../blog/techtrenches.md)</small>  
-<small>[Nobody Read the Thread](https://techtrenches.dev/p/nobody-read-the-thread)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-25 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>

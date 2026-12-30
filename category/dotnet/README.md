@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/guiferreira.png) <small>2026-12-30 [guiferreira](../../blog/guiferreira.md)</small>  
+<small>[Year in review 2026](https://guiferreira.me/archive/2026/year-in-review-2026/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/minidump.png) <small>2026-12-29 [minidump](../../blog/minidump.md)</small>  
 <small>[Client-side load spreading in Claude Code: doing the right thing the wrong way](https://minidump.net/client-side-load-spreading-claude-code/)</small>
 
@@ -270,9 +273,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/guiferreira.png) <small>2025-12-31 [guiferreira](../../blog/guiferreira.md)</small>  
 <small>[Year in review 2025](https://guiferreira.me/archive/2025/year-in-review-2025/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/guiferreira.png) <small>2025-12-17 [guiferreira](../../blog/guiferreira.md)</small>  
-<small>[Assembly Fixtures - The Best New Feature in xUnit v3](https://guiferreira.me/archive/2025/xunit-v3-assembly-fixtures/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/idunno.png) <small>2025-12-08 [idunno](../../blog/idunno.md)</small>  
 <small>[Generating SBOMs in NuGet packages with Microsoft.Sbom.Targets](https://idunno.org/generating-sboms-for-net-apps-and-nuget-packages-with-microsoft-sbom-targets/)</small>

@@ -8,6 +8,7 @@
 
 <small>Porto-based Microsoft MVP and educator (Black Lab Studios), with courses on Dometrain about xUnit, TDD, clean code and Claude Code, plus a YouTube channel. Writes about testing (xUnit v3), architecture and rules files for AI tools.</small>
 
+<small>2026-12-30 [Year in review 2026](https://guiferreira.me/archive/2026/year-in-review-2026/)</small>  
 <small>2026-02-03 [Understanding Hexagonal Architecture - A Guide to Ports and Adapters](https://guiferreira.me/archive/2026/understanding-hexagonal-architecture-a-guide-to-ports-and-adapters/)</small>  
 <small>2026-01-30 [How to use AGENTS.md to define AI Rules across any IDE](https://guiferreira.me/archive/2026/how-to-use-agents-md-to-define-ai-rules-across-any-ide/)</small>  
 <small>2026-01-13 [How to Use Cursor Rules to Plan and Execute Tasks](https://guiferreira.me/archive/2026/how-to-use-cursor-rules-to-plan-and-execute-tasks/)</small>  
@@ -57,6 +58,5 @@
 <small>2022-05-24 [The Blind Spot of C# Records Immutability](https://guiferreira.me/archive/2022/the-blind-spot-of-csharp-records-immutability/)</small>  
 <small>2022-02-23 [Quick Wins for .NET build pipelines](https://guiferreira.me/archive/2022/quick-wins-for-dotnet-build-pipelines/)</small>  
 <small>2022-02-21 [Providing a better experience for .NET developers with Caller Argument Expressions](https://guiferreira.me/archive/2022/providing-a-better-experience-for-dotnet-developers-with-caller-argument-expressions/)</small>  
-<small>2022-02-11 [Embedding dotnet format in your development cycle](https://guiferreira.me/archive/2022/embedding-dotnet-format-in-your-development-cycle/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
