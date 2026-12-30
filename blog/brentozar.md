@@ -8,6 +8,7 @@
 
 <small>SQL Server consultant and trainer, Microsoft Certified Master and founder of Brent Ozar Unlimited. Best known for the free First Responder Kit (sp\_Blitz and related scripts). Blogs on performance tuning, Office Hours sessions and SQL Server news.</small>
 
+<small>2026-12-30 [Contest: Guess the SQL Server vNext Release Date](https://www.brentozar.com/archive/2026/12/contest-guess-the-sql-server-vnext-release-date/)</small>  
 <small>2026-12-29 [Consulting Lines: “Would you like help reducing your licensing exposure?”](https://www.brentozar.com/archive/2026/12/consulting-lines-would-you-like-help-reducing-your-licensing-exposure/)</small>  
 <small>2026-12-28 [\[Video\] How to Think Like the SQL Server & PostgreSQL Engines](https://www.brentozar.com/archive/2026/12/video-how-to-think-like-the-sql-server-postgresql-engines/)</small>  
 <small>2026-12-24 [Stack-ish: Fake Stack Overflow to Help You Play with Migrations](https://www.brentozar.com/archive/2026/12/stack-ish-fake-stack-overflow-to-help-you-play-with-migrations/)</small>  

@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2026-12-30 [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/)</small>  
 <small>2026-12-29 [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/)</small>  
 <small>2026-12-29 [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/)</small>  
 <small>2026-12-28 [Is that allowed? Authentication and authorization in Model Context Protocol](https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-05 [Don’t Build the Reusable Component Yet](https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/)</small>  
 <small>2026-11-04 [Your .NET parallel loop can become serial in a one-CPU container](https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/)</small>  
 <small>2026-11-03 [Oh, your agents need OAuth2, too](https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/)</small>  
-<small>2026-10-30 [It’s ok that computers are (sometimes) better than us](https://stackoverflow.blog/2026/10/30/it-s-ok-that-computers-are-sometimes-better-than-us/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

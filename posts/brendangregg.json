@@ -1,5 +1,11 @@
 [
   {
+    "title": "Performance Prompts",
+    "link": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "pubDate": "2026-12-29T00:00:00+00:00",
+    "date": "2026-12-30T17:01:50+00:00"
+  },
+  {
     "title": "Why I joined OpenAI",
     "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
     "pubDate": "2026-02-06T13:00:00+00:00",

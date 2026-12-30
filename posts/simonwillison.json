@@ -1,5 +1,11 @@
 [
   {
+    "title": "Quoting Helen Toner",
+    "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "pubDate": "2026-12-30T12:44:22+00:00",
+    "date": "2026-12-30T12:44:22+00:00"
+  },
+  {
     "title": "Jarvis",
     "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
     "pubDate": "2026-12-30T01:28:11+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
     "pubDate": "2026-12-13T23:45:15+00:00",
     "date": "2026-12-13T23:45:15+00:00"
-  },
-  {
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "pubDate": "2026-12-13T22:16:51+00:00",
-    "date": "2026-12-13T22:16:51+00:00"
   }
 ]

@@ -8,6 +8,7 @@
 
 <small>Leading figure in systems performance: invented flame graphs, created many eBPF and DTrace tools, and wrote Systems Performance and BPF Performance Tools. Worked at Sun, Joyent, Netflix and Intel (as an Intel Fellow), left Intel in December 2025 and joined OpenAI in February 2026. Writes about performance engineering, AI flame graphs and career moves.</small>
 
+<small>2026-12-30 [Performance Prompts](http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)</small>  
 <small>2026-02-06 [Why I joined OpenAI](http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html)</small>  
 <small>2025-12-04 [Leaving Intel](http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html)</small>  
 <small>2025-11-27 [On "AI Brendans" or "Virtual Brendans"](http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html)</small>  
