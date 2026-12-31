@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-31 [brentozar](../../blog/brentozar.md)</small>  
+<small>[\[Video\] Database Questions from Las Vegas: Ghost Rows, Extended Properties and Community Tools](https://www.brentozar.com/archive/2026/12/video-database-questions-from-las-vegas-ghost-rows-extended-properties-and-community-tools/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-30 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Contest: Guess the SQL Server vNext Release Date](https://www.brentozar.com/archive/2026/12/contest-guess-the-sql-server-vnext-release-date/)</small>
 
@@ -18,9 +21,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-24 [brentozar](../../blog/brentozar.md)</small>  
 <small>[Stack-ish: Fake Stack Overflow to Help You Play with Migrations](https://www.brentozar.com/archive/2026/12/stack-ish-fake-stack-overflow-to-help-you-play-with-migrations/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brentozar.png) <small>2026-12-23 [brentozar](../../blog/brentozar.md)</small>  
-<small>[Database Song Memes](https://www.brentozar.com/archive/2026/12/database-song-memes/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) <small>2026-12-18 [azure-sql](../../blog/azure-sql.md)</small>  
 <small>[Making Plural Words Singular in T-SQL](https://devblogs.microsoft.com/azure-sql/tsql-singularize/)</small>

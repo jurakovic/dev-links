@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-31 [chrismdp](../../blog/chrismdp.md)</small>  
+<small>[AI Will Start to Disappear in 2027](https://www.chrismdp.com/ai-will-start-to-disappear-in-2027/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-12-31 [ghuntley](../../blog/ghuntley.md)</small>  
+<small>[9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-30 [techtrenches](../../blog/techtrenches.md)</small>  
 <small>[Watch Me All You Want. Just Do the Work.](https://techtrenches.dev/p/watch-me-do-the-work)</small>
 
@@ -73,9 +79,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-04 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[Your Experts Won't Build Their Own Coffin](https://www.chrismdp.com/your-experts-wont-build-their-own-coffin/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-03 [chrismdp](../../blog/chrismdp.md)</small>  
-<small>[Webinar: What Leaders Must Do About Security Now](https://www.chrismdp.com/webinar-what-leaders-must-do-about-security-now/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-12-03 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Silicon Valley Embraces the Franchise Player](https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html)</small>
 
@@ -141,9 +144,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-10-17 [nikiforovall](../../blog/nikiforovall.md)</small>  
 <small>[Noisy Neighbors and Adaptive Rate Limiting in .NET](https://nikiforovall.blog/dotnet/2026/10/17/noisy-neighbor-adaptive-rate-limiting.html)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) <small>2026-10-16 [ghuntley](../../blog/ghuntley.md)</small>  
-<small>[state of agentic coding #11: the curiosity test, lisp, and labs that can't fail](https://ghuntley.com/toronto/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-10-13 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)</small>

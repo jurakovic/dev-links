@@ -8,6 +8,7 @@
 
 <small>Australian software engineer who created the "Ralph" loop in 2025: a coding agent run in a Bash loop until the work is done. Used it to build CURSED, a programming language with Gen Z slang for keywords. Was a tech lead for AI developer productivity at Canva, then worked on the Amp coding agent at Sourcegraph. Writes about agent loops, building coding agents, Nix, and what AI does to software engineers and open source.</small>
 
+<small>2026-12-31 [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/)</small>  
 <small>2026-12-14 [automatically verifying software via loops of agony](https://ghuntley.com/agony/)</small>  
 <small>2026-11-11 [the answer to ai is engineering](https://ghuntley.com/answer/)</small>  
 <small>2026-10-20 [patch the planet](https://ghuntley.com/patch/)</small>  
