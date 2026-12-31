@@ -26,6 +26,9 @@
 // Some feeds also alternate between a fresh and a stale copy, so recent posts drop out
 // of the feed and come back on a later run (azuresqlblog).
 //
+// Some blogs change a post's link after publishing it (an edited slug, an added tracking
+// parameter, http → https), which makes it look like a new post.
+//
 // Additionally, feeds publish dates in mixed formats (ISO 8601, RFC 2822, with
 // varying timezone offsets), which causes inconsistent sorting in gen_news.js.
 //
@@ -43,7 +46,7 @@
 // stored posts file for that feed, and for each incoming post applies one of three
 // strategies:
 //
-// 1. KNOWN POST (link already in stored file)
+// 1. KNOWN POST (link already in stored file, or title and pubDate, see CHANGED LINKS)
 //    The stored pubDate and date are always preferred over the live feed value. This
 //    is the key invariant: once a post is stored, its dates are never overwritten by
 //    the raw feed again (title and link still come from the feed).
@@ -67,7 +70,7 @@
 //       already passed so condition (a) would miss it).
 //    c) Lagged: the date is older than the newest date dev-news listed before this run
 //       (argv3), but at most MAX_LAG_DAYS old, the feed is already tracked (at least
-//       one incoming post is stored), and the post isn't backfill (below). Without this
+//       one incoming post is known), and the post isn't backfill (below). Without this
 //       the post would be listed below posts that were on dev-news before it.
 //       Example: "Wed, 28 Oct 2026 19:27:07 GMT" (stackoverflow) seen on 2026-10-29 17:01,
 //                newest listed "2026-10-29T11:01:40+00:00" → "2026-10-29T17:01:56+00:00"
@@ -78,9 +81,10 @@
 //    Example: "Sat, 07 Feb 2026 00:00:00 +1100" seen on 2026-02-07
 //             → "2026-02-07T05:04:00+00:00" (not "2026-02-06T13:00:00+00:00")
 //
-//    Older posts and posts of a feed that isn't tracked yet (feed just added, or all its
-//    links changed) are historical posts appearing for the first time. Using the current
-//    time would assign a completely wrong date, so they fall through to strategy 3.
+//    Older posts and posts of a feed that isn't tracked (feed just added, or none of its posts
+//    is stored, under its link or by title and pubDate) are historical posts appearing for the
+//    first time. Using the current time would assign a completely wrong date, so they fall
+//    through to strategy 3. A feed that only changed its links stays tracked.
 //
 //    Backfill posts are historical too. In a tracked feed, a new post that the feed lists
 //    after the last stored post it lists is an older post, appearing because more of the
@@ -103,20 +107,37 @@
 //    Example: "Fri, 13 Jan 2023 00:00:00 +0000" → "2023-01-13T00:00:00+00:00"
 //    Example: "2023-05-20T00:00:00+02:00"       → "2023-05-20T00:00:00+00:00" (written date kept)
 //
+// CHANGED LINKS
+// -------------
+// An incoming post whose link isn't stored is looked up by title and pubDate together, with
+// both dates normalized. A stored post with the same two is the same post under its old link:
+// the post takes the new link and keeps the stored dates, so it doesn't move to the top of
+// dev-news again, and the stored copy under the old link is dropped once the feed no longer
+// lists that link. In a feed without dates (paulgraham), the title is all there is to compare.
+//    Example: "Developer Docs Deserve Their Own Folder" (ardalis), 2026-11-24T16:29:09+00:00,
+//             stored as .../keep-developer-docs-separate-in-devdocs/ and now listed as
+//             .../developer-docs-deserve-their-own-folder/ → kept once, under the new link
+//
+// If the title or pubDate differs as well, the post counts as new. Title alone isn't
+// enough, as different posts can share one (simonwillison's "Quoting ..." posts), and a new post
+// taken for a stored one would never show up as new. Untitled posts (below) match only by link,
+// as two of them needn't be the same post.
+//
 // MISSING POSTS AND THE CAP
 // -------------------------
-// If a tracked feed no longer returns some stored posts, they are kept. A post that
-// drops out and comes back therefore stays stored with its dates instead of being seen
-// as new (and lagged) again. All posts are then sorted by date (newest first) and cut
-// to the newest MAX_POSTS. A blog's stored list thus grows run by run until it reaches
+// Stored posts the feed no longer returns are kept, except those it lists under a new link
+// (above). A post that drops out and comes back therefore stays stored with its dates instead
+// of being seen as new (and lagged) again. All posts are then sorted by date (newest first) and
+// cut to the newest MAX_POSTS. A blog's stored list thus grows run by run until it reaches
 // MAX_POSTS, even if its feed returns only a few items. A post removed from the feed for
 // good stays until newer posts push it out.
 //
-// An untracked feed with a stored file (its links changed, or a short feed rolled over
-// completely since the last successful fetch) keeps its stored posts too, so the stored
-// archive isn't lost, except those it lists again under a new link: a stored post whose
-// title an incoming post has is dropped, so the post isn't kept twice. An untitled post
-// (below) is matched by no title, as two of them needn't be the same post, so it is kept.
+// If none of the feed's links is stored (all its links changed, or a short feed rolled over
+// completely since the last successful fetch), the stored posts are kept too, so the stored
+// archive isn't lost, but title alone decides which of them the feed lists under a new link:
+// a stored post whose title an incoming post has is dropped, even if its pubDate changed as
+// well and the incoming post counts as new, so the post isn't kept twice. An untitled post is
+// matched by no title, so it is kept.
 //
 // UNTITLED POSTS
 // --------------
@@ -230,6 +251,19 @@ function newPostDate(pubDate, tracked) {
     return toISO(d);
 }
 
+// Title and pubDate as one key, which finds a post whose link changed (see CHANGED LINKS)
+function titleDateKey(post) {
+    return `${normalizePubDate(post.pubDate) || ''} ${cleanTitle(post.title)}`;
+}
+
+// Build title and pubDate -> stored post map, without the untitled posts, as two of them needn't be the same post
+const storedByTitleDate = new Map(existing
+    .filter(post => post.link && cleanTitle(post.title))
+    .map(post => [titleDateKey(post), post]));
+
+// The stored post an incoming post is: the one with its link, else the one with its title and pubDate
+const findStored = post => stored[post.link] || storedByTitleDate.get(titleDateKey(post));
+
 const sortTime = post => {
     const t = new Date(post.date).getTime();
     return isNaN(t) ? -Infinity : t;
@@ -254,15 +288,15 @@ process.stdin.on('end', () => {
 
     posts = posts.map(post => ({ ...post, title: cleanTitle(post.title) }));
 
-    // Tracked feed: at least one incoming post is already stored. Otherwise all posts are new
-    // (feed just added, or its links changed) and are treated as historical.
-    const tracked = posts.some(post => stored[post.link]);
+    // Tracked feed: at least one incoming post is already stored, under its link or by title and pubDate.
+    // Otherwise all posts are new (feed just added, or rolled over completely) and are treated as historical.
+    const tracked = posts.some(findStored);
 
     // Feed position of the last stored post the feed lists, -1 if none. New posts below it are backfill.
-    const lastStored = posts.reduce((last, post, i) => stored[post.link] ? i : last, -1);
+    const lastStored = posts.reduce((last, post, i) => findStored(post) ? i : last, -1);
 
     const result = posts.flatMap((post, i) => {
-        const known = stored[post.link];
+        const known = findStored(post);
         if (known) {
             // Already stored — always prefer saved dates
             return [{ ...post, pubDate: normalizePubDate(known.pubDate), date: known.date }];
@@ -277,12 +311,15 @@ process.stdin.on('end', () => {
     });
 
     // Keep stored posts the feed no longer returns, then keep the newest MAX_POSTS (see MISSING POSTS AND THE CAP).
-    // In an untracked feed, not those it lists again under a new link (same title), so none is kept twice.
+    // Those it lists under a new link are left out, so none is kept twice: the ones with the same title and pubDate,
+    // or with the same title alone if none of the feed's links is stored.
+    const linksKept = posts.some(post => stored[post.link]);
     const fetched = new Set(posts.map(post => post.link));
+    const fetchedKeys = new Set(posts.filter(post => post.title).map(titleDateKey));
     const fetchedTitles = new Set(posts.map(post => post.title).filter(Boolean)); // untitled posts match none
     const missing = existing
-        .filter(post => stored[post.link] && !fetched.has(post.link) &&
-                        (tracked || !fetchedTitles.has(cleanTitle(post.title))))
+        .filter(post => stored[post.link] && !fetched.has(post.link) && !fetchedKeys.has(titleDateKey(post)) &&
+                        (linksKept || !fetchedTitles.has(cleanTitle(post.title))))
         .map(post => ({ ...post, title: cleanTitle(post.title), pubDate: normalizePubDate(post.pubDate) }));
     const kept = [...result, ...missing]
         .sort((a, b) => sortTime(b) - sortTime(a))

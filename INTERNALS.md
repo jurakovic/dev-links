@@ -203,7 +203,7 @@ One file per blog with a feed, created on the first successful fetch. An array o
 | Field     | Meaning |
 |-----------|---------|
 | `title`   | From the feed, refreshed on every run. `""` if the feed item has no title. |
-| `link`    | From the feed. Identifies the post: a stored link keeps its stored dates. |
+| `link`    | From the feed. Identifies the post, together with `title` and `pubDate` when the link changes (see [fix_post_times.js](#fix_post_timesjs)): a stored post keeps its stored dates. |
 | `pubDate` | The feed's date, normalized to ISO 8601 UTC: the same instant, in one format. Kept as the raw feed value only if it can't be parsed. Never changed after the post is first stored. Nothing displays it. |
 | `date`    | What dev-news sorts and displays by, in ISO 8601 UTC. Every post has one. Usually the same as `pubDate`; the time the post was first seen when the feed's date can't be used as is (see [fix_post_times.js](#fix_post_timesjs)). |
 
@@ -378,6 +378,7 @@ Takes freshly fetched posts on stdin, compares them with the stored file, and pr
 - Some dates are in the future.
 - Some posts appear in a feed hours or days after the date they carry (caches, posts dated when written, late deploys). Sorted by that date, they would land below posts dev-news already showed.
 - Some feeds alternate between a fresh and a stale copy, so posts drop out and come back.
+- Some blogs change a post's link after publishing it (an edited slug, an added tracking parameter, http → https), which makes it look like a new post.
 - Formats vary (ISO 8601, RFC 2822, different offsets), which breaks sorting.
 - Every run re-fetches the raw values, which would undo earlier fixes.
 
@@ -385,16 +386,17 @@ Takes freshly fetched posts on stdin, compares them with the stored file, and pr
 
 | Case | `pubDate` | `date` |
 |------|-----------|--------|
-| Known: link already stored | stored value (re-normalized) | stored value |
+| Known: link already stored, or title and `pubDate` (see Changed links below) | stored value (re-normalized) | stored value |
 | New backfill post with no usable date | dropped | dropped |
 | New, and its date is in the future, midnight today, lagged, or unparseable | feed date, normalized (raw if unparseable) | now: the time first seen |
 | New, any other date | feed date, normalized | same as `pubDate` |
 
 - **Normalized** means parsed and written as ISO 8601 UTC (`2026-01-31T09:25:27+00:00`), the same instant. A midnight date with an offset (`Sat, 07 Feb 2026 00:00:00 +1100`) is read as its written calendar date at midnight UTC.
 - **Lagged** means older than the newest listed date, at most `MAX_LAG_DAYS` (3) days old, the feed is tracked, and the post isn't backfill.
-- **Tracked** means at least one incoming post is already stored. A feed that is new, whose links all changed, or that rolled over completely since its last successful fetch (a short feed after a few failed runs) is not tracked: its posts are treated as historical and keep their own dates, so adding a blog doesn't fill the top of dev-news with old posts.
+- **Tracked** means at least one incoming post is known. A feed that is new, or that rolled over completely since its last successful fetch (a short feed after a few failed runs), is not tracked: its posts are treated as historical and keep their own dates, so adding a blog doesn't fill the top of dev-news with old posts. A feed whose links all changed stays tracked as long as one of its posts still has its stored title and `pubDate`.
 - **Backfill** means a new post that a tracked feed lists after the last stored post it lists: an older post, read because more of the feed is read than was stored, not one the feed showed late. It skips the lag check and keeps its feed date, or is dropped if it has none (paulgraham's feed has no dates at all). Genuinely new posts appear above the stored ones. This covers the deeper part of every feed when it is first read, and the posts of a feed longer than 50 that the cap drops on every run.
-- **Missing posts and the cap.** In a tracked feed, stored posts the feed no longer returns are kept, so a post that drops out and comes back keeps its dates instead of being seen as new. Everything is then sorted by `date` and cut to the newest `MAX_POSTS` (50). A blog's stored list grows run by run until it reaches 50, even if its feed returns only a few items. An untracked feed with a stored file keeps its stored posts too, so the stored list isn't lost, except those it lists again under a new link: a stored post whose title an incoming post has is dropped, so it isn't kept twice. An untitled post matches no stored one by title, so stored untitled posts are kept, even those the feed lists again under a new link.
+- **Changed links.** An incoming post whose link isn't stored, but whose title and normalized `pubDate` are those of a stored post, is that post under a new link. It takes the new link and keeps its stored dates, so it doesn't move to the top of dev-news again, and the stored copy under the old link is dropped once the feed no longer lists that link. If the title or `pubDate` differs as well, the post counts as new. Title alone isn't enough, since different posts can share one (simonwillison's "Quoting …" posts), and a new post taken for a stored one would never show up as new. Untitled posts match only by link.
+- **Missing posts and the cap.** Stored posts the feed no longer returns are kept, whether or not the feed is tracked, except those it lists under a new link, so a post that drops out and comes back keeps its dates instead of being seen as new. Everything is then sorted by `date` and cut to the newest `MAX_POSTS` (50). A blog's stored list grows run by run until it reaches 50, even if its feed returns only a few items. If none of the feed's links is stored (they all changed, or the feed rolled over), title alone decides which stored posts it lists under a new link: a stored post whose title an incoming post has is dropped, even if its `pubDate` changed as well, so it isn't kept twice. An untitled post matches no stored one by title, so stored untitled posts are kept, even those the feed lists again under a new link.
 
 The header comment in `src/fix_post_times.js` has the full rules with an example for each case.
 
@@ -525,7 +527,7 @@ The first fetch of a new feed keeps the feed's own dates, so its posts sort by t
 
 ### Change or remove a blog
 
-- **New feed URL.** If the new feed's post links differ from the stored ones, the feed is not tracked for that run and its posts keep their feed dates. Stored posts the new feed doesn't list again (by title) are kept, untitled ones always.
+- **New feed URL.** If the new feed's post links differ from the stored ones, posts with the same title and `pubDate` as a stored one keep the stored dates under their new link, and the feed counts as tracked. If none matches, the feed is not tracked for that run and its posts keep their feed dates. Either way, stored posts the new feed doesn't list again (by title) are kept, untitled ones always.
 - **Removed blog, changed ID, or removed feed.** `posts/<old-id>.json` stays on dev-news, and gen_news.js still lists its posts until newer posts push them out of the newest 100. If the ID is still in `blogs.json`, they also stay on its category page. Its blog page `blog/<old-id>.md` stays as long as the posts file does, and goes with it on the next run. If the ID is gone from `blogs.json`, they show with the blank icon and no tag. Delete the file on dev-news to remove them right away.
 
 ### Add a category
