@@ -1,5 +1,11 @@
 [
   {
+    "title": "Why demand for code is infinite: How AI creates more developer jobs",
+    "link": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+    "pubDate": "2026-12-31T15:00:00+00:00",
+    "date": "2026-12-31T23:01:44+00:00"
+  },
+  {
     "title": "Building shared coding guidelines for AI (and people too)",
     "link": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
     "pubDate": "2026-12-30T15:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/",
     "pubDate": "2026-11-04T16:34:13+00:00",
     "date": "2026-11-04T16:34:13+00:00"
-  },
-  {
-    "title": "Oh, your agents need OAuth2, too",
-    "link": "https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/",
-    "pubDate": "2026-11-03T08:40:00+00:00",
-    "date": "2026-11-03T08:40:00+00:00"
   }
 ]

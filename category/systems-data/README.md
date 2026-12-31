@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-31 [pauldix](../../blog/pauldix.md)</small>  
+<small>[Now that software is solved, what do we do?](https://pauldix.com/now-that-software-is-solved-whats-next)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brendangregg.png) <small>2026-12-30 [brendangregg](../../blog/brendangregg.md)</small>  
 <small>[Performance Prompts](http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)</small>
 
@@ -48,9 +51,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-11-04 [pauldix](../../blog/pauldix.md)</small>  
 <small>[The Software Factory and the Inevitability of Recursively Self-Improving Software](https://pauldix.com/the-software-factory-and-the-inevitability-of-rsi-software)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-10-26 [pauldix](../../blog/pauldix.md)</small>  
-<small>[AI is the greatest gift to every self-starter](https://pauldix.com/ai-is-the-greatest-gift-to-every-self-starter)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-10-07 [martin-kleppmann](../../blog/martin-kleppmann.md)</small>  
 <small>[Announcing the Centre for Cryptographic Trust Infrastructure (CCTI)](http://martin.kleppmann.com/2026/10/07/centre-for-cryptographic-trust-infrastructure.html)</small>

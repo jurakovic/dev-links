@@ -8,6 +8,7 @@
 
 <small>Has built web components at Microsoft, and co-hosts the ShopTalk podcast. Co-founded the agency Paravel (which made FitVids.js) and the startup Luro. Writes about HTML, CSS, web components and the web in general.</small>
 
+<small>2026-12-31 [Damn. How many swords does this Damocles guy have?](https://daverupert.com/2026/12/damn-ocles/)</small>  
 <small>2026-12-27 [Vibe Check №44](https://daverupert.com/2026/12/vibe-check-44/)</small>  
 <small>2026-11-13 [Conventional Commit rules everything around me](https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/)</small>  
 <small>2026-11-06 [Pseudo-pseudo-classes for maximum interactive demos!](https://daverupert.com/2026/11/pseudo-pseudo-classes/)</small>  
