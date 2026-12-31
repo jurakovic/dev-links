@@ -139,6 +139,12 @@
 // taken for a stored one would never show up as new. Untitled posts (below) match only by link,
 // as two of them needn't be the same post.
 //
+// A stored copy is compared with a listed post's pubDate both as the feed gives it now and as
+// stored, since a feed can change it later. So a post stored under two links with the same
+// pubDate is kept once even if the feed has changed the pubDate of the one it still lists.
+//    Example: an Atom feed with only <updated>, after an edit of a post stored that way
+//             → the copy under the link it no longer lists is dropped
+//
 // MISSING POSTS AND THE CAP
 // -------------------------
 // Stored posts the feed no longer returns are kept, except those it lists under a new link
@@ -339,10 +345,11 @@ process.stdin.on('end', () => {
 
     // Keep stored posts the feed no longer returns, then keep the newest MAX_POSTS (see MISSING POSTS AND THE CAP).
     // Those it lists under a new link are left out, so none is kept twice: the ones with the same title and pubDate,
-    // or with the same title alone if none of the feed's links is stored.
+    // or with the same title alone if none of the feed's links is stored. A known post counts with both its pubDates,
+    // the feed's (posts) and the stored one (result), as the feed may have changed it since.
     const linksKept = posts.some(post => stored[post.link]);
     const fetched = new Set(posts.map(post => post.link));
-    const fetchedKeys = new Set(posts.filter(post => post.title).map(titleDateKey));
+    const fetchedKeys = new Set([...posts, ...result].filter(post => post.title).map(titleDateKey));
     const fetchedTitles = new Set(posts.map(post => post.title).filter(Boolean)); // untitled posts match none
     const missing = existing
         .filter(post => stored[post.link] && !fetched.has(post.link) && !fetchedKeys.has(titleDateKey(post)) &&
