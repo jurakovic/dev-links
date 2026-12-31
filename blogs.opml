@@ -25,7 +25,7 @@
 <outline type="rss" text="Adam Sitnik" title=".NET Performance and Reliability" htmlUrl="https://adamsitnik.com" xmlUrl="https://adamsitnik.com/feed.xml" />
 <outline type="rss" text="Kevin Gosse" title="minidump.net" htmlUrl="https://minidump.net" xmlUrl="https://minidump.net/index.xml" />
 <outline type="rss" text="Matt Warren" title="Performance is a Feature!" htmlUrl="https://mattwarren.org" xmlUrl="https://mattwarren.org/atom.xml" />
-<outline type="rss" text="Phil Haack" title="You've Been Haacked" htmlUrl="https://haacked.com/archives/" xmlUrl="http://feeds.haacked.com/haacked" />
+<outline type="rss" text="Phil Haack" title="You've Been Haacked" htmlUrl="https://haacked.com/archives/" xmlUrl="https://haacked.com/atom.xml" />
 <outline type="rss" text="Erik Ejlskov Jensen" title=".NET Data Access and more" htmlUrl="https://erikej.github.io" xmlUrl="https://erikej.github.io/feed.xml" />
 <outline type="rss" text="Vladimir Khorikov" title="Enterprise Craftsmanship" htmlUrl="https://enterprisecraftsmanship.com/archives" xmlUrl="https://enterprisecraftsmanship.com/index.xml" />
 <outline type="rss" text="Jon Hilton" title="Practical Engineer" htmlUrl="https://jonhilton.net/post/" xmlUrl="" />

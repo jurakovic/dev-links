@@ -293,7 +293,7 @@
         "title": "You've Been Haacked",
         "description": "Former Microsoft program manager for ASP.NET MVC and NuGet, then worked at GitHub (GitHub Desktop) and founded A Serious Business, maker of the Abbot Slack bot. Joined PostHog in January 2025. Writes about git tools (the author's own tree-me and Spelungit), using PostHog from .NET, and careers.",
         "url": "https://haacked.com/archives/",
-        "feed": "http://feeds.haacked.com/haacked",
+        "feed": "https://haacked.com/atom.xml",
         "extras": [],
         "github": "https://github.com/haacked",
         "category": "dotnet",
