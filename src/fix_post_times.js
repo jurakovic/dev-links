@@ -29,6 +29,8 @@
 // Some blogs change a post's link after publishing it (an edited slug, an added tracking
 // parameter, http → https), which makes it look like a new post.
 //
+// Some feeds give no dates at all (paulgraham).
+//
 // Additionally, feeds publish dates in mixed formats (ISO 8601, RFC 2822, with
 // varying timezone offsets), which causes inconsistent sorting in gen_news.js.
 //
@@ -53,7 +55,7 @@
 //    A stored pubDate is passed through the same normalization as new ones, which
 //    leaves normalized values unchanged and repairs any stored in the feed's format.
 //
-// 2. NEW POST with a future date, midnight today, lagged, or an unparseable date
+// 2. NEW POST with a future date, midnight today, lagged, or, in a tracked feed, no usable date
 //    The feed's date is wrong, late or missing, so the current time (first seen) is
 //    used as a reasonable approximation of when the post was actually published.
 //    → pubDate = feed date normalized as in strategy 3 (raw value if unparseable)
@@ -74,7 +76,8 @@
 //       the post would be listed below posts that were on dev-news before it.
 //       Example: "Wed, 28 Oct 2026 19:27:07 GMT" (stackoverflow) seen on 2026-10-29 17:01,
 //                newest listed "2026-10-29T11:01:40+00:00" → "2026-10-29T17:01:56+00:00"
-//    d) The pubDate can't be parsed (or is missing), so there is no date to normalize.
+//    d) The pubDate can't be parsed (or is missing), so there is no date to normalize, and
+//       the feed is already tracked.
 //
 //    A midnight pubDate is read as its written calendar date at midnight UTC, whatever
 //    its offset, so these conditions compare the date the feed actually states.
@@ -85,6 +88,13 @@
 //    is stored, under its link or by title and pubDate) are historical posts appearing for the
 //    first time. Using the current time would assign a completely wrong date, so they fall
 //    through to strategy 3. A feed that only changed its links stays tracked.
+//
+//    In a feed that isn't tracked, a post without a usable date has nothing to normalize, so it
+//    gets no date (date = null): nothing tells how old it is, and the current time would put a
+//    new feed's whole list at the top of dev-news. It sorts below every dated post, and is
+//    shown without a date.
+//    Example: paulgraham's feed, which has no dates, fetched for the first time
+//             → all its essays get null, in the feed's order
 //
 //    Backfill posts are historical too. In a tracked feed, a new post that the feed lists
 //    after the last stored post it lists is an older post, appearing because more of the
@@ -127,10 +137,10 @@
 // -------------------------
 // Stored posts the feed no longer returns are kept, except those it lists under a new link
 // (above). A post that drops out and comes back therefore stays stored with its dates instead
-// of being seen as new (and lagged) again. All posts are then sorted by date (newest first) and
-// cut to the newest MAX_POSTS. A blog's stored list thus grows run by run until it reaches
-// MAX_POSTS, even if its feed returns only a few items. A post removed from the feed for
-// good stays until newer posts push it out.
+// of being seen as new (and lagged) again. All posts are then sorted by date (newest first,
+// posts without a date last, in the feed's order) and cut to the newest MAX_POSTS. A blog's
+// stored list thus grows run by run until it reaches MAX_POSTS, even if its feed returns only
+// a few items. A post removed from the feed for good stays until newer posts push it out.
 //
 // If none of the feed's links is stored (all its links changed, or a short feed rolled over
 // completely since the last successful fetch), the stored posts are kept too, so the stored
@@ -162,8 +172,8 @@
 //   argv2:  path to the existing posts/<id>.json file for this feed
 //   argv3:  newest date listed on dev-news before this run (any parseable date);
 //           if left out, lagged posts are not detected
-//   stdout: JSON array of posts with pubDate normalized, date set and title a string, newest first,
-//           at most MAX_POSTS
+//   stdout: JSON array of posts with pubDate normalized, date set (or null) and title a string,
+//           newest first, at most MAX_POSTS
 //   stderr: error messages if stdin is not valid JSON or not an array
 //
 
@@ -234,10 +244,10 @@ function normalizePubDate(pubDate) {
     return d ? toISO(d) : pubDate;
 }
 
-// date for a new post (strategies 2 and 3)
+// date for a new post (strategies 2 and 3), null if there is nothing to go by
 function newPostDate(pubDate, tracked) {
     const d = parseFeedDate(pubDate);
-    if (!d) return nowISO; // no usable date in the feed — time first seen
+    if (!d) return tracked ? nowISO : null; // no usable date in the feed — time first seen, none if historical
 
     const isFutureDateTime = d > now;
     const isMidnightToday = writtenMidnight(pubDate) !== null && toISO(d).slice(0, 10) === todayUTC;
@@ -264,6 +274,7 @@ const storedByTitleDate = new Map(existing
 // The stored post an incoming post is: the one with its link, else the one with its title and pubDate
 const findStored = post => stored[post.link] || storedByTitleDate.get(titleDateKey(post));
 
+// A post's date as a number to sort by; a null date counts as 1970, so the post sorts last
 const sortTime = post => {
     const t = new Date(post.date).getTime();
     return isNaN(t) ? -Infinity : t;

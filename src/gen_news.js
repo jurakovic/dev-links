@@ -72,6 +72,7 @@ for (const blog of blogsConfig) {
 }
 
 // --- Sort by date descending (`date` set by fix_post_times.js) ---
+// A post without a date (null) counts as 1970, so it sorts last
 const byDateDesc = (a, b) => new Date(b.date) - new Date(a.date);
 
 // --- Read all json files: every post for the blog pages, each blog's newest for the news and category pages ---
@@ -95,6 +96,9 @@ function formatDate(date) {
     const dd = String(d.getDate()).padStart(2, '0');
     return isNaN(yyyy) ? date : `${yyyy}-${mm}-${dd}`;
 }
+
+// A post's date as its line starts with it, '' for a post without one (see fix_post_times.js)
+const datePrefix = post => post.date ? `${formatDate(post.date)} ` : '';
 
 // Markdown escape for titles and descriptions (minimal); `|` keeps kramdown from reading a line holding one as a
 // table row on the site, curly braces keep Liquid from interpreting {{ }} / {% %} there
@@ -123,13 +127,13 @@ function breadcrumb(base, current) {
 // Category tag linking to `href` (GitHub strips the class and shows a plain <kbd>)
 const tagLink = (tag, href) => `[<kbd class="tag tag-${tag.cls}">${tag.label}</kbd>](${href})`;
 
-// A post as two lines: favicon, date, blog ID linked to the blog page and category tag, then the title linked
-// to the post. blogHref(id) gives the blog page's link, tagHref(tag) the tag's; without it the tag is left out.
+// A post as two lines: favicon, date if it has one, blog ID linked to the blog page and category tag, then the title
+// linked to the post. blogHref(id) gives the blog page's link, tagHref(tag) the tag's; without it the tag is left out.
 function renderPost(post, base, tagHref, blogHref) {
     const icon = iconMap[post.feed] || 'blank'; // icon from blogs.json
     const tag = CATEGORY_TAGS[categoryMap[post.feed]];
     const tagStr = tag && tagHref ? ` ${tagLink(tag, tagHref(tag))}` : '';
-    return `![icon](${base.favicon}${icon}.png) <small>${formatDate(post.date)} [${post.feed}](${blogHref(post.feed)})${tagStr}</small>  \n` +
+    return `![icon](${base.favicon}${icon}.png) <small>${datePrefix(post)}[${post.feed}](${blogHref(post.feed)})${tagStr}</small>  \n` +
            `<small>[${postTitle(post)}](${escLink(post.link)})</small>\n\n`;
 }
 
@@ -190,7 +194,7 @@ for (const [id, posts] of Object.entries(postsByBlog)) {
     let page = `\n${breadcrumb(base, `[*dev-news*](../README.md) / ***${id}***`)}\n* * *\n\n${header}\n\n`;
     if (blog && blog.description) page += `<small>${escTitle(blog.description)}</small>\n\n`;
     for (const post of posts) {
-        page += `<small>${formatDate(post.date)} [${postTitle(post)}](${escLink(post.link)})</small>  \n`;
+        page += `<small>${datePrefix(post)}[${postTitle(post)}](${escLink(post.link)})</small>  \n`;
     }
     page += `\n<sub><a href="#top">↑ Top</a></sub>\n`;
     writePage(path.join(BLOG_DIR, `${id}.md`), page);
