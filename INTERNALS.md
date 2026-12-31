@@ -241,7 +241,7 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
    3. The restored files are deleted.
    4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
 
-A feed that fails to download, one that times out included, is logged as `[ERROR] Failed to download <id> (<feed>)`. One that fails to parse, such as an HTTP error page, or has no items, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download, one that times out included, is logged as `[ERROR] Failed to download <id> (<feed>)`. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
 
 ### Deploy GitHub Pages
 
@@ -358,11 +358,11 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
    1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors. Feeds are fetched one after another, so a stalled one would block the rest: curl gives up if connecting takes longer than 15 seconds (`--connect-timeout`) or the whole download longer than 60 (`--max-time`). If curl fails, for this or any other reason, or the response is empty, prints `[ERROR] Failed to download` and goes on to the next feed.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, as a list even if there is only one (yq reads a single element as a map, not an array), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML. An empty or missing title comes out as an object, which fix_post_times.js replaces with `""`.
-      - `link`: Atom `<link rel="alternate" href>`, then `<link href>`, then RSS `<link>` text.
+      - `link`: the `href` of the first Atom `<link>` with `rel="alternate"` or no `rel`, then of the first Atom `<link>` of any other kind, then the RSS `<link>` text. An entry gives one post however many links it has, and one without a link is left out, since a post is only ever shown as a link.
       - `pubDate`: RSS `pubDate`, then Atom `published`, then `updated`.
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.
-   5. On any failure, or if the feed has no items, prints `[ERROR]` and leaves the file as it was.
+   5. On any failure, or if the feed has no items with a link, prints `[ERROR]` and leaves the file as it was.
 
 ### fix_post_times.js
 

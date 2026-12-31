@@ -32,11 +32,16 @@ function update() {
             // .title
         ),
         "link": (
-              (.link[] | select(.["+@rel"] == "alternate")["+@href"])
-            // .link["+@href"]
-            // .link.href
-            // .link._href
-            // .link
+            # Atom: the first alternate link (a link without rel is one too), else the first of any kind.
+            # RSS: the text of <link>.
+            [.link] | flatten(1)
+            | [
+                (.[] | select(tag == "!!map" and (.["+@rel"] // "alternate") == "alternate") | .["+@href"]),
+                (.[] | select(tag == "!!map") | .["+@href"]),
+                (.[] | select(tag == "!!str"))
+              ]
+            | map(select(. != null and . != ""))
+            | .[0]
         ),
         "pubDate": (
                .pubDate
@@ -44,6 +49,8 @@ function update() {
             // .updated
         )
       })
+    # A post is shown as a link, so an entry without one is left out
+    | map(select(.link != null))
   ')
 
   if [ $? -ne 0 ] || [ -z "$new_json" ] || [ "$new_json" = "null" ] || [ "$new_json" = "[]" ]; then
