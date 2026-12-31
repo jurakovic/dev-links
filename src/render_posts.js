@@ -25,6 +25,10 @@ const escHtml = s => String(s)
     .replace(/\{/g, '&#123;') // keep Liquid from interpreting {{ }} / {% %} in titles
     .replace(/\}/g, '&#125;');
 
+// HTML escape for titles that keeps the entities a title already has: some feeds encode them twice, so a title can be
+// stored with `&amp;` or `&nbsp;` in it. The news pages keep them too (escTitle in gen_news.js).
+const escTitle = s => escHtml(s).replace(/&amp;(#\d+|#x[0-9a-f]+|[a-z][a-z0-9]*);/gi, '&$1;');
+
 // Date in YYYY-MM-DD (UTC), empty if not parsable
 function formatDate(date) {
     const d = new Date(date);
@@ -41,7 +45,7 @@ function renderPosts(items, allPostsHref) {
         const dateStr = formatDate(item.date); // set by fix_post_times.js
         const title = typeof item.title === 'string' && item.title.trim() ? item.title : '(untitled)';
         const text = dateStr ? `${dateStr} ${title}` : title;
-        return `<li><span>›</span><a href="${escHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escHtml(text)}</a></li>`;
+        return `<li><span>›</span><a href="${escHtml(item.link)}" target="_blank" rel="noopener noreferrer">${escTitle(text)}</a></li>`;
     }).join('');
     if (allPostsHref) lis += `<li><span>›</span><a href="${escHtml(allPostsHref)}">All Posts</a></li>`;
     return `<blockquote><details><summary>Latest Posts</summary><div><ul>${lis}</ul></div></details></blockquote>`;

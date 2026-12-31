@@ -440,7 +440,7 @@ Runs in the Pages build, after the dev-news files are copied in and gen_news.js 
 - The "All Posts" link is relative to the page: `news/blog/<id>.html` in `README.md`, `../news/blog/<id>.html` in `blogs/README.md`. It is added only if `news/blog/<id>.md` exists, so a run without `gen_news.js --site` first leaves it out.
 - It all stays on one line so kramdown treats it as a single raw HTML block.
 - An empty title shows as `(untitled)`.
-- Titles and links are HTML-escaped, curly braces included, so Liquid doesn't read template tags in titles.
+- Titles and links are HTML-escaped, curly braces included, so Liquid doesn't read template tags in titles. An entity a title already holds (`&amp;`, from a feed that encodes it twice) is kept as it is, as on the news pages; in a link, every `&` is escaped.
 - Dates are in UTC.
 - A div with no posts file or no posts is left empty. On master, where there is no `posts/`, the script changes nothing.
 
