@@ -55,7 +55,7 @@
 //    A stored pubDate is passed through the same normalization as new ones, which
 //    leaves normalized values unchanged and repairs any stored in the feed's format.
 //
-// 2. NEW POST with a future date, midnight today, lagged, or, in a tracked feed, no usable date
+// 2. NEW POST with a future date, midnight today, lagged, or, on top of a tracked feed, no usable date
 //    The feed's date is wrong, late or missing, so the current time (first seen) is
 //    used as a reasonable approximation of when the post was actually published.
 //    → pubDate = feed date normalized as in strategy 3 (raw value if unparseable)
@@ -76,8 +76,9 @@
 //       the post would be listed below posts that were on dev-news before it.
 //       Example: "Wed, 28 Oct 2026 19:27:07 GMT" (stackoverflow) seen on 2026-10-29 17:01,
 //                newest listed "2026-10-29T11:01:40+00:00" → "2026-10-29T17:01:56+00:00"
-//    d) The pubDate can't be parsed (or is missing), so there is no date to normalize, and
-//       the feed is already tracked.
+//    d) The pubDate can't be parsed (or is missing), so there is no date to normalize, the
+//       feed is already tracked, and it lists the post above every stored one, as it does a
+//       genuinely new post.
 //
 //    A midnight pubDate is read as its written calendar date at midnight UTC, whatever
 //    its offset, so these conditions compare the date the feed actually states.
@@ -95,6 +96,11 @@
 //    shown without a date.
 //    Example: paulgraham's feed, which has no dates, fetched for the first time
 //             → all its essays get null, in the feed's order
+//
+//    The same goes for one that a tracked feed lists between stored posts. It is most likely not
+//    new, but one that the cap cut on an earlier run (see MISSING POSTS AND THE CAP).
+//    Example: position 10 of a new feed with 60 posts, the only one without a date
+//             → null on the first fetch and on every later one, and cut each time
 //
 //    Backfill posts are historical too. In a tracked feed, a new post that the feed lists
 //    after the last stored post it lists is an older post, appearing because more of the
@@ -141,6 +147,13 @@
 // posts without a date last, in the feed's order) and cut to the newest MAX_POSTS. A blog's
 // stored list thus grows run by run until it reaches MAX_POSTS, even if its feed returns only
 // a few items. A post removed from the feed for good stays until newer posts push it out.
+//
+// Posts without a date are the first the cap cuts, wherever the feed lists them. One that the
+// feed still lists is new again on the next run: between stored posts it gets no date and is cut
+// again, below them it is dropped as backfill, but above them all it can't be told from a
+// genuinely new post, so it gets the current time (d). The opposite also holds: a genuinely new
+// post without a date that the feed lists below a stored one (a pinned post, say) can't be told
+// from one the cap cut, so it gets no date, or is dropped if it is below them all.
 //
 // If none of the feed's links is stored (all its links changed, or a short feed rolled over
 // completely since the last successful fetch), the stored posts are kept too, so the stored
@@ -244,14 +257,15 @@ function normalizePubDate(pubDate) {
     return d ? toISO(d) : pubDate;
 }
 
-// date for a new post (strategies 2 and 3), null if there is nothing to go by
-function newPostDate(pubDate, tracked) {
+// date for a new post (strategies 2 and 3), null if there is nothing to go by.
+// checkLag: its feed is tracked and it isn't backfill; onTop: its feed is tracked and lists it above every stored post
+function newPostDate(pubDate, checkLag, onTop) {
     const d = parseFeedDate(pubDate);
-    if (!d) return tracked ? nowISO : null; // no usable date in the feed — time first seen, none if historical
+    if (!d) return onTop ? nowISO : null; // no usable date in the feed — time first seen, none if it may be an older post
 
     const isFutureDateTime = d > now;
     const isMidnightToday = writtenMidnight(pubDate) !== null && toISO(d).slice(0, 10) === todayUTC;
-    const isLagged = tracked && d < newestListed && now - d <= MAX_LAG_DAYS * 24 * 60 * 60 * 1000;
+    const isLagged = checkLag && d < newestListed && now - d <= MAX_LAG_DAYS * 24 * 60 * 60 * 1000;
     if (isFutureDateTime || isMidnightToday || isLagged) {
         // Future datetime, today with no real time, or shown by the feed late — assign current time
         return nowISO;
@@ -303,7 +317,9 @@ process.stdin.on('end', () => {
     // Otherwise all posts are new (feed just added, or rolled over completely) and are treated as historical.
     const tracked = posts.some(findStored);
 
-    // Feed position of the last stored post the feed lists, -1 if none. New posts below it are backfill.
+    // Feed positions of the first and last stored post the feed lists, -1 if none. New posts above the first are
+    // new even without a date, new posts below the last are backfill.
+    const firstStored = posts.findIndex(findStored);
     const lastStored = posts.reduce((last, post, i) => findStored(post) ? i : last, -1);
 
     const result = posts.flatMap((post, i) => {
@@ -318,7 +334,7 @@ process.stdin.on('end', () => {
         if (backfill && !parseFeedDate(post.pubDate)) return [];
 
         // New post not seen before — normalize pubDate, add date
-        return [{ ...post, pubDate: normalizePubDate(post.pubDate), date: newPostDate(post.pubDate, tracked && !backfill) }];
+        return [{ ...post, pubDate: normalizePubDate(post.pubDate), date: newPostDate(post.pubDate, tracked && !backfill, i < firstStored) }];
     });
 
     // Keep stored posts the feed no longer returns, then keep the newest MAX_POSTS (see MISSING POSTS AND THE CAP).
