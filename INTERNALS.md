@@ -241,7 +241,7 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
    3. The restored files are deleted.
    4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
 
-A feed that fails to download, one that times out included, is logged as `[ERROR] Failed to download <id> (<feed>)`. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
 
 ### Deploy GitHub Pages
 
@@ -355,7 +355,7 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
 1. Changes to `posts/`.
 2. Reads the newest `date` across all `posts/*.json`, once, before any feed is updated. This "newest listed" date goes to fix_post_times.js to detect lagged posts.
 3. For each feed:
-   1. Downloads it with `curl -Ss -k -L` and a browser User-Agent, so sites don't block it as a bot. `-k` ignores certificate errors. Feeds are fetched one after another, so a stalled one would block the rest: curl gives up if connecting takes longer than 15 seconds (`--connect-timeout`) or the whole download longer than 60 (`--max-time`). If curl fails, for this or any other reason, or the response is empty, prints `[ERROR] Failed to download` and goes on to the next feed.
+   1. Downloads it with `curl -Ss -L` and a browser User-Agent, so sites don't block it as a bot. curl verifies the site's certificate, and refuses a redirect to plain `http` (`--proto-redir '=https'`), which has none to verify. A feed given as `http://` in `blogs.json` is still downloaded, with nothing verified, so use the `https` address. Feeds are fetched one after another, so a stalled one would block the rest: curl gives up if connecting takes longer than 15 seconds (`--connect-timeout`) or the whole download longer than 60 (`--max-time`). If curl fails, for this or any other reason, or the response is empty, prints `[ERROR] Failed to download` and goes on to the next feed.
    2. Converts the XML to JSON with yq. Takes `.rss.channel.item` (RSS 2.0) or `.feed.entry` (Atom), every item, as a list even if there is only one (yq reads a single element as a map, not an array), and maps each to `{title, link, pubDate}`, trying the shapes different feeds use (fix_post_times.js then keeps the newest 50):
       - `title`: plain text, text next to attributes (`+content`), or XHTML. An empty or missing title comes out as an object, which fix_post_times.js replaces with `""`.
       - `link`: the `href` of the first Atom `<link>` with `rel="alternate"` or no `rel`, then of the first Atom `<link>` of any other kind, then the RSS `<link>` text. An entry gives one post however many links it has, and one without a link is left out, since a post is only ever shown as a link.
@@ -599,7 +599,6 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 - `src/update_posts.sh` is not executable in git (mode `100644`). The workflow runs `chmod +x`; locally, run it with `bash`.
 - `update_posts.sh` needs the Go yq v4. The Python `yq` fails on `-p=xml`.
 - `gen_news.js` formats dates in local time, `render_posts.js` in UTC. On the CI runner (UTC) they agree; run locally in another time zone, the news page can show a different day.
-- `curl -k` in `update_posts.sh` ignores certificate errors on every feed.
 - Posts of a removed blog stay on dev-news until its `posts/<id>.json` is deleted there.
 - `selected` has no effect on `tech-companies` blogs: `README.md` has no section for them.
 - `transform_blogs.js` sets `selected: true` on every blog.
