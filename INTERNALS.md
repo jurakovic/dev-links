@@ -77,7 +77,7 @@ The default branch.
   github_pages.yaml     build and deploy the Pages site
   update_posts.yaml     fetch feeds, update dev-news
 _includes/              Jekyll includes: CSS, "Expand all blog posts" button
-blogs/README.md         dev-blogs page: every blog in blogs.json
+blogs/README.md         dev-blogs page: every blog in blogs.json, except the *-main categories
 favicons/               16×16 icons, <icon>.png
 news/README.md          placeholder, replaced at build time by the news page generated from dev-news
 src/                    scripts (not published)
@@ -147,7 +147,7 @@ The source of truth for every blog: an array of objects, indented with 4 spaces,
 | `github`      | update_readme.js                           | A repository URL (`owner/repo`) is shown inline after `url` as `([GitHub](...))`; a profile URL gets its own line. |
 | `category`    | update_readme.js, gen_news.js              | Section, dev-news tag and category page, see [Categories](#categories). |
 | `icon`        | update_readme.js, gen_news.js              | `favicons/<icon>.png`. `blank` for none. |
-| `selected`    | update_readme.js                           | `true`: also listed on `README.md`. Every blog is listed on `blogs/README.md`. |
+| `selected`    | update_readme.js                           | `true`: also listed on `README.md`. Every blog is listed on `blogs/README.md`, except those in a `*-main` category (see [Categories](#categories)). |
 
 ### Categories
 
@@ -159,7 +159,7 @@ A blog's category decides which section of each README it goes into, and which t
 <!-- END DOTNET -->
 ```
 
-update_readme.js replaces everything between the markers. Everything outside them is written by hand.
+update_readme.js replaces everything between the markers. Everything outside them is written by hand. A section whose category has no blogs for that file, such as after its last selected blog is deselected, is emptied; its heading and markers stay. The section of a category that no blog in `blogs.json` has any more is left as it was; empty it by hand.
 
 | `category`       | README.md section (selected blogs)  | blogs/README.md section (all blogs) | dev-news tag and page |
 |------------------|-------------------------------------|-------------------------------------|-----------------------|
@@ -179,7 +179,7 @@ The last column is the tag's label and the slug of the category page, `category/
 
 - `*-main` categories are official blogs (Microsoft, Anthropic and so on), listed in the topic sections at the top of `README.md`. They appear only there, so they must be `selected: true` or they appear nowhere.
 - `README.md` has no `TECH-COMPANIES` markers, so `selected` has no effect on those blogs.
-- update_readme.js warns `Could not find BEGIN/END <CATEGORY> markers` for each category a file has no section for. These warnings are expected.
+- update_readme.js warns `Could not find BEGIN/END <CATEGORY> markers` for each category that has blogs for a file but no section in it. These warnings are expected.
 
 ### blogs.opml (master)
 
@@ -458,7 +458,7 @@ node src/update_readme.js [--readme | --blogs | --all] [category]
 | Option              | Updates |
 |---------------------|---------|
 | `--readme` (default) | `README.md`, selected blogs only |
-| `--blogs`            | `blogs/README.md`, all blogs |
+| `--blogs`            | `blogs/README.md`, selected or not, except the `*-main` categories |
 | `--all`              | both |
 | `category`           | only that section; exits with an error if no blog has that category |
 

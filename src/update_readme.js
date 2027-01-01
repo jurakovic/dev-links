@@ -24,25 +24,26 @@ if (flag === '--readme') {
     updateReadme = true;
 }
 
+const allBlogs = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'blogs.json'), 'utf8'));
+
+// Extract all unique categories, from all blogs: one without selected blogs still has a README.md section to clear
+const allCategories = [...new Set(allBlogs.map(blog => blog.category))];
+
+if (targetCategory && !allCategories.includes(targetCategory)) {
+    console.error(`Error: Category "${targetCategory}" not found in blogs.json`);
+    console.error(`Available categories: ${allCategories.join(', ')}`);
+    process.exit(1);
+}
+
 // Function to update a file
 function updateFile(outputFile, filterSelected) {
-    // Read files
-    const blogsJson = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'blogs.json'), 'utf8'))
-        .filter(blog => filterSelected ? blog.selected === true : true);
+    const blogs = allBlogs.filter(blog => filterSelected ? blog.selected === true : true);
     let readme = fs.readFileSync(path.join(ROOT_DIR, outputFile), 'utf8');
-
-    // Extract all unique categories
-    const allCategories = [...new Set(blogsJson.map(blog => blog.category))];
 
     // Determine which categories to process
     const categories = targetCategory ? [targetCategory] : allCategories;
 
     if (targetCategory) {
-        if (!allCategories.includes(targetCategory)) {
-            console.error(`Error: Category "${targetCategory}" not found in blogs.json`);
-            console.error(`Available categories: ${allCategories.join(', ')}`);
-            process.exit(1);
-        }
         console.log(`[${outputFile}] Updating category: ${targetCategory}`);
     } else {
         console.log(`[${outputFile}] Found ${categories.length} categories: ${categories.join(', ')}`);
@@ -51,12 +52,7 @@ function updateFile(outputFile, filterSelected) {
     // Process each category
     categories.forEach(category => {
         // Filter blogs by category
-        const categoryBlogs = blogsJson.filter(blog => blog.category === category);
-
-        if (categoryBlogs.length === 0) {
-            console.warn(`[${outputFile}] Warning: No blogs found with category "${category}"`);
-            return;
-        }
+        const categoryBlogs = blogs.filter(blog => blog.category === category);
 
         // Generate markdown for each blog
         const categoryMarkdown = categoryBlogs.map(blog => {
@@ -108,12 +104,21 @@ function updateFile(outputFile, filterSelected) {
         const endIndex = readme.indexOf(endMarker);
 
         if (beginIndex === -1 || endIndex === -1) {
-            console.warn(`[${outputFile}] Warning: Could not find BEGIN/END ${categoryUpper} markers`);
+            // Without blogs there is nothing to list, so no section is missing
+            if (categoryBlogs.length > 0) {
+                console.warn(`[${outputFile}] Warning: Could not find BEGIN/END ${categoryUpper} markers`);
+            }
             return;
         }
 
         const before = readme.substring(0, beginIndex + beginMarker.length);
         const after = readme.substring(endIndex);
+
+        if (categoryBlogs.length === 0) {
+            readme = before + '\n\n' + after;
+            console.log(`[${outputFile}] Cleared ${category}: no blogs`);
+            return;
+        }
 
         readme = before + '\n\n' + categoryMarkdown + '\n\n' + after;
 
