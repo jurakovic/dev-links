@@ -22,7 +22,6 @@ const branchName = site ? null : (process.argv[2] || 'master');
 // --- Config ---
 const ROOT_DIR = path.join(__dirname, '..'); // repo root (this script lives in src/)
 const POSTS_DIR = path.join(ROOT_DIR, 'posts');
-const TEMPLATE_FILE = path.join(ROOT_DIR, 'README.template');
 const OUT_DIR = site ? path.join(ROOT_DIR, 'news') : ROOT_DIR;
 const OUTPUT_FILE = path.join(OUT_DIR, 'README.md');
 const CATEGORY_DIR = path.join(OUT_DIR, 'category');
@@ -88,12 +87,12 @@ for (const file of files) {
 }
 allPosts.sort(byDateDesc);
 
-// Date in YYYY-MM-DD (local time), the raw value if not parsable
+// Date in YYYY-MM-DD (UTC), the raw value if not parsable
 function formatDate(date) {
     const d = new Date(date);
-    const yyyy = d.getFullYear();
-    const mm = String(d.getMonth() + 1).padStart(2, '0');
-    const dd = String(d.getDate()).padStart(2, '0');
+    const yyyy = d.getUTCFullYear();
+    const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
+    const dd = String(d.getUTCDate()).padStart(2, '0');
     return isNaN(yyyy) ? date : `${yyyy}-${mm}-${dd}`;
 }
 

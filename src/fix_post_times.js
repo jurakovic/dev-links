@@ -208,8 +208,8 @@ const MAX_LAG_DAYS = 3;
 // Posts kept per feed, the newest by date (see MISSING POSTS AND THE CAP)
 const MAX_POSTS = 50;
 
-// Read existing posts synchronously before stdin processing starts,
-// so the caller can safely redirect our stdout to the same file.
+// Read existing posts synchronously, before stdin is consumed. The caller must not redirect
+// our stdout to this file: the shell would empty it first (see FILE READ SAFETY).
 let existing = [];
 if (existingFile && fs.existsSync(existingFile)) {
     try { existing = JSON.parse(fs.readFileSync(existingFile, 'utf8')); } catch (_) {}

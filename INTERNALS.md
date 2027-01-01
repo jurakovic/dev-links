@@ -288,7 +288,7 @@ Run from a `dev-news*` branch (picked in the Run workflow dropdown), the run is 
    - The "blogs" badge changes from `blogs/README.md` to `blogs/`. jekyll-relative-links turns `[text](page.md)` links into page URLs, but it skips links around an image, which is what a badge is.
    - The "OPML" badge changes from the raw file on GitHub to `blogs.opml`, the site's own copy.
 4. **Render latest posts.** `node src/render_posts.js` fills the Latest Posts lists in `README.md` and `blogs/README.md`. It runs after step 3, so the blog pages its "All Posts" links point to exist.
-5. **Fetch dev-tools branch.** Adds the tools branch as a worktree in `/tmp/dev-tools`, deletes the placeholder `tools/README.md`, and copies the branch's files into `tools/`.
+5. **Fetch dev-tools branch.** Adds the tools branch as a worktree in `/tmp/dev-tools`, deletes the placeholder `tools/README.md`, copies the branch's files into `tools/`, and deletes `tools/.git`, the copy of the worktree's link to the repo.
 6. **Build with Jekyll** (`actions/jekyll-build-pages`) from `./` into `./_site`.
 7. **Upload Pages artifact.**
 
@@ -416,7 +416,7 @@ Generates the news page, the category pages and the blog pages into its output f
 2. Takes the 5 newest posts of each (`NEWS_POSTS_PER_BLOG`) for the news and category pages, and sorts them the same way.
 3. Writes the news page, `README.md`, with the 100 newest of them:
    1. A breadcrumb back to dev-links and dev-blogs, with the `top` anchor.
-   2. Each post as two lines: favicon, date (`YYYY-MM-DD`, left out if the post has none), blog ID and category tag, then the title linked to the post, `(untitled)` if it is empty. The blog ID links to its blog page, `blog/<id>.md`, and the tag to its category page, `category/<slug>/README.md`. In titles, the Markdown characters `*`, `_`, `` ` ``, `[`, `]` and `|` are escaped (`|` for the blog page header, step 5, which kramdown would otherwise read as a table row on the site), `<` and `>` become entities, and `{` and `}` become `&#123;` and `&#125;`, so Liquid doesn't read template tags in titles on the site. In links to posts, `{` and `}` become `%7B` and `%7D`, for the same reason.
+   2. Each post as two lines: favicon, date (`YYYY-MM-DD`, in UTC, left out if the post has none), blog ID and category tag, then the title linked to the post, `(untitled)` if it is empty. The blog ID links to its blog page, `blog/<id>.md`, and the tag to its category page, `category/<slug>/README.md`. In titles, the Markdown characters `*`, `_`, `` ` ``, `[`, `]` and `|` are escaped (`|` for the blog page header, step 5, which kramdown would otherwise read as a table row on the site), `<` and `>` become entities, and `{` and `}` become `&#123;` and `&#125;`, so Liquid doesn't read template tags in titles on the site. In links to posts, `{` and `}` become `%7B` and `%7D`, for the same reason.
    3. An "↑ Top" link.
 4. Deletes `category/` and writes `category/<slug>/README.md` for every category with posts: the 100 newest posts of its blogs, in the same form but without the tag, under a breadcrumb that also links back to the news page (`../../README.md`). Deleting first means a renamed or emptied category leaves no stale page. Posts whose blog has no known category are on no category page.
 5. Deletes `blog/` and writes `blog/<id>.md` for every posts file with posts: a breadcrumb that also links back to the news page (`../README.md`), a header with the blog's icon, `author | title` (either one alone if the other is empty), escaped like the titles and linked to its `url`, encoded like the links to posts, and its category tag, then the blog's `description`, if it has one, as a paragraph in `<small>` (the size of the post lines), escaped like the titles, then every stored post as one line, newest first, posts without a date last: date, left out if the post has none, and title linked to the post, `(untitled)` if it is empty. A blog no longer in `blogs.json` gets the blank icon and its ID, unlinked, and no description. Deleting first means a removed posts file leaves no stale page.
@@ -603,12 +603,10 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 
 - `src/update_posts.sh` is not executable in git (mode `100644`). The workflow runs `chmod +x`; locally, run it with `bash`.
 - `update_posts.sh` needs the Go yq v4. The Python `yq` fails on `-p=xml`.
-- `gen_news.js` formats dates in local time, `render_posts.js` in UTC. On the CI runner (UTC) they agree; run locally in another time zone, the news page can show a different day.
 - Posts of a removed blog stay on dev-news until its `posts/<id>.json` is deleted there.
 - `selected` has no effect on `tech-companies` blogs: `README.md` has no section for them.
 - `transform_blogs.js` sets `selected: true` on every blog.
 - `add_blog.js` downloads the favicon before checking for a duplicate ID, so it overwrites the existing icon.
-- `gen_news.js` defines `TEMPLATE_FILE` (`README.template`) but doesn't use it.
 
 * * *
 
