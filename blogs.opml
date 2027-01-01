@@ -19,7 +19,6 @@
 <outline type="rss" text="Stephen Cleary" title="Stephen Cleary" htmlUrl="https://blog.stephencleary.com" xmlUrl="https://feeds.feedburner.com/NitoPrograms" />
 <outline type="rss" text="Jon Skeet" title="Jon Skeet" htmlUrl="https://codeblog.jonskeet.uk" xmlUrl="https://codeblog.jonskeet.uk/feed/" />
 <outline type="rss" text="Jimmy Bogard" title="Jimmy Bogard" htmlUrl="https://www.jimmybogard.com" xmlUrl="https://feeds.feedburner.com/grabbagoft" />
-<outline type="rss" text="Chris Patterson" title="PhatBoyG.com" htmlUrl="https://blog.phatboyg.com" xmlUrl="" />
 <outline type="rss" text="Mattias Karlsson" title="devlead" htmlUrl="https://www.devlead.se" xmlUrl="https://www.devlead.se/feed.rss" />
 <outline type="rss" text="Steven Giesel" title="Steven Giesel" htmlUrl="https://steven-giesel.com/archive" xmlUrl="https://steven-giesel.com/feed.rss" />
 <outline type="rss" text="Adam Sitnik" title=".NET Performance and Reliability" htmlUrl="https://adamsitnik.com" xmlUrl="https://adamsitnik.com/feed.xml" />
@@ -28,8 +27,6 @@
 <outline type="rss" text="Phil Haack" title="You've Been Haacked" htmlUrl="https://haacked.com/archives/" xmlUrl="https://haacked.com/atom.xml" />
 <outline type="rss" text="Erik Ejlskov Jensen" title=".NET Data Access and more" htmlUrl="https://erikej.github.io" xmlUrl="https://erikej.github.io/feed.xml" />
 <outline type="rss" text="Vladimir Khorikov" title="Enterprise Craftsmanship" htmlUrl="https://enterprisecraftsmanship.com/archives" xmlUrl="https://enterprisecraftsmanship.com/index.xml" />
-<outline type="rss" text="Jon Hilton" title="Practical Engineer" htmlUrl="https://jonhilton.net/post/" xmlUrl="" />
-<outline type="rss" text="Mike Brind" title="Mikesdotnetting (Razor Pages, Blazor)" htmlUrl="https://www.mikesdotnetting.com" xmlUrl="" />
 <outline type="rss" text="Martin Fowler" title="Martin Fowler" htmlUrl="https://www.martinfowler.com/recent-changes.html" xmlUrl="https://www.martinfowler.com/feed.atom" />
 <outline type="rss" text="Simon Willison" title="Simon Willison" htmlUrl="https://simonwillison.net" xmlUrl="https://simonwillison.net/atom/everything/" />
 <outline type="rss" text="Peter Steinberger" title="Peter Steinberger" htmlUrl="https://steipete.me" xmlUrl="https://steipete.me/rss.xml" />
@@ -68,7 +65,6 @@
 <outline type="rss" text="Swizec Teller" title="Swizec Teller" htmlUrl="https://swizec.com/blog" xmlUrl="https://swizec.com/rss.xml" />
 <outline type="rss" text="Uwe Ricken" title="SQL Server Blog" htmlUrl="https://www.db-berater.de/sql-server-blog/" xmlUrl="https://www.db-berater.de/feed/" />
 <outline type="rss" text="SQLPerformance.com" title="SQLPerformance.com" htmlUrl="https://sqlperformance.com" xmlUrl="https://sqlperformance.com/feed" />
-<outline type="rss" text="Matthias Kainer" title="Matthias Kainer" htmlUrl="https://matthias-kainer.de/#blog" xmlUrl="" />
 <outline type="rss" text="Hillel Wayne" title="Hillel Wayne" htmlUrl="https://www.hillelwayne.com/post/" xmlUrl="https://www.hillelwayne.com/post/index.xml" />
 <outline type="rss" text="Benjamin Cane" title="Benjamin Cane" htmlUrl="https://bencane.com" xmlUrl="https://bencane.com/feed.xml" />
 <outline type="rss" text="Gui Ferreira" title="Gui Ferreira" htmlUrl="https://guiferreira.me/blog/" xmlUrl="https://guiferreira.me/feed.xml" />
@@ -78,13 +74,11 @@
 <outline type="rss" text="Vivek Trivedy" title="Vivek Trivedy" htmlUrl="https://www.vtrivedy.com/posts" xmlUrl="https://vtrivedy.com/rss.xml" />
 <outline type="rss" text="David Crawshaw" title="David Crawshaw" htmlUrl="https://crawshaw.io" xmlUrl="https://crawshaw.io/atom.xml" />
 <outline type="rss" text="Chris Parsons" title="Chris Parsons" htmlUrl="https://www.chrismdp.com/articles/" xmlUrl="https://www.chrismdp.com/feed.xml" />
-<outline type="rss" text="Rémi Louf" title="The Typical Set" htmlUrl="https://www.thetypicalset.com/blog/" xmlUrl="" />
 <outline type="rss" text="Willem van den Ende" title="Willem van den Ende" htmlUrl="https://willemvandenende.com/blog/engineering" xmlUrl="https://willemvandenende.com/api/blog/engineering/feed.xml" />
 <outline type="rss" text="Aaron Brethorst" title="Aaron Brethorst" htmlUrl="https://www.brethorsting.com/blog" xmlUrl="https://www.brethorsting.com/feed.xml" />
 <outline type="rss" text="Wes McKinney" title="Wes McKinney" htmlUrl="https://wesmckinney.com/archives" xmlUrl="https://wesmckinney.com/archives.xml" />
 <outline type="rss" text="Jason Taylor" title="Jason Taylor" htmlUrl="https://jasontaylor.dev" xmlUrl="https://jasontaylor.dev/rss/" />
 <outline type="rss" text="Brent Ozar" title="Brent Ozar" htmlUrl="https://www.brentozar.com/blog/" xmlUrl="https://feeds.feedburner.com/BrentOzarUnlimited" />
-<outline type="rss" text="Vincent Driessen" title="Vincent Driessen" htmlUrl="https://nvie.com/posts/" xmlUrl="" />
 <outline type="rss" text="Bryan Cantrill" title="The Observation Deck" htmlUrl="https://bcantrill.dtrace.org" xmlUrl="https://bcantrill.dtrace.org/index.xml" />
 <outline type="rss" text="Dave Rupert" title="Dave Rupert" htmlUrl="https://daverupert.com" xmlUrl="https://daverupert.com/atom.xml" />
 <outline type="rss" text="Daniel Stenberg" title="curl, open source and networking" htmlUrl="https://daniel.haxx.se/blog/" xmlUrl="https://daniel.haxx.se/blog/feed/" />
@@ -95,12 +89,10 @@
 <outline type="rss" text="James Randall" title="James Randall" htmlUrl="https://www.jamesdrandall.com/posts/" xmlUrl="https://www.jamesdrandall.com/posts/index.xml" />
 <outline type="rss" text="No One's Happy" title="No One's Happy" htmlUrl="https://nooneshappy.com" xmlUrl="https://nooneshappy.com/rss.xml" />
 <outline type="rss" text="Anthropic Engineering" title="Anthropic Engineering" htmlUrl="https://www.anthropic.com/engineering" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml" />
-<outline type="rss" text="Agentic Patterns" title="Agentic Patterns" htmlUrl="https://www.agentic-patterns.com" xmlUrl="" />
 <outline type="rss" text="Hugo Kornelis" title="SQLServerFast.com" htmlUrl="https://sqlserverfast.com/blog/" xmlUrl="https://sqlserverfast.com/feed/" />
 <outline type="rss" text="Paul Graham" title="Essays" htmlUrl="https://paulgraham.com/articles.html" xmlUrl="https://raw.githubusercontent.com/Olshansk/pgessays-rss/main/feed.xml" />
 <outline type="rss" text="Laurie Voss" title="Seldo.com" htmlUrl="https://seldo.com" xmlUrl="https://seldo.com/rss.xml" />
 <outline type="rss" text="Andrej Karpathy" title="Andrej Karpathy" htmlUrl="https://karpathy.bearblog.dev/blog/" xmlUrl="https://karpathy.bearblog.dev/feed/" />
-<outline type="rss" text="Brandon Thomas" title="Brandon Thomas" htmlUrl="https://brand.io/articles" xmlUrl="" />
 <outline type="rss" text="Jeff Iannucci" title="The Desert DBA" htmlUrl="https://desertdba.com" xmlUrl="https://desertdba.com/feed/" />
 <outline type="rss" text="Geoffrey Huntley" title="Geoffrey Huntley" htmlUrl="https://ghuntley.com" xmlUrl="https://ghuntley.com/rss/" />
 </outline>
