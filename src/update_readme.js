@@ -104,8 +104,9 @@ function updateFile(outputFile, filterSelected) {
         const endIndex = readme.indexOf(endMarker);
 
         if (beginIndex === -1 || endIndex === -1) {
-            // Without blogs there is nothing to list, so no section is missing
-            if (categoryBlogs.length > 0) {
+            // With neither blogs nor markers there is nothing to list, so no section is missing.
+            // With one marker of the two there is a section, which can't be updated or cleared
+            if (categoryBlogs.length > 0 || beginIndex !== endIndex) {
                 console.warn(`[${outputFile}] Warning: Could not find BEGIN/END ${categoryUpper} markers`);
             }
             return;

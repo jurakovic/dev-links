@@ -179,7 +179,7 @@ The last column is the tag's label and the slug of the category page, `category/
 
 - `*-main` categories are official blogs (Microsoft, Anthropic and so on), listed in the topic sections at the top of `README.md`. They appear only there, so they must be `selected: true` or they appear nowhere.
 - `README.md` has no `TECH-COMPANIES` markers, so `selected` has no effect on those blogs.
-- update_readme.js warns `Could not find BEGIN/END <CATEGORY> markers` for each category that has blogs for a file but no section in it. These warnings are expected.
+- update_readme.js warns `Could not find BEGIN/END <CATEGORY> markers` for each category that has blogs for a file but no section in it. These warnings are expected. The same warning for a category that does have a section in the file, with or without blogs, means that one of its two markers is missing: the section is left as it was until the marker is put back.
 
 ### blogs.opml (master)
 
