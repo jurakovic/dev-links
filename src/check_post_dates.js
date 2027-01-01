@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 //
-// check_pubdates.js — Report posts whose date is later than their git blame commit date.
+// check_post_dates.js — Report posts whose date is later than their git blame commit date.
 //
 // Checks each post's `date` (set by fix_post_times.js). pubDate is the feed's own date,
 // which can be in the future, and is not checked.
 //
 // USAGE
-//   node src/check_pubdates.js [branch]
+//   node src/check_post_dates.js [branch]
 //
 //   branch: git ref to blame against (default: origin/dev-news)
 //

@@ -209,7 +209,7 @@ One file per blog with a feed, created on the first successful fetch. An array o
 
 Both dates are written in UTC with an explicit offset, for example `2026-10-28T19:27:07+00:00`.
 
-Written only by update_posts.sh, through fix_post_times.js. gen_news.js, render_posts.js and check_pubdates.js read only `date`.
+Written only by update_posts.sh, through fix_post_times.js. gen_news.js, render_posts.js and check_post_dates.js read only `date`.
 
 The Pages build also copies these files into the site, so they are served at `/dev-links/posts/<id>.json`.
 
@@ -337,7 +337,7 @@ All scripts are in `src/` (excluded from the site). The Node scripts use only th
 | [update_readme.js](#update_readmejs)       | by hand, on master                            | Regenerate README sections from `blogs.json` |
 | [add_blog.js](#add_blogjs)                 | by hand, on master                            | Add a blog to `blogs.json` |
 | [gen_opml.js](#gen_opmljs)                 | by hand, on master                            | Generate `blogs.opml` |
-| [check_pubdates.js](#check_pubdatesjs)     | by hand, on master                            | Find posts dated later than the commit that stored them |
+| [check_post_dates.js](#check_post_datesjs) | by hand, on master                            | Find posts dated later than the commit that stored them |
 
 ### update_posts.sh
 
@@ -495,11 +495,11 @@ node src/gen_opml.js
 
 Writes `blogs.opml` with every blog that has a feed. `text` is the author, or the title when there is no author; `title` is the reverse.
 
-### check_pubdates.js
+### check_post_dates.js
 
 ```bash
 git fetch origin dev-news
-node src/check_pubdates.js [ref]   # default: origin/dev-news
+node src/check_post_dates.js [ref]   # default: origin/dev-news
 ```
 
 Runs `git blame` on every `posts/*.json` at `ref` and reports each `"date"` later than the commit that wrote that line: a date that was in the future when it was stored. A check on fix_post_times.js. Prints `No issues found.` when there are none.
