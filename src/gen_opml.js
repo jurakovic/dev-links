@@ -26,7 +26,8 @@ const escapeXml = (value) => value
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
 
-const outlines = blogs.map(blog => {
+// A blog without a feed is left out: a feed reader has nothing to subscribe to
+const outlines = blogs.filter(blog => blog.feed).map(blog => {
   const text = escapeXml(blog.author || blog.title);
   const title = escapeXml(blog.title || blog.author);
   const htmlUrl = escapeXml(blog.url);
