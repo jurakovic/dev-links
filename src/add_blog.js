@@ -53,6 +53,14 @@ const ENTITIES = new Map([
   ['raquo', '»']
 ]);
 
+// Characters of the numeric entities 128 to 159: as in browsers, the Windows-1252 ones, not Unicode's
+// invisible control characters. Empty where it has none. Listed here, as TextDecoder gives the control
+// characters in some Node versions (22.13, 23.7)
+const WINDOWS_1252 = [
+  '€', '', '‚', 'ƒ', '„', '…', '†', '‡', 'ˆ', '‰', 'Š', '‹', 'Œ', '', 'Ž', '',
+  '', '‘', '’', '“', '”', '•', '–', '—', '˜', '™', 'š', '›', 'œ', '', 'ž', 'Ÿ'
+];
+
 // Decode HTML entities once, so &amp;lt; becomes &lt; and not <. Unknown ones stay as they are
 function decodeEntities(s) {
   return s.replace(/&(?:#(\d+)|#x([\da-f]+)|(\w+));/gi, (entity, dec, hex, name) => {
@@ -60,6 +68,9 @@ function decodeEntities(s) {
       return ENTITIES.get(name) || entity;
     }
     const code = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+    if (code >= 128 && code <= 159) {
+      return WINDOWS_1252[code - 128] || entity;
+    }
     return code > 0 && code <= 0x10FFFF ? String.fromCodePoint(code) : entity;
   });
 }
