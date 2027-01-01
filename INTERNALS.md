@@ -483,7 +483,7 @@ node src/add_blog.js https://third-bit.com/blog/ https://third-bit.com/atom.xml 
 ```
 
 1. Makes the ID from the host name without `www.` and the last part, with dots turned into dashes: `martin.kleppmann.com` → `martin-kleppmann`.
-2. Takes the title from the page's `<title>`, with a 10-second timeout.
+2. Takes the title from the page's `<title>`, with its HTML entities decoded. Follows up to 5 redirects, with a 10-second timeout for all of them together; the entry keeps `<url>` as given. The title is `""`, with a warning, if the page can't be fetched, answers with an error, redirects too often or takes too long.
 3. Downloads a 16 px favicon from Google's favicon service into `favicons/<id>.png`. On a 404 the icon is `blank`.
 4. Appends the entry to `blogs.json` with `description: ""`, `extras: []` and `selected: false`. The category defaults to `general`.
 5. Stops if the ID already exists. The favicon was already downloaded by then and has overwritten `favicons/<id>.png`.

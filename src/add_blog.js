@@ -32,56 +32,116 @@ function getIdFromUrl(urlString) {
   }
 }
 
-// Fetch page title from HTML
+// Named HTML entities common in titles
+const ENTITIES = new Map([
+  ['amp', '&'],
+  ['lt', '<'],
+  ['gt', '>'],
+  ['quot', '"'],
+  ['apos', "'"],
+  ['nbsp', ' '],
+  ['ndash', '–'],
+  ['mdash', '—'],
+  ['lsquo', '‘'],
+  ['rsquo', '’'],
+  ['ldquo', '“'],
+  ['rdquo', '”'],
+  ['hellip', '…'],
+  ['middot', '·'],
+  ['bull', '•'],
+  ['laquo', '«'],
+  ['raquo', '»']
+]);
+
+// Decode HTML entities once, so &amp;lt; becomes &lt; and not <. Unknown ones stay as they are
+function decodeEntities(s) {
+  return s.replace(/&(?:#(\d+)|#x([\da-f]+)|(\w+));/gi, (entity, dec, hex, name) => {
+    if (name) {
+      return ENTITIES.get(name) || entity;
+    }
+    const code = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+    return code > 0 && code <= 0x10FFFF ? String.fromCodePoint(code) : entity;
+  });
+}
+
+// Get the title from a page's HTML, empty if it has none
+function getTitle(html) {
+  const match = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+  return match ? decodeEntities(match[1]).replace(/\s+/g, ' ').trim() : '';
+}
+
+// Fetch page title from HTML, following up to 5 redirects. Empty, with a warning, if that fails
 function fetchTitle(urlString) {
-  return new Promise((resolve, reject) => {
-    const client = urlString.startsWith('https') ? https : http;
-    
-    const timeout = setTimeout(() => {
-      req.destroy();
-      resolve(''); // Resolve with empty string on timeout
-    }, 10000); // 10 second timeout
-    
-    const req = client.get(urlString, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (res) => {
-      let data = '';
-      
-      res.on('data', (chunk) => {
-        data += chunk;
-        // Stop early if we found the title
-        if (data.includes('</title>')) {
-          clearTimeout(timeout);
-          req.destroy();
-          const match = data.match(/<title[^>]*>([^<]+)<\/title>/i);
-          if (match) {
-            resolve(match[1].trim());
-          } else {
-            resolve('');
-          }
-        }
-      });
-      
-      res.on('end', () => {
-        clearTimeout(timeout);
-        const match = data.match(/<title[^>]*>([^<]+)<\/title>/i);
-        if (match) {
-          resolve(match[1].trim());
-        } else {
-          resolve('');
-        }
-      });
-      
-      res.on('error', (err) => {
-        clearTimeout(timeout);
-        console.log(`Warning: Could not fetch title - ${err.message}`);
-        resolve(''); // Resolve with empty string on error
-      });
-    });
-    
-    req.on('error', (err) => {
+  return new Promise((resolve) => {
+    let req;
+    let finished = false;
+
+    // Only the first call counts: a request destroyed halfway reports an error afterwards
+    const finish = (title, warning) => {
+      if (finished) {
+        return;
+      }
+      finished = true;
       clearTimeout(timeout);
-      console.log(`Warning: Could not fetch title - ${err.message}`);
-      resolve(''); // Resolve with empty string on error
-    });
+      req.destroy();
+      if (warning) {
+        console.log(`Warning: Could not fetch title - ${warning}`);
+      }
+      resolve(title);
+    };
+
+    // A refused connection can have an empty message
+    const fail = (err) => finish('', err.message || err.code);
+
+    // 10 second timeout, for the page and its redirects together
+    const timeout = setTimeout(() => finish('', 'timed out'), 10000);
+
+    const get = (pageUrl, redirectCount = 0) => {
+      const client = new URL(pageUrl).protocol === 'https:' ? https : http;
+
+      req = client.get(pageUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } }, (res) => {
+        const location = res.headers.location;
+
+        if ([301, 302, 303, 307, 308].includes(res.statusCode) && location) {
+          if (redirectCount >= 5) {
+            finish('', 'too many redirects');
+            return;
+          }
+          req.destroy(); // The redirect's own page isn't needed
+          try {
+            const redirectUrl = new URL(location, pageUrl).href;
+            console.log(`Following redirect to: ${redirectUrl}`);
+            get(redirectUrl, redirectCount + 1);
+          } catch (err) {
+            fail(err); // Not a valid http(s) address
+          }
+          return;
+        }
+
+        if (res.statusCode < 200 || res.statusCode > 299) {
+          finish('', `HTTP ${res.statusCode}`);
+          return;
+        }
+
+        let data = '';
+        res.setEncoding('utf8'); // Keeps a character split between two chunks intact
+
+        res.on('data', (chunk) => {
+          data += chunk;
+          // Stop early if we found the title
+          if (/<\/title>/i.test(data)) {
+            finish(getTitle(data));
+          }
+        });
+
+        res.on('end', () => finish(getTitle(data)));
+        res.on('error', fail);
+      });
+
+      req.on('error', fail);
+    };
+
+    get(urlString);
   });
 }
 
