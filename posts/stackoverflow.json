@@ -1,5 +1,11 @@
 [
   {
+    "title": "Engineering coffee orders over GraphQL",
+    "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+    "pubDate": "2027-01-01T05:40:00+00:00",
+    "date": "2027-01-01T05:40:00+00:00"
+  },
+  {
     "title": "Why demand for code is infinite: How AI creates more developer jobs",
     "link": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
     "pubDate": "2026-12-31T15:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/",
     "pubDate": "2026-11-05T16:02:13+00:00",
     "date": "2026-11-05T16:02:13+00:00"
-  },
-  {
-    "title": "Your .NET parallel loop can become serial in a one-CPU container",
-    "link": "https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/",
-    "pubDate": "2026-11-04T16:34:13+00:00",
-    "date": "2026-11-04T16:34:13+00:00"
   }
 ]

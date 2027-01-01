@@ -6,6 +6,7 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) [The Stack Overflow Blog](https://stackoverflow.blog) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
+<small>2027-01-01 [Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/)</small>  
 <small>2026-12-31 [Why demand for code is infinite: How AI creates more developer jobs](https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/)</small>  
 <small>2026-12-30 [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/)</small>  
 <small>2026-12-29 [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/)</small>  
@@ -55,6 +56,5 @@
 <small>2026-11-09 [Never Share Your Password Again — The OAuth 2.0 Solution](https://stackoverflow.blog/2026/11/09/never-share-your-password-again-the-oauth-2-0-solution/)</small>  
 <small>2026-11-06 [Welcome to life in the chip age](https://stackoverflow.blog/2026/11/06/welcome-to-life-in-the-chip-age/)</small>  
 <small>2026-11-05 [Don’t Build the Reusable Component Yet](https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/)</small>  
-<small>2026-11-04 [Your .NET parallel loop can become serial in a one-CPU container](https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>
