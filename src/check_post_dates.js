@@ -1,17 +1,17 @@
 #!/usr/bin/env node
 //
-// check_pubdates.js — Report posts whose date is later than their git blame commit date.
+// check_post_dates.js — Report posts whose date is later than their git blame commit date.
 //
 // Checks each post's `date` (set by fix_post_times.js). pubDate is the feed's own date,
 // which can be in the future, and is not checked.
 //
 // USAGE
-//   node src/check_pubdates.js [branch]
+//   node src/check_post_dates.js [branch]
 //
 //   branch: git ref to blame against (default: origin/dev-news)
 //
 
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 const path = require('path');
 
 const ROOT_DIR = path.join(__dirname, '..'); // repo root (this script lives in src/)
@@ -20,7 +20,7 @@ const branch = process.argv[2] || 'origin/dev-news';
 
 let files;
 try {
-    const out = execSync(`git ls-tree --name-only ${branch} posts/`, { encoding: 'utf8', cwd: ROOT_DIR });
+    const out = execFileSync('git', ['ls-tree', '--name-only', branch, 'posts/'], { encoding: 'utf8', cwd: ROOT_DIR });
     files = out.trim().split('\n').filter(f => f.endsWith('.json'));
 } catch (e) {
     console.error(`Failed to list posts on ${branch}: ${e.message}`);
@@ -32,7 +32,7 @@ let issues = 0;
 for (const filePath of files) {
     let blame;
     try {
-        blame = execSync(`git blame ${branch} -- ${filePath}`, { encoding: 'utf8', cwd: ROOT_DIR });
+        blame = execFileSync('git', ['blame', branch, '--', filePath], { encoding: 'utf8', cwd: ROOT_DIR });
     } catch (e) {
         console.error(`Failed to blame ${filePath}: ${e.message}`);
         continue;

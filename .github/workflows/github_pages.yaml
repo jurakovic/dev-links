@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - master
-      - dev-news
   workflow_dispatch:
     inputs:
       content_branch:
@@ -69,6 +68,7 @@ jobs:
           git worktree add /tmp/dev-tools "origin/$DEV_TOOLS_BRANCH"
           rm -f tools/README.md
           cp -r /tmp/dev-tools/. tools/
+          rm -f tools/.git # the worktree's link to the repo, not a file of the branch
           git worktree remove /tmp/dev-tools
 
       - name: Build with Jekyll
