@@ -270,6 +270,8 @@ File: [`.github/workflows/github_pages.yaml`](https://github.com/jurakovic/dev-l
 
 Run from a `dev-news*` branch (picked in the Run workflow dropdown), the run is that branch's caller workflow, which calls master's copy with no inputs. `github.ref_name` is then that branch, so the pipeline and the content are master's and the posts are that branch's. No branch name ends up in the site's links: the news page is generated with relative links, so the site works the same whichever branches are picked.
 
+**One at a time.** Every run publishes to the same site, so all of them, whatever started them, share the concurrency group `pages`, from build to deploy. If only the deploys took turns, a slower run with an older build could still deploy last. A second run waits for the first to end, then builds the branches as they are by then. Only one run waits at a time: a newer one replaces it, even if it is a manual run with other inputs, and the replaced run ends as canceled. The group is set in this workflow, not in dev-news's caller, which must not have one with the same name: the caller would hold the group that the workflow it calls waits for. The build job is canceled after 10 minutes, so a stuck one doesn't block the runs behind it; normally it takes under one.
+
 **Build job:**
 
 1. **Checkout content.** Checks out the content branch with full history.
@@ -294,7 +296,7 @@ Run from a `dev-news*` branch (picked in the Run workflow dropdown), the run is 
 6. **Build with Jekyll** (`actions/jekyll-build-pages`) from `./` into `./_site`.
 7. **Upload Pages artifact.**
 
-**Deploy job:** `actions/deploy-pages` publishes the artifact.
+**Deploy job:** `actions/deploy-pages` publishes the artifact. If the deployment takes longer than 10 minutes, the action gives up and cancels it. The job's own limit, 15 minutes, is above that, which leaves the action time to do that.
 
 All of these changes stay in the build workspace and are never committed. There is no preview environment: every run publishes to the live site.
 
