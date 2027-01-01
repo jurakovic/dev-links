@@ -8,6 +8,7 @@
 
 <small>Founder and lead developer of curl, which has been a full-time job through wolfSSL. Has been active in the IETF HTTP and QUIC working groups. The blog covers curl releases, security vulnerabilities, open-source maintenance and the flood of AI-generated bug reports.</small>
 
+<small>2026-12-31 [Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/)</small>  
 <small>2026-12-30 [are we anacron-attack safe?](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)</small>  
 <small>2026-12-29 [mandatory libcurl examples](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)</small>  
 <small>2026-12-21 [curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)</small>  

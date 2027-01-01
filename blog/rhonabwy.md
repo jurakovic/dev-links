@@ -8,6 +8,7 @@
 
 <small>Seattle engineer and manager; formerly CTO at SunLink, a director at Dell EMC and VP of Engineering at Nebula. Wrote Kubernetes for Developers and Using Combine, and has taken part in Swift's documentation (DocC) working group. Writes about Swift, DocC and agentic coding.</small>
 
+<small>2027-01-01 [Safely using power tools (agentic coding or otherwise)](https://rhonabwy.com/2026/12/31/safely-using-power-tools-agentic-coding-or-otherwise/)</small>  
 <small>2026-08-15 [Software Engineering fundamentals matter more than ever](https://rhonabwy.com/2026/08/15/software-engineering-fundamentals-matter-more-than-ever/)</small>  
 <small>2026-02-15 [Navigation Notes – Agentic coding](https://rhonabwy.com/2026/02/15/navigation-notes-agentic-coding/)</small>  
 <small>2026-02-08 [The best thing I ever made](https://rhonabwy.com/2026/02/08/the-best-thing-i-ever-made/)</small>  

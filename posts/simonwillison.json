@@ -1,5 +1,23 @@
 [
   {
+    "title": "Quoting Ben Collins",
+    "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "pubDate": "2027-01-01T01:39:12+00:00",
+    "date": "2027-01-01T01:39:12+00:00"
+  },
+  {
+    "title": "unkernel",
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "pubDate": "2026-12-31T23:47:39+00:00",
+    "date": "2026-12-31T23:47:39+00:00"
+  },
+  {
+    "title": "Grok 5 and River-1-Base",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "pubDate": "2026-12-31T23:33:36+00:00",
+    "date": "2026-12-31T23:33:36+00:00"
+  },
+  {
     "title": "Quoting Helen Toner",
     "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
     "pubDate": "2026-12-30T12:44:22+00:00",
@@ -280,23 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
     "pubDate": "2026-12-14T23:01:10+00:00",
     "date": "2026-12-15T05:01:19+00:00"
-  },
-  {
-    "title": "sqlite-utils 4.4",
-    "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-    "pubDate": "2026-12-14T22:41:58+00:00",
-    "date": "2026-12-15T05:01:19+00:00"
-  },
-  {
-    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-    "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-    "pubDate": "2026-12-14T23:52:55+00:00",
-    "date": "2026-12-14T23:52:55+00:00"
-  },
-  {
-    "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-    "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-    "pubDate": "2026-12-13T23:45:15+00:00",
-    "date": "2026-12-13T23:45:15+00:00"
   }
 ]

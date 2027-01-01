@@ -8,6 +8,9 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2027-01-01 [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)</small>  
+<small>2026-12-31 [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)</small>  
+<small>2026-12-31 [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)</small>  
 <small>2026-12-30 [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)</small>  
 <small>2026-12-30 [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)</small>  
 <small>2026-12-30 [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)</small>  
@@ -55,8 +58,5 @@
 <small>2026-12-15 [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)</small>  
 <small>2026-12-15 [Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/)</small>  
 <small>2026-12-15 [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)</small>  
-<small>2026-12-15 [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)</small>  
-<small>2026-12-14 [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)</small>  
-<small>2026-12-13 [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

@@ -8,6 +8,7 @@
 
 <small>Co-founded Oxide Computer as its CTO, after 14 years at Sun (co-creator of DTrace) and 9 at Joyent. Co-hosts the Oxide and Friends podcast and writes about systems, engineering culture and industry history.</small>
 
+<small>2027-01-01 [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)</small>  
 <small>2026-09-27 [Fool's Expertise](https://bcantrill.dtrace.org/2026/09/27/fools-expertise/)</small>  
 <small>2026-09-20 [What Sun got wrong](https://bcantrill.dtrace.org/2026/09/20/what-sun-got-wrong/)</small>  
 <small>2026-09-13 [The contagion of fear](https://bcantrill.dtrace.org/2026/09/13/the-contagion-of-fear/)</small>  

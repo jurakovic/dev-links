@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2027-01-01 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-31 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-31 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/chrismdp.png) <small>2026-12-31 [chrismdp](../../blog/chrismdp.md)</small>  
 <small>[AI Will Start to Disappear in 2027](https://www.chrismdp.com/ai-will-start-to-disappear-in-2027/)</small>
 
@@ -19,20 +28,11 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-29 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-12-29 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Can You Master a Tool You Can’t Understand?](https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seldo.png) <small>2026-12-29 [seldo](../../blog/seldo.md)</small>  
 <small>[Seven predictions for 2027](https://seldo.com/posts/seven-predictions-for-2027)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-27 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-12-27 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)</small>

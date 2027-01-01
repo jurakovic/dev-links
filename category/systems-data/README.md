@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/bcantrill-dtrace.png) <small>2027-01-01 [bcantrill-dtrace](../../blog/bcantrill-dtrace.md)</small>  
+<small>[What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-31 [daniel-haxx](../../blog/daniel-haxx.md)</small>  
+<small>[Cookies refreshed: RFC 10025](https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-31 [pauldix](../../blog/pauldix.md)</small>  
 <small>[Now that software is solved, what do we do?](https://pauldix.com/now-that-software-is-solved-whats-next)</small>
 
@@ -36,9 +42,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-09 [daniel-haxx](../../blog/daniel-haxx.md)</small>  
 <small>[curl 8.24.0](https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-08 [daniel-haxx](../../blog/daniel-haxx.md)</small>  
-<small>[A fellow of the royal engineering academy](https://daniel.haxx.se/blog/2026/12/08/a-fellow-of-the-royal-engineering-academy/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-03 [pauldix](../../blog/pauldix.md)</small>  
 <small>[Reflections on uneven AI dispersion](https://pauldix.com/reflections-on-uneven-ai-dispersion)</small>
@@ -81,9 +84,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-06-07 [antirez](../../blog/antirez.md)</small>  
 <small>[A new era for software testing](http://antirez.com/news/168)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/bcantrill-dtrace.png) <small>2026-05-25 [bcantrill-dtrace](../../blog/bcantrill-dtrace.md)</small>  
-<small>[A portentous reunion](https://bcantrill.dtrace.org/2026/05/25/a-portentous-reunion/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/brendangregg.png) <small>2026-02-06 [brendangregg](../../blog/brendangregg.md)</small>  
 <small>[Why I joined OpenAI](http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html)</small>

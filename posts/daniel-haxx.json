@@ -1,5 +1,11 @@
 [
   {
+    "title": "Cookies refreshed: RFC 10025",
+    "link": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+    "pubDate": "2026-12-31T23:45:15+00:00",
+    "date": "2026-12-31T23:45:15+00:00"
+  },
+  {
     "title": "are we anacron-attack safe?",
     "link": "https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/",
     "pubDate": "2026-12-30T13:50:04+00:00",

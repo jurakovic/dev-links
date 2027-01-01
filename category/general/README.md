@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2027-01-01 [seangoedecke](../../blog/seangoedecke.md)</small>  
+<small>[Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) <small>2027-01-01 [rhonabwy](../../blog/rhonabwy.md)</small>  
+<small>[Safely using power tools (agentic coding or otherwise)](https://rhonabwy.com/2026/12/31/safely-using-power-tools-agentic-coding-or-otherwise/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/daverupert.png) <small>2026-12-31 [daverupert](../../blog/daverupert.md)</small>  
 <small>[Damn. How many swords does this Damocles guy have?](https://daverupert.com/2026/12/damn-ocles/)</small>
 
@@ -87,9 +93,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-12 [swizec](../../blog/swizec.md)</small>  
 <small>[Vibe coding is the new spreadsheet](https://swizec.com/blog/vibe-coding-is-the-new-spreadsheet)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2026-12-12 [seangoedecke](../../blog/seangoedecke.md)</small>  
-<small>[Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pragmaticengineer.png) <small>2026-12-10 [pragmaticengineer](../../blog/pragmaticengineer.md)</small>  
 <small>[The Pulse: new gig offers devs $150-$250/hour to train AI models](https://blog.pragmaticengineer.com/the-pulse-new-gig-offers-devs-150-250-hour-to-train-ai-models/)</small>
@@ -255,9 +258,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2024-12-20 [samwho](../../blog/samwho.md)</small>  
 <small>[Turing Machines](https://samwho.dev/turing-machines/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/wp.png) <small>2024-11-08 [rhonabwy](../../blog/rhonabwy.md)</small>  
-<small>[Code Spelunking in DocC](https://rhonabwy.com/2024/11/07/code-spelunking-in-docc/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) <small>2023-12-22 [neilonsoftware](../../blog/neilonsoftware.md)</small>  
 <small>[Fireside Stories #20: That time I was told I must have known someone to get a job.](https://neilonsoftware.com/2023/12/22/fireside-stories-20-that-time-i-was-told-i-must-have-known-someone-to-get-a-job/)</small>
