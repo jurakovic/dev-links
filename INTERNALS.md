@@ -236,12 +236,12 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
 2. **Git Config.** Bot name and email; `core.fileMode false`.
 3. **Prepare Scripts.** `git restore --source` copies `blogs.json` from the content branch, and `src/gen_news.js`, `src/update_posts.sh` and `src/fix_post_times.js` from the run's branch, into the dev-news checkout, then `chmod +x src/update_posts.sh`.
 4. **Build.**
-   1. `./src/update_posts.sh` updates every feed.
+   1. `./src/update_posts.sh` updates every feed and lists the failed ones in the run's summary.
    2. `node src/gen_news.js <content_branch>` regenerates `README.md`, `category/` and `blog/`.
    3. The restored files are deleted.
    4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash`, which GitHub starts with `-e`, so the first command that fails, such as gen_news.js, ends the run as failed, with nothing committed. dev-news stays as it was, and the next run fetches the posts again.
 
-A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file, and the run's summary page lists it with the same message. The run still succeeds, unless no feed was updated at all.
 
 ### Deploy GitHub Pages
 
@@ -362,6 +362,9 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.
    5. On any failure, or if the feed has no items with a link, prints `[ERROR]` and leaves the file as it was.
+4. Prints how many feeds were updated and how many failed. In a GitHub Actions run, it also writes this to the run's summary page (`$GITHUB_STEP_SUMMARY`), with a list of the failed feeds.
+
+The script exits with 1 if it can't read `blogs.json`, or if no feed was updated: either all of them failed, so something they all need is broken, such as yq or the network, or there was none to try, as with an unknown ID. A few feeds fail on every run, and don't change the exit status.
 
 ### fix_post_times.js
 
