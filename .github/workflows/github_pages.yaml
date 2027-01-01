@@ -23,9 +23,18 @@ on:
         type: string
   workflow_call:
 
+# One run at a time, from build to deploy, whatever started it: every run publishes to the same site. A second run
+# waits, then builds the branches as they are by then. Of several waiting, only the newest runs.
+# This also holds for the runs called from a dev-news branch, as long as the caller has no group with this name:
+# the two would wait for each other.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10 # normally under 1
     env:
       # Pipeline: this workflow and the scripts in src/ come from the branch it runs from.
       # Called from a dev-news branch (its workflow calls this one @master), github.ref_name is that branch: use master.
@@ -85,6 +94,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15 # over the 10 minutes after which deploy-pages gives up and cancels the deployment itself
     permissions:
       pages: write
       id-token: write

@@ -230,18 +230,20 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
 
 **Branches.** The branch you run it from (`github.ref_name`, normally master) supplies only the scripts. Run from a feature branch, it tests that branch's scripts with master's `blogs.json`; set `content_branch` to the feature branch too to use its `blogs.json`.
 
+**One at a time.** A run ends with a push to `target_branch`, so runs with the same one share a concurrency group: a second run waits for the first to end, then checks out what it pushed. Only one run waits at a time: a newer one replaces it, and the replaced run ends as canceled. A run into a test branch has a group of its own and doesn't hold up dev-news. So that a stuck run doesn't block the ones behind it, the job is canceled after 30 minutes, with nothing pushed; normally it takes about one.
+
 **Steps:**
 
 1. **Checkout** `target_branch` with full history, using the `DEV_LINKS_PAT` secret. A push made with the default `GITHUB_TOKEN` does not start other workflows, so the PAT is what lets the bot's push trigger the Pages deploy.
 2. **Git Config.** Bot name and email; `core.fileMode false`.
 3. **Prepare Scripts.** `git restore --source` copies `blogs.json` from the content branch, and `src/gen_news.js`, `src/update_posts.sh` and `src/fix_post_times.js` from the run's branch, into the dev-news checkout, then `chmod +x src/update_posts.sh`.
 4. **Build.**
-   1. `./src/update_posts.sh` updates every feed.
+   1. `./src/update_posts.sh` updates every feed and lists the failed ones in the run's summary.
    2. `node src/gen_news.js <content_branch>` regenerates `README.md`, `category/` and `blog/`.
    3. The restored files are deleted.
-   4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
+   4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash`, which GitHub starts with `-e`, so the first command that fails, such as gen_news.js, ends the run as failed, with nothing committed. dev-news stays as it was, and the next run fetches the posts again.
 
-A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
+A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file, and the run's summary page lists it with the same message. The run still succeeds, unless no feed was updated at all.
 
 ### Deploy GitHub Pages
 
@@ -268,6 +270,8 @@ File: [`.github/workflows/github_pages.yaml`](https://github.com/jurakovic/dev-l
 
 Run from a `dev-news*` branch (picked in the Run workflow dropdown), the run is that branch's caller workflow, which calls master's copy with no inputs. `github.ref_name` is then that branch, so the pipeline and the content are master's and the posts are that branch's. No branch name ends up in the site's links: the news page is generated with relative links, so the site works the same whichever branches are picked.
 
+**One at a time.** Every run publishes to the same site, so all of them, whatever started them, share the concurrency group `pages`, from build to deploy. If only the deploys took turns, a slower run with an older build could still deploy last. A second run waits for the first to end, then builds the branches as they are by then. Only one run waits at a time: a newer one replaces it, even if it is a manual run with other inputs, and the replaced run ends as canceled. The group is set in this workflow, not in dev-news's caller, which must not have one with the same name: the caller would hold the group that the workflow it calls waits for. The build job is canceled after 10 minutes, so a stuck one doesn't block the runs behind it; normally it takes under one.
+
 **Build job:**
 
 1. **Checkout content.** Checks out the content branch with full history.
@@ -292,7 +296,7 @@ Run from a `dev-news*` branch (picked in the Run workflow dropdown), the run is 
 6. **Build with Jekyll** (`actions/jekyll-build-pages`) from `./` into `./_site`.
 7. **Upload Pages artifact.**
 
-**Deploy job:** `actions/deploy-pages` publishes the artifact.
+**Deploy job:** `actions/deploy-pages` publishes the artifact. If the deployment takes longer than 10 minutes, the action gives up and cancels it. The job's own limit, 15 minutes, is above that, which leaves the action time to do that.
 
 All of these changes stay in the build workspace and are never committed. There is no preview environment: every run publishes to the live site.
 
@@ -362,6 +366,9 @@ Fetches the feeds of all blogs in `blogs.json` that have one, or only the given 
    3. Pipes the posts to fix_post_times.js together with the stored file and the newest listed date.
    4. Writes the result to `posts/<id>.json`. The output is captured into a variable first: redirecting straight into the file would truncate it before node reads it.
    5. On any failure, or if the feed has no items with a link, prints `[ERROR]` and leaves the file as it was.
+4. Prints how many feeds were updated and how many failed. In a GitHub Actions run, it also writes this to the run's summary page (`$GITHUB_STEP_SUMMARY`), with a list of the failed feeds.
+
+The script exits with 1 if it can't read `blogs.json`, or if no feed was updated: either all of them failed, so something they all need is broken, such as yq or the network, or there was none to try, as with an unknown ID. A few feeds fail on every run, and don't change the exit status.
 
 ### fix_post_times.js
 

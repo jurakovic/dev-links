@@ -19,11 +19,18 @@ on:
         default: 'master'
         type: string
 
+# One run at a time per target branch, since each ends with a push to it: a second run waits, then starts from what
+# the first pushed. Of several waiting, only the newest runs.
+concurrency:
+  group: update-posts-${{ inputs.target_branch || 'dev-news' }}
+  cancel-in-progress: false
+
 # The branch the workflow runs from supplies the scripts, the content branch blogs.json,
 # and the target branch the posts (read and written)
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30 # normally about 1
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -69,9 +76,8 @@ jobs:
 
           git status -s
           git add .
-          git diff --cached --quiet --exit-code
-          if [ $? -eq 0 ]; then echo "No git changes"; exit 0; fi
+          if git diff --cached --quiet; then echo "No git changes"; exit 0; fi
 
           git commit -m "Update posts"
           git push
-        shell: bash {0}
+        shell: bash # runs with -e: the first command that fails ends the run, with nothing committed
