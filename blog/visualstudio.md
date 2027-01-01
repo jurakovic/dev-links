@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***visualstudio***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***visualstudio***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Visual Studio Blog](https://devblogs.microsoft.com/visualstudio/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/microsoft.png) [Visual Studio Blog](https://devblogs.microsoft.com/visualstudio/) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>2026-12-22 [The Workaround That Outlived the Problem](https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/)</small>  
 <small>2026-12-17 [When your next development project can’t wait](https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/)</small>  

@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***azuresqlblog***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***azuresqlblog***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/microsoft.png) [Azure SQL Blog](https://techcommunity.microsoft.com/category/azuredatabases/blog/azuresqlblog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/microsoft.png) [Azure SQL Blog](https://techcommunity.microsoft.com/category/azuredatabases/blog/azuresqlblog/) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>2026-12-29 [Azure SQL Managed Instance: What to expect as General Purpose moves to Next-gen](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-managed-instance-what-to-expect-as-general-purpose/ba-p/4586378)</small>  
 <small>2026-12-18 [Azure SQL Data Sync Alternatives and How to Choose](https://techcommunity.microsoft.com/t5/azure-sql-blog/azure-sql-data-sync-alternatives-and-how-to-choose/ba-p/4583708)</small>  

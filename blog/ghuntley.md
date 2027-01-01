@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***ghuntley***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***ghuntley***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ghuntley.png) [Geoffrey Huntley](https://ghuntley.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/ghuntley.png) [Geoffrey Huntley](https://ghuntley.com) [<kbd class="tag tag-ai">AI</kbd>](../category/ai/README.md)
 
 <small>Australian software engineer who created the "Ralph" loop in 2025: a coding agent run in a Bash loop until the work is done. Used it to build CURSED, a programming language with Gen Z slang for keywords. Was a tech lead for AI developer productivity at Canva, then worked on the Amp coding agent at Sourcegraph. Writes about agent loops, building coding agents, Nix, and what AI does to software engineers and open source.</small>
 

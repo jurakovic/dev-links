@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***github-eng***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***github-eng***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/github.png) [The GitHub Blog](https://blog.github.com/) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/github.png) [The GitHub Blog](https://blog.github.com/) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](../category/tech-companies/README.md)
 
 <small>2026-12-30 [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/)</small>  
 <small>2026-12-29 [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)</small>  

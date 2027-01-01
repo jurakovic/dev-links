@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***terriblesoftware***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***terriblesoftware***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/terriblesoftware.png) [Matheus Lima \| Terrible Software](https://terriblesoftware.org) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/terriblesoftware.png) [Matheus Lima \| Terrible Software](https://terriblesoftware.org) [<kbd class="tag tag-management">Management</kbd>](../category/management/README.md)
 
 <small>Engineering manager who has worked at Tremendous. Short essays on engineering management and on what AI does to trust, speed and thinking at work.</small>
 

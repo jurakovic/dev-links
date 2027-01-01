@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***desertdba***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***desertdba***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/desertdba.png) [Jeff Iannucci \| The Desert DBA](https://desertdba.com) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/desertdba.png) [Jeff Iannucci \| The Desert DBA](https://desertdba.com) [<kbd class="tag tag-sql">SQL Server</kbd>](../category/sql/README.md)
 
 <small>Began working with databases in 1998 as an "accidental DBA", then worked as a database administrator and SQL developer before moving to consulting. Author of Learn SQL in a Month of Lunches and of Pluralsight courses. Started the blog in 2018 to share lessons without sounding like a technical document. Writes about SQL Server administration (tempdb, Change Data Capture, permissions) and DBA careers, and has hosted T-SQL Tuesday.</small>
 

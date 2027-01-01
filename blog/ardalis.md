@@ -1,16 +1,15 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***ardalis***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***ardalis***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/ardalis.png) [Steve Smith \| Ardalis](https://ardalis.com/blog) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/ardalis.png) [Steve Smith \| Ardalis](https://ardalis.com/blog) [<kbd class="tag tag-net">.NET</kbd>](../category/dotnet/README.md)
 
 <small>Founder of NimblePros, long-time Microsoft MVP and Pluralsight author. Maintains the Ardalis Clean Architecture template, GuardClauses, Specification and Result, and the DevIQ site; in October 2026 announced that GuardClauses, SmartEnum and Specification would move to commercial licenses (free for most uses) under NimbleTools, and that Result would stay free. Co-wrote Clean Architecture with .NET (Packt, 2026) with Casey Crouse. Writes about .NET, working with AI coding agents, and the occasional non-technical opinion piece.</small>
 
 <small>2026-12-01 [10 Techniques to Improve Your Domain Models](https://ardalis.com/10-techniques-to-improve-your-domain-models/)</small>  
 <small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/developer-docs-deserve-their-own-folder/)</small>  
-<small>2026-11-24 [Developer Docs Deserve Their Own Folder](https://ardalis.com/keep-developer-docs-separate-in-devdocs/)</small>  
 <small>2026-11-16 [Clean Architecture with .NET - My New Book with Casey Crouse](https://ardalis.com/clean-architecture-with-dotnet-book/)</small>  
 <small>2026-10-29 [Some Ardalis Packages Are Going Commercial: What You Need to Know](https://ardalis.com/some-ardalis-packages-going-commercial/)</small>  
 <small>2026-08-19 [How to Set Up T3 Code and Tailscale on Windows and Phone](https://ardalis.com/how-to-set-up-t3-code-and-tailscale-on-windows-and-phone/)</small>  
@@ -58,5 +57,6 @@
 <small>2024-02-11 [Hello, Redis - Getting Started with Redis and dotnet 8](https://ardalis.com/hello-redis-getting-started-with-redis-dotnet/)</small>  
 <small>2024-02-01 [Solved! Visual Studio.http File Not Sending Authorization Header](https://ardalis.com/http-file-not-sending-auth-header/)</small>  
 <small>2024-01-31 [Log Request Headers Middleware for ASP.NET Core](https://ardalis.com/log-request-headers-middleware/)</small>  
+<small>2024-01-23 [2023 Year in Review](https://ardalis.com/2023-year-in-review/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

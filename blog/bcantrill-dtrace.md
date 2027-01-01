@@ -1,10 +1,10 @@
 
-<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/master/README.md#content)  
-└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/master/blogs/README.md) / [*dev-news*](../README.md) / ***bcantrill-dtrace***  
+<a name="top"></a>[dev-links](https://github.com/jurakovic/dev-links/blob/updates/README.md#content)  
+└─ [dev-blogs](https://github.com/jurakovic/dev-links/blob/updates/blogs/README.md) / [*dev-news*](../README.md) / ***bcantrill-dtrace***  
 
 * * *
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/bcantrill-dtrace.png) [Bryan Cantrill \| The Observation Deck](https://bcantrill.dtrace.org) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/updates/favicons/bcantrill-dtrace.png) [Bryan Cantrill \| The Observation Deck](https://bcantrill.dtrace.org) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](../category/systems-data/README.md)
 
 <small>Co-founded Oxide Computer as its CTO, after 14 years at Sun (co-creator of DTrace) and 9 at Joyent. Co-hosts the Oxide and Friends podcast and writes about systems, engineering culture and industry history.</small>
 
