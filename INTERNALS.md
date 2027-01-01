@@ -250,7 +250,7 @@ File: [`.github/workflows/github_pages.yaml`](https://github.com/jurakovic/dev-l
 **Triggers:**
 
 - **Push to master.**
-- **Push to dev-news.** dev-news has its own `.github/workflows/github_pages.yaml` that only calls this one: `uses: jurakovic/dev-links/.github/workflows/github_pages.yaml@master`. On a push, GitHub runs the workflow file from the pushed branch, so it is that caller that fires; the `dev-news` entry under `push.branches` in master's copy does nothing on its own.
+- **Push to dev-news.** dev-news has its own `.github/workflows/github_pages.yaml` that only calls this one: `uses: jurakovic/dev-links/.github/workflows/github_pages.yaml@master`. On a push, GitHub runs the workflow file from the pushed branch, so it is that caller that fires, and master's copy lists only `master` under `push.branches`.
 - **`workflow_call`**, used by that caller. No inputs are passed; the branches resolve as in the table below.
 - **`workflow_dispatch`**, with three inputs:
   - `content_branch` (default `master`): the branch to take the pages, `blogs.json`, favicons and Jekyll config from.
@@ -338,7 +338,6 @@ All scripts are in `src/` (excluded from the site). The Node scripts use only th
 | [add_blog.js](#add_blogjs)                 | by hand, on master                            | Add a blog to `blogs.json` |
 | [gen_opml.js](#gen_opmljs)                 | by hand, on master                            | Generate `blogs.opml` |
 | [check_pubdates.js](#check_pubdatesjs)     | by hand, on master                            | Find posts dated later than the commit that stored them |
-| [transform_blogs.js](#transform_blogsjs)   | by hand, one-off                              | Rewrite every entry in `blogs.json` |
 
 ### update_posts.sh
 
@@ -505,14 +504,6 @@ node src/check_pubdates.js [ref]   # default: origin/dev-news
 
 Runs `git blame` on every `posts/*.json` at `ref` and reports each `"date"` later than the commit that wrote that line: a date that was in the future when it was stored. A check on fix_post_times.js. Prints `No issues found.` when there are none.
 
-### transform_blogs.js
-
-```bash
-node src/transform_blogs.js
-```
-
-Rewrites `blogs.json` with every entry's fields in the standard order and `selected: true` on every blog. It was written to add the `selected` field (#28). Run as it is, it overwrites every `selected` flag; for another one-off change to every entry, edit the mapping first.
-
 * * *
 
 ## Common tasks
@@ -605,7 +596,6 @@ The Jekyll step itself needs the `github-pages` gem and isn't set up in this rep
 - `update_posts.sh` needs the Go yq v4. The Python `yq` fails on `-p=xml`.
 - Posts of a removed blog stay on dev-news until its `posts/<id>.json` is deleted there.
 - `selected` has no effect on `tech-companies` blogs: `README.md` has no section for them.
-- `transform_blogs.js` sets `selected: true` on every blog.
 - `add_blog.js` downloads the favicon before checking for a duplicate ID, so it overwrites the existing icon.
 
 * * *

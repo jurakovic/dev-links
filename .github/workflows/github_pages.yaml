@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - master
-      - dev-news
   workflow_dispatch:
     inputs:
       content_branch:
