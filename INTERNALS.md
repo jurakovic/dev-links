@@ -230,6 +230,8 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
 
 **Branches.** The branch you run it from (`github.ref_name`, normally master) supplies only the scripts. Run from a feature branch, it tests that branch's scripts with master's `blogs.json`; set `content_branch` to the feature branch too to use its `blogs.json`.
 
+**One at a time.** A run ends with a push to `target_branch`, so runs with the same one share a concurrency group: a second run waits for the first to end, then checks out what it pushed. Only one run waits at a time: a newer one replaces it, and the replaced run ends as canceled. A run into a test branch has a group of its own and doesn't hold up dev-news. So that a stuck run doesn't block the ones behind it, the job is canceled after 30 minutes, with nothing pushed; normally it takes about one.
+
 **Steps:**
 
 1. **Checkout** `target_branch` with full history, using the `DEV_LINKS_PAT` secret. A push made with the default `GITHUB_TOKEN` does not start other workflows, so the PAT is what lets the bot's push trigger the Pages deploy.
