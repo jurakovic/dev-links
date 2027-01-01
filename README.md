@@ -4,6 +4,21 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2027-01-01 [lucumr-pocoo](blog/lucumr-pocoo.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
+<small>[Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2027-01-01 [nikiforovall](blog/nikiforovall.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
+<small>[Read-Write Software](https://nikiforovall.blog/ai/2027/01/01/read-write-software.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2027-01-01 [techtrenches](blog/techtrenches.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
+<small>[So I’m on YouTube now](https://techtrenches.dev/p/so-im-on-youtube-now)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2027-01-01 [stackoverflow](blog/stackoverflow.md) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](category/tech-companies/README.md)</small>  
+<small>[No Dumb Questions: What is an MCP server and why do I care?](https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/barretblake.png) <small>2027-01-01 [barretblake](blog/barretblake.md) [<kbd class="tag tag-net">.NET</kbd>](category/dotnet/README.md)</small>  
+<small>[Delete More Code](https://barretblake.dev/posts/development/2027/01/delete-more-code/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2027-01-01 [stackoverflow](blog/stackoverflow.md) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](category/tech-companies/README.md)</small>  
 <small>[Engineering coffee orders over GraphQL](https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/)</small>
 
@@ -111,9 +126,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-29 [daniel-haxx](blog/daniel-haxx.md) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](category/systems-data/README.md)</small>  
 <small>[mandatory libcurl examples](https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/stackoverflow.png) <small>2026-12-29 [stackoverflow](blog/stackoverflow.md) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](category/tech-companies/README.md)</small>  
-<small>[What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/netflix.png) <small>2026-12-28 [netflix](blog/netflix.md) [<kbd class="tag tag-tech-companies">Tech Companies</kbd>](category/tech-companies/README.md)</small>  
 <small>[From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog](https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4)</small>
@@ -291,17 +303,5 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/swizec.png) <small>2026-12-16 [swizec](blog/swizec.md) [<kbd class="tag tag-general">General</kbd>](category/general/README.md)</small>  
 <small>[Interview about AI agents, code review, and Owning What You Ship](https://swizec.com/blog/interview-about-ai-agents-code-review-and-owning-what-you-ship)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-12-16 [bencane](blog/bencane.md) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](category/systems-data/README.md)</small>  
-<small>[Autoscaling Down Needs Graceful Shutdown](https://bencane.com/posts/2026-12-16-autoscaling-down-needs-graceful-shutdown/?utm_source=bengineering_feed&utm_medium=rss&utm_campaign=blog_distribution&utm_content=article_link)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/pauldix.png) <small>2026-12-15 [pauldix](blog/pauldix.md) [<kbd class="tag tag-systems">Systems &amp; Data</kbd>](category/systems-data/README.md)</small>  
-<small>[Elements of a Software Factory](https://pauldix.com/elements-of-a-software-factory)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-15 [techtrenches](blog/techtrenches.md) [<kbd class="tag tag-ai">AI</kbd>](category/ai/README.md)</small>  
-<small>[Everyone Has a Model. The Data Has a Doorman.](https://techtrenches.dev/p/everyone-has-a-model-the-data-has)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steven-giesel.png) <small>2026-12-15 [steven-giesel](blog/steven-giesel.md) [<kbd class="tag tag-net">.NET</kbd>](category/dotnet/README.md)</small>  
-<small>[Three Fronts: a browser RTS in the spirit of C&C Generals Zero Hour](https://steven-giesel.com/blogPost/2a906fd9-9ec2-4cb2-8775-25bd53ef1af1)</small>
 
 <sub><a href="#top">↑ Top</a></sub>

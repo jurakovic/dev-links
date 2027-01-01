@@ -1,5 +1,11 @@
 [
   {
+    "title": "No Dumb Questions: What is an MCP server and why do I care?",
+    "link": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+    "pubDate": "2027-01-01T15:00:00+00:00",
+    "date": "2027-01-01T15:00:00+00:00"
+  },
+  {
     "title": "Engineering coffee orders over GraphQL",
     "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
     "pubDate": "2027-01-01T05:40:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://stackoverflow.blog/2026/11/06/welcome-to-life-in-the-chip-age/",
     "pubDate": "2026-11-06T08:40:00+00:00",
     "date": "2026-11-06T08:40:00+00:00"
-  },
-  {
-    "title": "Don’t Build the Reusable Component Yet",
-    "link": "https://stackoverflow.blog/2026/11/05/don-t-build-the-reusable-component-yet/",
-    "pubDate": "2026-11-05T16:02:13+00:00",
-    "date": "2026-11-05T16:02:13+00:00"
   }
 ]

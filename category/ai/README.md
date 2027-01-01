@@ -4,6 +4,15 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2027-01-01 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
+<small>[Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2027-01-01 [nikiforovall](../../blog/nikiforovall.md)</small>  
+<small>[Read-Write Software](https://nikiforovall.blog/ai/2027/01/01/read-write-software.html)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2027-01-01 [techtrenches](../../blog/techtrenches.md)</small>  
+<small>[So I’m on YouTube now](https://techtrenches.dev/p/so-im-on-youtube-now)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2027-01-01 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)</small>
 
@@ -85,9 +94,6 @@
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/willemvandenende.png) <small>2026-12-02 [willemvandenende](../../blog/willemvandenende.md)</small>  
 <small>[How to use Mosh to connect to several VMs on one bare metal server](http://willemvandenende.com/blog/engineering/how-to-use-mosh-to-connect-to-several-vms-on-one-bare-metal-server)</small>
 
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/techtrenches.png) <small>2026-12-01 [techtrenches](../../blog/techtrenches.md)</small>  
-<small>[Same Song, New Ticker](https://techtrenches.dev/p/same-song-new-ticker)</small>
-
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-29 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Bob’s Company](https://lucumr.pocoo.org/2026/11/28/bob/)</small>
 
@@ -99,9 +105,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/anthropic.png) <small>2026-11-25 [anthropic](../../blog/anthropic.md)</small>  
 <small>[Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2026-11-25 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
-<small>[Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-11-24 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Using AI Without Losing Your Humanity](https://www.dbreunig.com/2026/11/24/using-ai-without-losing-your-humanity.html)</small>
@@ -177,9 +180,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/addyosmani.png) <small>2026-08-21 [addyosmani](../../blog/addyosmani.md)</small>  
 <small>[Human judgment doesn't leave the software factory. It relocates.](https://addyosmani.com/blog/human-judgment-doesnt-leave-the-software/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/nikiforovall.png) <small>2026-08-21 [nikiforovall](../../blog/nikiforovall.md)</small>  
-<small>[Waking Idle Agents: Event-Based Integrations with Claude Code Plugin Monitors](https://nikiforovall.blog/ai/2026/08/21/claude-code-plugin-monitors.html)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/addyosmani.png) <small>2026-08-14 [addyosmani](../../blog/addyosmani.md)</small>  
 <small>[Practical Loop Engineering](https://addyosmani.com/blog/practical-loop-engineering/)</small>

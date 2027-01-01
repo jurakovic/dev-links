@@ -8,6 +8,7 @@
 
 <small>Kyiv-based tech lead who has run engineering teams for more than ten years, including at NineTwoThree. Analysis of AI companies, security incidents, policy and geopolitics, focused on the gap between what AI companies claim and what happens in production.</small>
 
+<small>2027-01-01 [So I’m on YouTube now](https://techtrenches.dev/p/so-im-on-youtube-now)</small>  
 <small>2026-12-30 [Watch Me All You Want. Just Do the Work.](https://techtrenches.dev/p/watch-me-do-the-work)</small>  
 <small>2026-12-22 [No Later Than Next Year](https://techtrenches.dev/p/no-later-than-next-year)</small>  
 <small>2026-12-15 [Everyone Has a Model. The Data Has a Doorman.](https://techtrenches.dev/p/everyone-has-a-model-the-data-has)</small>  

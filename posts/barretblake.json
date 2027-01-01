@@ -1,5 +1,11 @@
 [
   {
+    "title": "Delete More Code",
+    "link": "https://barretblake.dev/posts/development/2027/01/delete-more-code/",
+    "pubDate": "2027-01-01T14:00:00+00:00",
+    "date": "2027-01-01T14:00:00+00:00"
+  },
+  {
     "title": "Reading Other People's Code Is a Skill",
     "link": "https://barretblake.dev/posts/development/2026/12/reading-other-peoples-code/",
     "pubDate": "2026-12-25T14:00:00+00:00",
@@ -292,11 +298,5 @@
     "link": "https://barretblake.dev/posts/development/2025/06/hugo-github-azure-for-blogs/",
     "pubDate": "2025-06-16T00:00:00+00:00",
     "date": "2025-06-16T00:00:00+00:00"
-  },
-  {
-    "title": "Power Automate Connector - Azure AI Document Intelligence",
-    "link": "https://barretblake.dev/posts/development/2025/06/power-automate-connector-azure-ai-document-intelligence/",
-    "pubDate": "2025-06-06T14:36:25+00:00",
-    "date": "2025-06-06T14:36:25+00:00"
   }
 ]

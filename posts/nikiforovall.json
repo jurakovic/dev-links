@@ -1,5 +1,11 @@
 [
   {
+    "title": "Read-Write Software",
+    "link": "https://nikiforovall.blog/ai/2027/01/01/read-write-software.html",
+    "pubDate": "2027-01-01T00:00:00+00:00",
+    "date": "2027-01-01T17:01:44+00:00"
+  },
+  {
     "title": "Noisy Neighbors and Adaptive Rate Limiting in .NET",
     "link": "https://nikiforovall.blog/dotnet/2026/10/17/noisy-neighbor-adaptive-rate-limiting.html",
     "pubDate": "2026-10-17T00:00:00+00:00",
