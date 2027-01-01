@@ -239,7 +239,7 @@ File: [`.github/workflows/update_posts.yaml`](https://github.com/jurakovic/dev-l
    1. `./src/update_posts.sh` updates every feed.
    2. `node src/gen_news.js <content_branch>` regenerates `README.md`, `category/` and `blog/`.
    3. The restored files are deleted.
-   4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash {0}` (no `-e`), so the `git diff --cached --quiet` check can return non-zero without failing the step.
+   4. If anything changed, it commits "Update posts" and pushes. The step runs with `shell: bash`, which GitHub starts with `-e`, so the first command that fails, such as gen_news.js, ends the run as failed, with nothing committed. dev-news stays as it was, and the next run fetches the posts again.
 
 A feed that fails to download, one that times out or whose certificate doesn't verify included, is logged as `[ERROR] Failed to download <id> (<feed>)`, with curl's own message, if it gave one, on the lines above it. One that fails to parse, such as an HTTP error page, or has no items with a link, is logged as `[ERROR] Failed to process <id> (<feed>)`. Either keeps its old file. The run still succeeds, so check the logs for these.
 

@@ -69,9 +69,8 @@ jobs:
 
           git status -s
           git add .
-          git diff --cached --quiet --exit-code
-          if [ $? -eq 0 ]; then echo "No git changes"; exit 0; fi
+          if git diff --cached --quiet; then echo "No git changes"; exit 0; fi
 
           git commit -m "Update posts"
           git push
-        shell: bash {0}
+        shell: bash # runs with -e: the first command that fails ends the run, with nothing committed
