@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2027-01-01 [steve-yegge](../../blog/steve-yegge.md)</small>  
+<small>[Meet the Yes-No Machine](https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01?source=rss-c1ec701babb7------2)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/lucumr-pocoo.png) <small>2027-01-01 [lucumr-pocoo](../../blog/lucumr-pocoo.md)</small>  
 <small>[Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)</small>
 
@@ -219,9 +222,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/karpathy.png) <small>2026-04-30 [karpathy](../../blog/karpathy.md)</small>  
 <small>[Sequoia Ascent 2026 summary](https://karpathy.bearblog.dev/sequoia-ascent-2026/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2026-04-24 [steve-yegge](../../blog/steve-yegge.md)</small>  
-<small>[Welcome to Gas City](https://steve-yegge.medium.com/welcome-to-gas-city-57f564bb3607?source=rss-c1ec701babb7------2)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/blank.png) <small>2026-04-22 [crawshaw](../../blog/crawshaw.md)</small>  
 <small>[I am building a cloud](https://crawshaw.io/blog/building-a-cloud)</small>

@@ -8,6 +8,7 @@
 
 <small>Worked at Amazon and Google (author of the well-known "Platforms Rant"), then at Grab and Sourcegraph (Cody, Amp). Co-wrote Vibe Coding with Gene Kim. In 2026 released Beads (an issue tracker for AI agents), Gas Town, and Gas Town's rewrite Gas City (tools for running many agents at once). Writes long, opinionated essays about AI and the software industry.</small>
 
+<small>2027-01-01 [Meet the Yes-No Machine](https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01?source=rss-c1ec701babb7------2)</small>  
 <small>2026-10-27 [The Counting House — Steve Yegge](https://steve-yegge.medium.com/the-counting-house-steve-yegge-83f5145cc35b?source=rss-c1ec701babb7------2)</small>  
 <small>2026-08-24 [Fences, not Sandboxes](https://steve-yegge.medium.com/fences-not-sandboxes-5719cd9b04bd?source=rss-c1ec701babb7------2)</small>  
 <small>2026-06-19 [The Flat Curve Society](https://steve-yegge.medium.com/the-flat-curve-society-36c8b01eb33b?source=rss-c1ec701babb7------2)</small>  

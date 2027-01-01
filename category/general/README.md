@@ -4,6 +4,12 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2027-01-01 [samwho](../../blog/samwho.md)</small>  
+<small>[Measuring the impact of branch prediction](https://samwho.dev/measuring-branch-prediction/)</small>
+
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2027-01-01 [third-bit](../../blog/third-bit.md)</small>  
+<small>[Two Fiction Pitches](https://third-bit.com/2027/01/01/two-fiction-pitches/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/seangoedecke.png) <small>2027-01-01 [seangoedecke](../../blog/seangoedecke.md)</small>  
 <small>[Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/)</small>
 
@@ -48,9 +54,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-26 [third-bit](../../blog/third-bit.md)</small>  
 <small>[Looking Ahead to 2027](https://third-bit.com/2026/12/26/looking-ahead-to-2027/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/third-bit.png) <small>2026-12-24 [third-bit](../../blog/third-bit.md)</small>  
-<small>[Solstice](https://third-bit.com/2026/12/24/solstice/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/tidyfirst.png) <small>2026-12-22 [tidyfirst](../../blog/tidyfirst.md)</small>  
 <small>[Human Need: Significance](https://newsletter.kentbeck.com/p/human-need-significance)</small>
@@ -255,9 +258,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2025-05-07 [samwho](../../blog/samwho.md)</small>  
 <small>[Reservoir Sampling](https://samwho.dev/reservoir-sampling/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/samwho.png) <small>2024-12-20 [samwho](../../blog/samwho.md)</small>  
-<small>[Turing Machines](https://samwho.dev/turing-machines/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/neilonsoftware.png) <small>2023-12-22 [neilonsoftware](../../blog/neilonsoftware.md)</small>  
 <small>[Fireside Stories #20: That time I was told I must have known someone to get a job.](https://neilonsoftware.com/2023/12/22/fireside-stories-20-that-time-i-was-told-i-must-have-known-someone-to-get-a-job/)</small>
