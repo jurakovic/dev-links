@@ -1,5 +1,11 @@
 [
   {
+    "title": "No more trivial problems",
+    "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+    "pubDate": "2027-01-02T09:01:52+00:00",
+    "date": "2027-01-02T09:01:52+00:00"
+  },
+  {
     "title": "2026 in LLMs: The year of tools in a loop",
     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
     "pubDate": "2027-01-01T23:58:18+00:00",
@@ -292,11 +298,5 @@
     "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
     "pubDate": "2026-12-15T23:54:07+00:00",
     "date": "2026-12-15T23:54:07+00:00"
-  },
-  {
-    "title": "Ask HN: How do I stop getting dumber",
-    "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-    "pubDate": "2026-12-15T15:58:40+00:00",
-    "date": "2026-12-15T23:01:23+00:00"
   }
 ]
