@@ -4,6 +4,9 @@
 
 * * *
 
+![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2027-01-01 [simonwillison](../../blog/simonwillison.md)</small>  
+<small>[2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)</small>
+
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/steve-yegge.png) <small>2027-01-01 [steve-yegge](../../blog/steve-yegge.md)</small>  
 <small>[Meet the Yes-No Machine](https://steve-yegge.medium.com/meet-the-yes-no-machine-62c8fa57ea01?source=rss-c1ec701babb7------2)</small>
 
@@ -36,9 +39,6 @@
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
 <small>[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)</small>
-
-![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/simonwillison.png) <small>2026-12-30 [simonwillison](../../blog/simonwillison.md)</small>  
-<small>[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)</small>
 
 ![icon](https://raw.githubusercontent.com/jurakovic/dev-links/refs/heads/master/favicons/dbreunig.png) <small>2026-12-29 [dbreunig](../../blog/dbreunig.md)</small>  
 <small>[Can You Master a Tool You Can’t Understand?](https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html)</small>

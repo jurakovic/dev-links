@@ -8,6 +8,7 @@
 
 <small>Co-creator of Django, co-founder of Lanyrd (bought by Eventbrite), and creator of Datasette and the llm command-line tool. Coined the terms "prompt injection" and "lethal trifecta". Writes about new LLM releases, prompt-injection security and small tools built with AI, and quotes and comments on other people's writing.</small>
 
+<small>2027-01-01 [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)</small>  
 <small>2027-01-01 [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/)</small>  
 <small>2026-12-31 [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)</small>  
 <small>2026-12-31 [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)</small>  
@@ -57,6 +58,5 @@
 <small>2026-12-16 [datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/)</small>  
 <small>2026-12-15 [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)</small>  
 <small>2026-12-15 [Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/)</small>  
-<small>2026-12-15 [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)</small>  
 
 <sub><a href="#top">↑ Top</a></sub>

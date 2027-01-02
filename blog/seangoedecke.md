@@ -8,6 +8,7 @@
 
 <small>Australian engineer who has worked at GitHub. Widely shared posts on how large tech companies actually work, staff-level engineering, and AI; also wrote a book about how the industry changed after 2021.</small>
 
+<small>2027-01-02 [Ten reasons to be optimistic about software engineering and AI](https://seangoedecke.com/reasons-to-be-optimistic/)</small>  
 <small>2027-01-01 [Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/)</small>  
 <small>2026-12-27 [Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/)</small>  
 <small>2026-12-22 [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/)</small>  
